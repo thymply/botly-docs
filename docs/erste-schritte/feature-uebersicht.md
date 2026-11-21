@@ -5,7 +5,7 @@ description: Welches Feature in welchem Plan — Free, Pro und Premium im Detail
 
 # Feature-Übersicht
 
-Botly gibt es in drei Plänen: **Free** (kostenlos, mit Limits), **Pro** (höhere Limits plus erweiterte Moderation, Overlays und der YouTube-Bot) und **Premium** (alles aus Pro plus Auto-Clip und Clips Dashboard).
+Botly gibt es in drei Plänen: **Free** (kostenlos, mit Limits), **Pro** (höhere Limits plus erweiterte Moderation, Overlays und der YouTube-Bot) und **Premium** (alles aus Pro plus Alert-Editor, Auto-Clip und Clips Dashboard).
 
 Diese Seite zeigt, welches Feature in welchem Plan verfügbar ist, sortiert nach Plattform. Aktuelle Preise findest du unter [Pläne & Preise](plaene.md).
 
@@ -34,6 +34,7 @@ Diese Features richtest du einmal ein; sie gelten für die Plattformen in der Sp
 | Basis-AutoMod ³ | Twitch, YouTube, Discord | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Erweiterte AutoMod-Filter | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Overlays (Browser-Source) ⁴ | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
+| [Alert-Editor](../dashboard/overlays-alerts.md#alerts-gestalten-alert-editor) (Alerts gestalten, eigene Bilder und Töne) | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-no">✗</span> | <span class="j-yes">✓</span> |
 
 ¹ Im Free-Plan nur auf Twitch; YouTube-Giveaways ab Pro.<br>
 ² Das Limit gilt je Konto und zählt alle Plattformen zusammen.<br>

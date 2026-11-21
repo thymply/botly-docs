@@ -70,6 +70,7 @@ Egal ob du gerade anfängst oder schon eine Community hast — Botly wächst mit
 | Editoren | 1 | Ja | Ja |
 | YouTube-Bot | — | Ja | Ja |
 | Overlays (Browser-Source) | — | Ja | Ja |
+| Alert-Editor | — | — | Ja |
 | Auto-Clip | — | — | Ja |
 | Clips Dashboard | — | — | Ja |
 | KI (Chat-Moderation, Auto-Antwort) | — | KI Add-on | KI Add-on |
