@@ -29,7 +29,7 @@ Unter **Twitch Bot** → **KI-Einstellungen** konfigurierst du den KI-Assistente
 
 ## Account
 
-Unter **Abonnement** → **Konto** findest du:
+Auf deiner **Profilseite** (Klick auf deinen Namen oder dein Bild oben rechts) findest du:
 
 - **Konfiguration exportieren/importieren** — Backup deiner Bot-Einstellungen
 - **Datenexport (DSGVO)** — Alle gespeicherten Daten herunterladen
