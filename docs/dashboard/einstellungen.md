@@ -33,4 +33,4 @@ Auf deiner **Profilseite** (Klick auf deinen Namen oder dein Bild oben rechts) f
 
 - **Konfiguration exportieren/importieren** — Backup deiner Bot-Einstellungen
 - **Datenexport (DSGVO)** — Alle gespeicherten Daten herunterladen
-- **Konto löschen** — Account und alle Daten entfernen (30 Tage Frist)
+- **Konto löschen** — Account und alle Daten sofort und endgültig entfernen (nicht widerrufbar)

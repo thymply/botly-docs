@@ -71,7 +71,7 @@ Botly fragt nur die Berechtigungen an, die es braucht:
 ## Häufige Fragen
 
 ??? question "Kann ich meinen Account löschen?"
-    Ja. Unter **Abonnement** → **Konto** findest du die Option "Konto löschen". Die Löschung erfolgt nach einer 30-tägigen Frist, in der du den Vorgang jederzeit widerrufen kannst.
+    Ja. Klicke oben auf deinen Namen, um dein **Profil** zu öffnen. Dort findest du die Karte "Account löschen". Nach der Bestätigung löscht Botly deinen Account und alle Daten sofort. Das lässt sich nicht rückgängig machen.
 
 ??? question "Was passiert wenn ich eine Plattform entknüpfe?"
     Die Bot-Konfiguration für diese Plattform bleibt erhalten. Du kannst sie jederzeit wieder verknüpfen und deine Einstellungen sind noch da.
