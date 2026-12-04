@@ -2,6 +2,16 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 03.12.2026
+
+- **Neu:** Im Alert-Editor siehst du beim Gestalten rechts eine Live-Vorschau, die jeder Änderung sofort folgt.
+- **Neu:** Discord-Tickets: Je Kategorie gibt es ein Formular mit bis zu fünf Fragen; die Antworten stehen direkt im Ticket.
+- **Neu:** Commands: Mit `{1}` bis `{9}` nutzt du die Wörter nach dem Befehl, z. B. „!hug Bob“.
+- **Verbessert:** Alerts als übersichtliche Tabelle, AutoMod-Voreinstellungen, Vorlagen für leere Bereiche und eine feste Speichern-Leiste.
+- **Verbessert:** Das Dashboard passt sich an Handy und Tablet an, die kleinste Schrift ist jetzt 12 px.
+- **Verbessert:** Sicherheit und Datenschutz verbessert.
+- **Behoben:** Der Twitch-Chat verbindet sich nach einer Netzstörung wieder von selbst.
+
 ## 28.11.2026
 
 - **Neu:** Im Dialog einer [Kanalpunkte](dashboard/twitch/kanalpunkte.md)-Belohnung testest du jetzt auch den Standard-Alert direkt im Overlay (ab Pro). Der Dialog zeigt dazu, in welchen Overlay-Links Kanalpunkte-Alerts erscheinen.
