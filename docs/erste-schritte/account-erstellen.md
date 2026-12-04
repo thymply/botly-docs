@@ -74,4 +74,4 @@ Botly fragt nur die Berechtigungen an, die es braucht:
     Ja. Klicke oben auf deinen Namen, um dein **Profil** zu öffnen. Dort findest du die Karte "Account löschen". Nach der Bestätigung löscht Botly deinen Account und alle Daten sofort. Das lässt sich nicht rückgängig machen.
 
 ??? question "Was passiert wenn ich eine Plattform entknüpfe?"
-    Die Bot-Konfiguration für diese Plattform bleibt erhalten. Du kannst sie jederzeit wieder verknüpfen und deine Einstellungen sind noch da.
+    Die Bot-Konfiguration für diese Plattform bleibt erhalten. Du kannst sie jederzeit wieder verknüpfen und deine Einstellungen sind noch da. Beim Trennen von Twitch oder YouTube widerruft Botly zusätzlich den Zugriff bei der Plattform.

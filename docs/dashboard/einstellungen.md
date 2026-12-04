@@ -32,5 +32,5 @@ Unter **Twitch Bot** → **KI-Einstellungen** konfigurierst du den KI-Assistente
 Auf deiner **Profilseite** (Klick auf deinen Namen oder dein Bild oben rechts) findest du:
 
 - **Konfiguration exportieren/importieren** — Backup deiner Bot-Einstellungen
-- **Datenexport (DSGVO)** — Alle gespeicherten Daten herunterladen
+- **Datenexport (DSGVO)** — Deine gespeicherten Daten herunterladen. Daten deiner Zuschauer (Chat-Log, Giveaway, Mitspieler) stehen dort zu deren Schutz nur als Anzahl oder gar nicht.
 - **Konto löschen** — Account und alle Daten sofort und endgültig entfernen (nicht widerrufbar)

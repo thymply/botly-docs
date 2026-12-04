@@ -53,6 +53,7 @@ Nightbot-Variablen werden automatisch in Botly-Variablen umgewandelt:
 | `$(user)` | `{user}` | Benutzername |
 | `$(channel)` | `{channel}` | Kanalname |
 | `$(query)` | `{query}` | Text nach dem Command |
+| `$(1)` bis `$(9)` | `{1}` bis `{9}` | Einzelnes Wort nach dem Command |
 | `$(touser)` | `{touser}` | Erwähnter User oder Absender |
 | `$(count)` | `{count}` | Aufruf-Zähler (gesamt) |
 | `$(uptime)` | `{uptime}` | Stream-Laufzeit |
@@ -70,10 +71,12 @@ Nightbot-Variablen werden automatisch in Botly-Variablen umgewandelt:
 !!! warning "Nicht unterstützte Variablen"
     Folgende Nightbot-Variablen können nicht konvertiert werden und der Command wird beim Import **deaktiviert**:
 
-    - `$(eval ...)` — JavaScript-Ausdrücke
+    - `$(eval ...)` — JavaScript-Ausdrücke. Botly führt keinen fremden Code aus. Die Vorschau zeigt dazu je Command einen Hinweis, der Text bleibt unverändert stehen.
     - `$(random ...)` — Zufallswerte
 
     Du kannst diese Commands nach dem Import manuell anpassen.
+
+    Variablen, die Botly nicht kennt (zum Beispiel `$(querystring)`), nennt die Vorschau ebenfalls je Command. Sie bleiben als Text im Command stehen.
 
 ### Permission-Level Mapping
 

@@ -16,6 +16,27 @@ Begrüße neue Mitglieder automatisch mit einer personalisierten Nachricht — i
 5. Optional: **Verabschiedungs-Nachricht** wenn jemand den Server verlässt
 6. Speichern
 
+## Vorschau und Testnachricht
+
+Neben jedem Textfeld siehst du eine **Vorschau**, wie die Nachricht in Discord aussieht. Sie ändert sich sofort, während du tippst. Die Variablen setzt die Vorschau mit Beispielwerten ein, `{user}` erscheint als Erwähnung. Darüber steht, wohin die Nachricht geht: in welchen Kanal, als PN oder beides.
+
+Unter den Textfeldern stehen die Variablen. Ein Klick fügt die Variable an der Stelle ein, an der dein Cursor steht.
+
+Mit **Testnachricht senden** speichert Botly zuerst deine Einstellungen und schickt dann die Nachricht genau so, wie ein echtes neues Mitglied sie bekäme. Dabei gilt:
+
+- Die Testnachricht nutzt **dich** als Mitglied: `{user}` und `{username}` sind dein Name. Du musst dafür mit deinem Discord-Konto im Server sein.
+- Sie geht dorthin, wo du es eingestellt hast: in den Kanal, als PN an dich oder beides. Die Verabschiedung geht immer in ihren Kanal.
+- Sie ist als **Test gekennzeichnet** (ein kurzer Hinweis unter der Nachricht) und benachrichtigt niemanden außer dir, auch keine Rollen und kein @everyone.
+  Fehlt Botly im Kanal das Recht „Links einbetten“, steht der Hinweis als kleine Zeile unter dem Text. Passt er dort nicht mehr hin, fehlt er, und das Dashboard weist dich darauf hin.
+- Sie funktioniert auch, wenn Begrüßung oder Verabschiedung noch ausgeschaltet sind.
+- Du kannst höchstens alle 5 Sekunden eine Testnachricht senden. Eine Testnachricht als PN geht höchstens alle 30 Sekunden, über alle deine Server zusammen.
+
+!!! note "Was die Vorschau nicht zeigt"
+    `@Rolle` und `:emote:` löst erst der Bot in Discord auf, ebenso Formatierungen wie **fett**. Die Vorschau zeigt sie als Text. Die Testnachricht zeigt das echte Ergebnis.
+
+!!! info "Länge"
+    Discord nimmt höchstens **2000 Zeichen** an. Längere Texte lassen sich nicht speichern. Werden die Variablen beim Einsetzen so lang, dass die Nachricht über 2000 Zeichen kommt, meldet die Testnachricht das.
+
 ## Zustellung: Kanal, PN oder beides
 
 | Einstellung | Was passiert |
@@ -49,4 +70,4 @@ Schau dir unsere Regeln in #regeln an und hol dir deine Rollen in #rollen.
 ```
 
 !!! tip "Leave-Nachricht"
-    Die Verabschiedungs-Nachricht kann im selben oder einem anderen Kanal gepostet werden. Lass sie leer um keine Nachricht zu senden.
+    Die Verabschiedungs-Nachricht kann im selben oder einem anderen Kanal gepostet werden. Ausschalten kannst du sie nur mit dem Schalter neben **Verabschiedung**. Ein leeres Textfeld schaltet sie nicht aus: Beim Speichern setzt Botly dann den Standardtext ein.

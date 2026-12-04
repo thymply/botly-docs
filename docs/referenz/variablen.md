@@ -22,6 +22,7 @@ Du kannst sie in Commands, Willkommensnachrichten, AutoMod-Warnungen, Live-Ankü
 | `{channel}` | Kanalname | `die_prototypen` |
 | `{touser}` | Erwähnter User oder du selbst | `!hug @Night` -> `Night` |
 | `{query}` | Alles nach dem Command | `!wiki Python` -> `Python` |
+| `{1}` bis `{9}` | Einzelnes Wort nach dem Command: `{1}` das erste, `{2}` das zweite usw. Fehlt das Wort, bleibt die Stelle leer | `!duell Anna Ben` -> `{1}` = `Anna`, `{2}` = `Ben` |
 | `{userlevel}` | Deine Rolle im Chat | `moderator`, `subscriber`, `everyone` |
 | `{count}` | Aufrufzähler (persistent) | `42` (zählt immer weiter) |
 | `{count_stream}` | Aufrufzähler (pro Stream) | `7` (resettet bei Stream-Start) |
@@ -31,6 +32,7 @@ Du kannst sie in Commands, Willkommensnachrichten, AutoMod-Warnungen, Live-Ankü
 ```
 !hug -> {user} umarmt {touser}! ({count} Umarmungen insgesamt)
 !rank -> {user}, du bist {userlevel} in diesem Chat.
+!duell -> {1} fordert {2} zum Duell heraus!
 !fluchen -> Der Streamer hat {count_stream} Mal geflucht in diesem Stream!
 ```
 
@@ -147,6 +149,8 @@ Ruft eine externe URL auf und gibt die Antwort als Text zurück.
 - Maximal 400 Zeichen Antwort
 - Timeout: 3 Sekunden
 - Rate-Limit: 1 Aufruf pro 5 Sekunden pro Command
+- `{user}` und `{channel}` setzt Botly URL-kodiert ein, nur im Pfad und in den Parametern.
+- Stehen sie im Servernamen, ruft Botly nichts ab und antwortet `[Name im Host nicht erlaubt]`.
 
 #### {urlfetch_json:URL:pfad}
 

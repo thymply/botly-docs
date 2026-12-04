@@ -22,6 +22,7 @@ You can use them in commands, welcome messages, automod warnings, live announcem
 | `{channel}` | Channel name | `die_prototypen` |
 | `{touser}` | Mentioned user or yourself | `!hug @Night` -> `Night` |
 | `{query}` | Everything after the command | `!wiki Python` -> `Python` |
+| `{1}` to `{9}` | A single word after the command: `{1}` the first, `{2}` the second and so on. If the word is missing, the spot stays empty | `!duel Anna Ben` -> `{1}` = `Anna`, `{2}` = `Ben` |
 | `{userlevel}` | Your role in chat | `moderator`, `subscriber`, `everyone` |
 | `{count}` | Call counter (persistent) | `42` (counts up forever) |
 | `{count_stream}` | Call counter (per stream) | `7` (resets on stream start) |
@@ -31,6 +32,7 @@ You can use them in commands, welcome messages, automod warnings, live announcem
 ```
 !hug -> {user} hugs {touser}! ({count} hugs total)
 !rank -> {user}, you are {userlevel} in this chat.
+!duel -> {1} challenges {2} to a duel!
 ```
 
 ### Time (Free)
@@ -110,6 +112,8 @@ Calls an external URL and returns the response as text.
 - Maximum 400 characters response
 - Timeout: 3 seconds
 - Rate limit: 1 call per 5 seconds per command
+- `{user}` and `{channel}` are inserted URL-encoded, only in the path and parameters.
+- If they appear in the server name, Botly fetches nothing and replies `[Name im Host nicht erlaubt]`.
 
 #### {urlfetch_json:URL:path}
 

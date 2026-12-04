@@ -59,7 +59,24 @@ Diese kannst du bearbeiten oder löschen.
 
 ### Formulare
 
-Kategorien können ein **Formular** haben — ein Discord-Popup mit bis zu 5 Feldern das der User beim Erstellen ausfüllt.
+Kategorien können ein **Formular** haben — ein Discord-Popup mit bis zu 5 Feldern, das der User beim Erstellen ausfüllt. Die Antworten stehen danach in der Begrüßungsnachricht des Ticket-Kanals.
+
+So legst du ein Formular an:
+
+1. Öffne eine Kategorie mit **✎** oder lege eine neue an
+2. Klicke im Teil **Formular** auf **+ Feld hinzufügen**
+3. Trage je Feld ein:
+
+| Angabe | Beschreibung |
+|--------|-------------|
+| **Frage** | Steht über dem Eingabefeld, 1 bis 45 Zeichen |
+| **Platzhalter** | Grauer Beispieltext im leeren Feld, optional, bis 100 Zeichen |
+| **Kurze / Lange Antwort** | Eine Zeile (bis 100 Zeichen) oder mehrere Zeilen (bis 1000 Zeichen) |
+| **Pflichtfeld** | Ohne Antwort lässt Discord das Formular nicht absenden |
+
+4. Mit **✕** entfernst du ein Feld, dann **Speichern**
+
+Ein leeres Feld ohne Frage und ohne Platzhalter wird beim Speichern weggelassen. Ohne Felder öffnet der Button das Ticket direkt. Beim Bearbeiten einer Kategorie bleibt das Formular erhalten.
 
 !!! tip "Strukturierte Bug-Reports"
     Lege für "Bug-Report" ein Formular an mit den Feldern: "Was ist passiert?", "Schritte zum Reproduzieren", "Erwartetes Verhalten", "Plattform". So bekommst du strukturierte Informationen statt "es geht nicht".
