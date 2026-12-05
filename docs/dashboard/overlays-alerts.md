@@ -13,15 +13,28 @@ Mit Overlays zeigt Botly Stream-Events wie neue Follower oder Superchats als Ale
 ## Schritt 1: Overlay-Link erstellen
 
 1. Öffne im Dashboard unter **Allgemein** den Bereich **Tools**
-2. Gib in der Karte **Overlays** optional eine **Bezeichnung** ein (z. B. "Hauptszene")
-3. Klicke auf **Overlay erstellen**
+2. Gib in der Karte **Overlays** eine **Bezeichnung** ein (z. B. "Hauptszene"), sie ist Pflicht
+3. Wähle die **Leinwand**, also die Größe deiner Szene (siehe unten)
+4. Klicke auf **Overlay erstellen**
+
+### Leinwand
+
+Die Leinwand ist die Fläche, auf der Botly die Alerts anordnet. Wähle dieselbe Größe wie deine Browserquelle in OBS:
+
+- **1920 × 1080** (vorgewählt)
+- **1280 × 720**
+- **2560 × 1440**
+- **1080 × 1920 (Hochformat)**
+- **Eigene Größe…**: mindestens 320 × 240, höchstens 2560 × 1440 bzw. im Hochformat 1440 × 2560
+
+Bei einem bestehenden Link änderst du die Größe in der Liste über **Größe ändern**. Lade danach in OBS die Browserquelle neu (Rechtsklick → **Aktualisieren**). Links, die vor dieser Funktion entstanden sind, zeigen „Leinwand: nicht festgelegt“ und füllen die Browserquelle wie bisher.
 
 Jeder Link erscheint danach in der Liste mit:
 
 | Anzeige / Knopf | Bedeutung |
 |-----------------|-----------|
 | **Zuletzt verbunden** | Wann der Link zuletzt geöffnet wurde, z. B. von OBS ("noch nie verbunden", solange er nirgends eingebunden ist) |
-| **bedient** | Welche Alert-Typen der Link zeigt ("alle Typen" oder die zugeordneten Typen) |
+| **bedient** | Welche Alert-Typen der Link zeigt (beim Standard-Link alle nicht anders zugeordneten Typen, sonst die zugeordneten; ohne Zuordnung „keine Typen“) |
 | **Kopieren** | Kopiert den Link in die Zwischenablage |
 | **Neu erzeugen** | Erzeugt einen neuen Link — der alte wird sofort ungültig und muss in OBS ersetzt werden |
 | **Widerrufen** | Macht den Link dauerhaft unbrauchbar |
@@ -72,7 +85,7 @@ Klicke danach auf **Speichern**. Die Einstellungen gelten für alle deine Overla
 
 ### Mehrere Overlay-Links
 
-Dein ältester Link ist der **Standard-Link** und zeigt alle eingeschalteten Typen. Erstellst du weitere Links (z. B. für eine zweite Szene), ordnest du im Bereich **Alerts** über das Feld **Overlay-Link** einzelne Typen einem dieser Links zu. Ein weiterer Link zeigt dann nur die ihm zugeordneten Typen; ohne Zuordnung zeigt er alle.
+Dein ältester Link ist der **Standard-Link**. Erstellst du weitere Links (z. B. für eine zweite Szene), ordnest du im Bereich **Alerts** über das Feld **Overlay-Link** einzelne Typen einem dieser Links zu. Jeder Alert erscheint nur einmal: Ein weiterer Link zeigt genau die ihm zugeordneten Typen, der Standard-Link alle übrigen. Ein weiterer Link ohne Zuordnung zeigt nichts. Widerrufst du den Standard-Link, wird der nächstälteste Link zum Standard-Link und übernimmt dessen Typen.
 
 ## Testen
 
