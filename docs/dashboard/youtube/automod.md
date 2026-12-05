@@ -27,7 +27,7 @@ Mit **Locker**, **Standard** und **Streng** oben im Bereich füllst du die Felde
 | Timeout | Ja (X Sekunden) | Nur Nachricht löschen |
 | Whisper/DM | Ja | Nein |
 | Emote-Erkennung | Twitch Emotes + Emoji | Nur Emoji |
-| !permit | Ja | Ja (Mention statt Whisper) |
+| !permit | Ja | Nein |
 
 !!! warning "Kein Timeout auf YouTube"
     YouTube Live Chat hat keine Timeout-Funktion. Alle Timeout-Aktionen werden zu "Nachricht löschen" umgewandelt.
