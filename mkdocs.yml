@@ -87,6 +87,9 @@ nav:
     - Giveaway: beispiele/giveaway-ankuendigung.md
   - FAQ: faq.md
   - Changelog: changelog.md
+  - Roadmap:
+    - Roadmap: roadmap.md
+    - Roadmap (EN): roadmap-en.md
   - Rechtliches:
     - Impressum: rechtliches/impressum.md
     - Datenschutz: rechtliches/datenschutz.md
