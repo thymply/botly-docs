@@ -2,6 +2,18 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 05.12.2026
+
+- **Neu:** Overlays: Für jeden Overlay-Link wählst du die Leinwandgröße aus einer Liste, zum Beispiel 1920 × 1080 oder Hochformat 1080 × 1920, oder gibst eine eigene Größe ein.
+- **Verbessert:** Overlays: Mit mehreren Overlay-Links erscheint jeder Alert nur noch einmal; weitere Links zeigen genau die Alerts, die du ihnen zuordnest.
+- **Verbessert:** Kanalpunkte und Alerts: Limits pro Stream und pro Nutzer, eine Rückfrage beim Widerrufen eines Overlay-Links und ein übersichtlicherer Gestalten-Dialog.
+- **Verbessert:** „Neu in Botly“ im Kopf öffnet jetzt diese Änderungsliste.
+- **Verbessert:** Wenn du in deinem System weniger Bewegung eingestellt hast, verzichtet das Dashboard auf Animationen.
+- **Verbessert:** Sicherheit verbessert.
+- **Behoben:** YouTube-Commands: Commands, die auf Twitch und YouTube laufen, erscheinen wieder in der Liste.
+- **Behoben:** Discord-Tickets: Die Platzhalter für Kategorie und Ticketnummer in der Begrüßung werden jetzt ersetzt.
+- **Behoben:** Ist Twitch dein einziger Login, lässt sich Twitch nicht mehr trennen, damit dein Konto erreichbar bleibt.
+
 ## 03.12.2026
 
 - **Neu:** Im Alert-Editor siehst du beim Gestalten rechts eine Live-Vorschau, die jeder Änderung sofort folgt.
