@@ -16,6 +16,10 @@ YouTube AutoMod nutzt die gleichen Filter wie Twitch:
 - **Caps-Filter** — Zu viele Großbuchstaben
 - **Geblockte Begriffe** — Wortliste
 
+## Voreinstellungen
+
+Mit **Locker**, **Standard** und **Streng** oben im Bereich füllst du die Felder aller Filter auf einmal, genau wie bei [AutoMod (Twitch)](../twitch/automod.md#voreinstellungen). Gültig wird die Wahl erst mit **Speichern**; Filter, die dein Tarif nicht freischaltet, bleiben unverändert.
+
 ## Unterschiede zu Twitch
 
 | Feature | Twitch | YouTube |

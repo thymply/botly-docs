@@ -21,7 +21,7 @@ Antworten auf die häufigsten Fragen und Lösungen für bekannte Probleme.
     5. **User-Level** — Hat der testende User die nötige Berechtigung?
     6. **Plattform** — Ist der Command auf der richtigen Plattform aktiv (Twitch/YouTube)?
 
-    Falls nichts hilft: Prüfe unter **Twitch Bot** → **Bot-Konto**, welcher Bot in deinem Chat schreibt. Nutzt du **myBotly**, muss der Account in deinem Kanal Moderator sein (`/mod mybotly`), sonst greifen Follower- oder Sub-only-Sperren.
+    Falls nichts hilft: Prüfe unter **Twitch Bot** → **Bot-Konto**, welcher Bot in deinem Chat schreibt. Nutzt du **myBotly**, muss der Account in deinem Kanal Moderator sein (`/mod mybotly`), sonst greifen Follower- oder Sub-only-Sperren. Außerdem darf myBotly ohne Moderator-Rechte höchstens 20 Nachrichten je 30 Sekunden senden, als Moderator 100. Fehlen Antworten oder kommen sie verspätet, mache myBotly zum Moderator.
 
 ## Alerts werden nicht angezeigt
 

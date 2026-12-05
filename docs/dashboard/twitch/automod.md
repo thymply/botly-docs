@@ -19,6 +19,10 @@ AutoMod schützt deinen Chat automatisch vor Spam, unerwünschten Links, Caps-Lo
 !!! note "Neue Konten starten mit allen Filtern aus"
     Bei neuen Konten sind alle AutoMod-Filter ausgeschaltet, auch der Spam-Filter. Schalte die Filter, die du brauchst, einzeln ein. Bestehende Konten behalten ihre bisherigen Einstellungen.
 
+### Voreinstellungen
+
+Mit **Locker**, **Standard** und **Streng** oben im Bereich füllst du die Felder aller Filter auf einmal mit passenden Werten: Schalter, Grenzwerte, Aktion und Ausnahme. Die Wahl ändert nur die Felder auf der Seite; gültig wird sie erst, wenn du **Speichern** klickst, und du kannst jeden Wert danach noch anpassen. Hast du ungespeicherte Änderungen, fragt Botly vorher nach. Lautlos-Modus, eigene Warnungen, Whitelist, Wortliste und `!permit` bleiben unverändert, ebenso Filter, die dein Tarif nicht freischaltet.
+
 Alle Filter werden in einem 2-Spalten Grid angezeigt — alles gleichzeitig sichtbar, kein Aufklappen nötig.
 
 ### Aktionen pro Filter
