@@ -85,6 +85,12 @@ nav:
   - Beispiele:
     - Death Counter: beispiele/death-counter.md
     - Giveaway: beispiele/giveaway-ankuendigung.md
+    - "Twitch-Live-Meldung im Discord": beispiele/twitch-live-meldung-discord.md
+    - "YouTube-Live-Meldung im Discord": beispiele/youtube-live-meldung-discord.md
+    - "Befehle von Nightbot mitnehmen": beispiele/befehle-von-nightbot-importieren.md
+    - "Ticket-System einrichten": beispiele/ticket-system-einrichten.md
+    - "AutoMod einrichten": beispiele/automod-einrichten.md
+    - "Kanalpunkte mit Alert": beispiele/kanalpunkte-mit-alert.md
   - FAQ: faq.md
   - Changelog: changelog.md
   - Roadmap:

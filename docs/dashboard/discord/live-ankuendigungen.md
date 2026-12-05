@@ -7,6 +7,9 @@ description: Automatische Discord-Benachrichtigungen wenn du auf Twitch oder You
 
 Dein Discord-Server erfährt automatisch wenn du auf Twitch oder YouTube live gehst — mit anpassbarer Nachricht, Embed und optionalem Live-Rolle.
 
+!!! tip "Schritt-für-Schritt-Anleitungen"
+    [Twitch-Live-Meldung im Discord einrichten](../../beispiele/twitch-live-meldung-discord.md) · [YouTube-Live-Meldung im Discord einrichten](../../beispiele/youtube-live-meldung-discord.md)
+
 ## Einrichtung
 
 1. Gehe zu **Discord** → Server → **Live-Ankündigungen**

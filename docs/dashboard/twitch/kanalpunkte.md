@@ -7,6 +7,9 @@ description: Kanalpunkte-Belohnungen im Dashboard anlegen und bearbeiten, je Bel
 
 Im Bereich **Kanalpunkte** verwaltest du die Belohnungen deines Twitch-Kanals direkt im Dashboard. Für jede Belohnung legst du außerdem fest, ob beim Einlösen ein Overlay-Alert erscheint, mit welchem Text, und ob der Bot im Chat antwortet.
 
+!!! tip "Schritt-für-Schritt-Anleitung"
+    [Kanalpunkte-Belohnung mit Alert im Stream](../../beispiele/kanalpunkte-mit-alert.md)
+
 !!! info "Ab Pro"
     Kanalpunkte sind ab dem **Pro**-Plan verfügbar (auch in **Premium**). Im Free-Plan zeigt der Bereich einen Hinweis mit Link zum Upgrade.
 

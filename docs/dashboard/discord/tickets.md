@@ -7,6 +7,9 @@ description: Support-Tickets mit Kategorien, Formularen und Transcripts für dei
 
 Das Ticket-System erstellt temporäre private Kanäle für Support-Anfragen. User klicken auf einen Button, ein Kanal wird erstellt, Mods helfen, und beim Schließen wird ein Transcript gespeichert.
 
+!!! tip "Schritt-für-Schritt-Anleitung"
+    [Ticket-System in Discord einrichten](../../beispiele/ticket-system-einrichten.md)
+
 ## Übersicht
 
 Der Ablauf:

@@ -24,6 +24,9 @@ Du wechselst von einem anderen Bot zu Botly? Kein Problem — importiere deine b
 
 Der Nightbot-Import ist der umfangreichste — er holt automatisch alles über OAuth.
 
+!!! tip "Schritt-für-Schritt-Anleitung"
+    [Befehle von Nightbot zu Botly mitnehmen](../../beispiele/befehle-von-nightbot-importieren.md)
+
 ### Voraussetzungen
 
 - Du bist bei Nightbot mit dem gleichen Twitch-Account eingeloggt
