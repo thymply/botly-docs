@@ -1,6 +1,6 @@
 ---
 title: Impressum
-description: Impressum gemäß TMG.
+description: Impressum gemäß § 5 DDG.
 ---
 
 # Impressum
