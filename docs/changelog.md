@@ -12,6 +12,7 @@
 - **Neu:** Discord: Live-Meldung, Ticket-Panel und Reaction Roles zeigen eine Vorschau wie in Discord, und eine Test-Live-Meldung lässt sich an deinen Server senden.
 - **Neu:** AutoMod: Pro Filter kann der erste Verstoß nur eine Warnung auslösen. Die Warnung verfällt nach einer Zeit, die du selbst festlegst.
 - **Neu:** Event-Nachrichten (Twitch): Bis zu zehn Texte je Event, mit Schwellen wie Monate, Anzahl Geschenk-Abos, Bits oder Zuschauer beim Raid.
+- **Verbessert:** „Wunsch oder Fehler“ legt Wünsche im Forum #feature-requests und Fehlermeldungen im Forum #bug-reports des Botly-Discords an, jeweils mit passendem Schlagwort.
 - **Verbessert:** Alert-Editor: Hintergrundbild ausrichten und einpassen, Kartengröße und Dauer je Variante festlegen, Hintergrund- und Rahmengrafik getrennt, Prime-Abo als Bedingung.
 - **Verbessert:** Alert-Editor: Die Chat-Nachricht je Event stellst du jetzt direkt beim Gestalten ein, und jeder Kanalpunkte-Alert bekommt seine Belohnung zugewiesen.
 - **Verbessert:** YouTube-AutoMod führt echte Timeouts aus (30 Sekunden, 5 oder 10 Minuten). Bestehende Einstellungen greifen erst, nachdem du die AutoMod-Seite gespeichert hast.
