@@ -25,6 +25,7 @@
 - **Behoben:** {watchtime} zählt nur noch die Zeit im laufenden Stream; außerhalb eines Streams zeigt der Command „Offline“.
 - **Behoben:** Eigene Bot-Konten lösen keine Moderator-Befehle mehr aus, und beim Giveaway bekommt dein Bot-Konto keine Moderator-Rolle mehr.
 - **Behoben:** Der Pause-Schalter bei Live-Ankündigungen wirkt jetzt auch für Twitch-Streamer und schon beim ersten Klick.
+- **Behoben:** Antworten des Bots auf Chat-Befehle erscheinen im gemeinsamen Twitch-Chat („Stream Together“) wieder in allen beteiligten Kanälen.
 
 ## 05.12.2026
 
