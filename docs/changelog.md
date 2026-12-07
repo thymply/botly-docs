@@ -2,6 +2,29 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 07.12.2026
+
+- **Neu:** Streamtitel: Botly merkt sich deine bisherigen Titel mit Spiel, du speicherst Vorlagen und übernimmst einen Titel mit einem Klick (Twitch: Titel, Spiel und Tags).
+- **Neu:** Kanalpunkte: Eine Belohnung kann VIP auf Zeit vergeben (Stunden, Tage, Streams oder Monate), danach entzieht Botly den VIP-Status wieder.
+- **Neu:** Chat-Verwaltung: Streamer und Moderatoren legen Commands per !addcom, !editcom und !delcom an und pflegen Stammzuschauer und AutoMod-Filter im Chat. Einschalten kannst nur du als Inhaber.
+- **Neu:** Öffentliche Befehlsliste: Als Inhaber schaltest du eine Seite mit den aktiven Befehlen deines Kanals frei; !commands verlinkt sie auf Twitch und YouTube.
+- **Neu:** Discord-Willkommensnachrichten: Neue Mitglieder erhalten automatisch eine Rolle (Free eine, mit Pro oder Premium bis zu fünf).
+- **Neu:** Discord: Live-Meldung, Ticket-Panel und Reaction Roles zeigen eine Vorschau wie in Discord, und eine Test-Live-Meldung lässt sich an deinen Server senden.
+- **Neu:** AutoMod: Pro Filter kann der erste Verstoß nur eine Warnung auslösen. Die Warnung verfällt nach einer Zeit, die du selbst festlegst.
+- **Neu:** Event-Nachrichten (Twitch): Bis zu zehn Texte je Event, mit Schwellen wie Monate, Anzahl Geschenk-Abos, Bits oder Zuschauer beim Raid.
+- **Verbessert:** Alert-Editor: Hintergrundbild ausrichten und einpassen, Kartengröße und Dauer je Variante festlegen, Hintergrund- und Rahmengrafik getrennt, Prime-Abo als Bedingung.
+- **Verbessert:** Alert-Editor: Die Chat-Nachricht je Event stellst du jetzt direkt beim Gestalten ein, und jeder Kanalpunkte-Alert bekommt seine Belohnung zugewiesen.
+- **Verbessert:** YouTube-AutoMod führt echte Timeouts aus (30 Sekunden, 5 oder 10 Minuten). Bestehende Einstellungen greifen erst, nachdem du die AutoMod-Seite gespeichert hast.
+- **Verbessert:** Der Command-Dialog zeigt nur noch die wichtigsten Felder, alles andere steht unter „Erweitert“. Die dritte Vorlage ist jetzt !hug.
+- **Verbessert:** Commands (Twitch): Im Reiter Default schaltet ein Knopf alle Standard-Befehle auf einmal ein.
+- **Verbessert:** Formulare auf großen Bildschirmen sind höchstens 1000 Pixel breit und damit leichter zu lesen.
+- **Verbessert:** Die öffentliche Startseite nennt jetzt auch Kanalpunkte, Discord-Tickets, Audit-Log, den Import aus Nightbot, Moobot und StreamElements sowie Deutsch und Englisch.
+- **Verbessert:** Datenschutzerklärung und Nutzungsbedingungen sind aktualisiert (Stand 6. Dezember 2026).
+- **Verbessert:** Sicherheit verbessert.
+- **Behoben:** {watchtime} zählt nur noch die Zeit im laufenden Stream; außerhalb eines Streams zeigt der Command „Offline“.
+- **Behoben:** Eigene Bot-Konten lösen keine Moderator-Befehle mehr aus, und beim Giveaway bekommt dein Bot-Konto keine Moderator-Rolle mehr.
+- **Behoben:** Der Pause-Schalter bei Live-Ankündigungen wirkt jetzt auch für Twitch-Streamer und schon beim ersten Klick.
+
 ## 05.12.2026
 
 - **Neu:** Overlays: Für jeden Overlay-Link wählst du die Leinwandgröße aus einer Liste, zum Beispiel 1920 × 1080 oder Hochformat 1080 × 1920, oder gibst eine eigene Größe ein.
