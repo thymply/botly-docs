@@ -2,6 +2,11 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 11.12.2026
+
+- **Verbessert:** Alerts im Overlay spielen standardmäßig keinen Ton mehr. Im Alert-Editor (Premium) wählst du je Alert einen Ton, schon gewählte Töne bleiben.
+- **Verbessert:** Startseite und Anmeldung aufgeräumt: Kleine Schrift ist besser lesbar, die Anmeldung steht mittig.
+
 ## 07.12.2026
 
 - **Neu:** Streamtitel: Botly merkt sich deine bisherigen Titel mit Spiel, du speicherst Vorlagen und übernimmst einen Titel mit einem Klick (Twitch: Titel, Spiel und Tags).
