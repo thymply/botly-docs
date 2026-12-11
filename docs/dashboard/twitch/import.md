@@ -237,7 +237,6 @@ Lade diese Vorlagen herunter und passe sie an:
 - Prüfe die importierten Commands unter **Custom Commands**
 - Deaktivierte Commands haben einen Hinweis warum sie deaktiviert wurden
 - Du kannst alle importierten Commands nachträglich bearbeiten
-- Im **Import-Verlauf** siehst du eine Übersicht aller durchgeführten Importe
 
 !!! tip "Duplikate"
     Wenn ein Command mit dem gleichen Namen bereits existiert, wird er beim Import **übersprungen** und nicht überschrieben. Du siehst in der Vorschau welche Commands übersprungen werden.

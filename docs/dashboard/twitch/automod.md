@@ -15,11 +15,12 @@ AutoMod schützt deinen Chat automatisch vor Spam, unerwünschten Links, Caps-Lo
 | Filter | Was wird erkannt | Standard (neue Konten) |
 |--------|-----------------|----------|
 | **Caps-Filter** | Zu viele Großbuchstaben | Aus |
-| **Emote-Filter** | Emote-Spam | Aus |
+| **Emote-Filter** (Pro/Premium) | Emote-Spam | Aus |
 | **Spam-Filter** | Nachrichtenflut | Aus |
 | **Link-Filter** | URLs ohne Whitelist | Aus |
 | **Duplikat-Filter** (Pro/Premium) | Dieselbe Nachricht mehrfach hintereinander | Aus |
 | **Zeichen-Wiederholung** (Pro/Premium) | Zu viele gleiche Zeichen hintereinander | Aus |
+| **Symbol-Filter** (Pro/Premium) | Zu viele Sonderzeichen in einer Nachricht | Aus |
 
 !!! note "Neue Konten starten mit allen Filtern aus"
     Bei neuen Konten sind alle AutoMod-Filter ausgeschaltet, auch der Spam-Filter. Schalte die Filter, die du brauchst, einzeln ein. Bestehende Konten behalten ihre bisherigen Einstellungen.
@@ -62,7 +63,7 @@ Moderatoren und Broadcaster werden immer ausgenommen.
 
 ## Emote-Filter
 
-Erkennt Emote-Spam — Twitch-Emotes und Unicode-Emojis.
+Eigene Karte, ab **Pro** — ohne passenden Tarif ist sie gesperrt. Erkennt Emote-Spam — Twitch-Emotes und Unicode-Emojis.
 
 | Einstellung | Standard |
 |------------|---------|
@@ -99,6 +100,15 @@ Eigene Karte, ab **Pro** — ohne passenden Tarif ist sie gesperrt. Sie erkennt 
 | Max. Zeichen-Wiederholungen | 15 |
 
 Aktion und Ausnahme übernimmt dieser Filter vom Spam-Filter.
+
+## Symbol-Filter
+
+Eigene Karte, ab **Pro** — ohne passenden Tarif ist sie gesperrt. Sie erkennt Nachrichten, die zum großen Teil aus Sonderzeichen bestehen.
+
+| Einstellung | Standard |
+|------------|---------|
+| Max. Sonderzeichen | 50 % |
+| Min. Nachrichtenlänge | 5 |
 
 ## Link-Filter
 
