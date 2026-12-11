@@ -4,6 +4,10 @@
 
 ## 11.12.2026
 
+- **Neu:** Alert-Editor als eigene Seite: große Vorschau mit Zoom, Bereiche zum Aufklappen, und die Hintergrundgrafik verschiebst und zoomst du direkt in der Vorschau (Premium, in der Beta auch Pro).
+- **Neu:** Alert-Boxen: Verteile deine Alerts auf mehrere OBS-Quellen, je Box mit eigener Gestaltung (Pro bis 3, Premium bis 5 Boxen).
+- **Neu:** Alert-Varianten senden auf Wunsch eine eigene Chat-Nachricht; Kanalpunkte-Antworten folgen der Variante der Belohnung.
+- **Verbessert:** Das Dashboard wirkt einheitlicher: gleiche Überschriften auf allen Seiten, das Chat-Log im Stil der anderen Tabellen, die YouTube-Seitenleiste ist wie bei Twitch gegliedert.
 - **Verbessert:** Alerts im Overlay spielen standardmäßig keinen Ton mehr. Im Alert-Editor (Premium) wählst du je Alert einen Ton, schon gewählte Töne bleiben.
 - **Verbessert:** Startseite und Anmeldung aufgeräumt: Kleine Schrift ist besser lesbar, die Anmeldung steht mittig.
 

@@ -14,14 +14,10 @@ Was fertig ist, steht im [Changelog](changelog.md).
 
 ## Jetzt
 
-- **Alert-Editor:** Der Editor bekommt eine eigene Seite: links deine Alert-Arten mit ihren Varianten, in der Mitte eine Vorschau mit Zoom, rechts die Gestaltung der gewählten Variante.
-- **Alert-Editor:** Du legst Alert-Boxen an, jede mit eigenem Overlay-Link und eigener Größe.
-- **Alert-Editor:** Hochgeladene Grafiken verschiebst und vergrößerst du direkt im Rahmen.
+- Wir fangen gerade mit den Punkten unter „Als Nächstes“ an.
 
 ## Als Nächstes
 
-- **Alert-Editor:** Die Chat-Nachricht zu einem Alert stellst du je Variante ein.
-- **Kanalpunkte:** Ein Alert kann für eine bestimmte Belohnung oder für alle Kanalpunkte-Belohnungen gelten.
 - **Übersicht:** Statt der Plattform-Auswahl zeigt dir das Dashboard den Zustand jeder Plattform und deine nächsten Schritte, auch zu fehlenden Discord-Rechten.
 - **Dashboard:** Jeder Bereich bekommt eine eigene Adresse, damit Neuladen, Zurück und Lesezeichen im selben Bereich landen.
 - **Dashboard:** Profil, Abo, Clips und die übrigen Einzelseiten bekommen dieselbe Kopf- und Seitenleiste wie das Dashboard.

@@ -14,14 +14,10 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 ## Now
 
-- **Alert editor:** The editor gets its own page: your alert types with their variants on the left, a preview with zoom in the middle, the design of the selected variant on the right.
-- **Alert editor:** You create alert boxes, each with its own overlay link and size.
-- **Alert editor:** You move and scale uploaded graphics right inside the frame.
+- We are starting on the items under “Next”.
 
 ## Next
 
-- **Alert editor:** You set the chat message for an alert per variant.
-- **Channel points:** An alert can apply to one specific reward or to all channel point rewards.
 - **Overview:** Instead of the platform selection, the dashboard shows the state of each platform and your next steps, including missing Discord permissions.
 - **Dashboard:** Each section gets its own address, so reloading, going back and bookmarks land in the same section.
 - **Dashboard:** Profile, subscription, clips and the other single pages get the same header and sidebar as the dashboard.
