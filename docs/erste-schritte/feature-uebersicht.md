@@ -66,6 +66,7 @@ Diese Features richtest du einmal ein; sie gelten für die Plattformen in der Sp
 | Reaction-Role-Panels ⁵ | <span class="j-yes">✓</span>(1) | <span class="j-yes">✓</span>(∞) | <span class="j-yes">✓</span>(∞) |
 | Temp-Voice-Trigger ⁵ | <span class="j-yes">✓</span>(1) | <span class="j-yes">✓</span>(∞) | <span class="j-yes">✓</span>(∞) |
 | Live-Ankündigungen (je Plattform) ⁵ | <span class="j-yes">✓</span>(1) | <span class="j-yes">✓</span>(∞) | <span class="j-yes">✓</span>(∞) |
+| [Geplante Nachrichten](../dashboard/discord/geplante-nachrichten.md) ⁵ | <span class="j-yes">✓</span>(3) | <span class="j-yes">✓</span>(25) | <span class="j-yes">✓</span>(50) |
 | Eskalationsstufen | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Spielvorschläge | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Tickets | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |

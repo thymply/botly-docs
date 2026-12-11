@@ -23,7 +23,6 @@ Was fertig ist, steht im [Changelog](changelog.md).
 - **Bedienung:** Navigation und Eingabefelder lassen sich mit der Tastatur und mit Vorlese-Programmen bedienen.
 - **Feedback:** Mit dem Knopf **Wunsch oder Fehler** meldest du dich direkt aus dem Dashboard, dein Beitrag erscheint öffentlich im Forum unseres Community-Discords.
 - **Giveaway:** Die Giveaway-Arten **Aktive Chatter** und **Zufallszahl** kommen dazu, für Twitch und YouTube.
-- **Discord:** Botly schreibt Nachrichten zu einem festen Zeitpunkt oder in einem festen Abstand in deine Kanäle.
 - **Discord:** Deine eigenen Commands funktionieren auch im Discord, in den Kanälen, die du erlaubst.
 - **Doku:** Neue Schritt-für-Schritt-Anleitungen für häufige Aufgaben und Hilfeseiten für weitere Bereiche des Dashboards.
 

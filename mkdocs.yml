@@ -69,6 +69,7 @@ nav:
       - Temp-Voice: dashboard/discord/temp-voice.md
       - Reaction Roles: dashboard/discord/reaction-roles.md
       - "Live-Ankündigungen": dashboard/discord/live-ankuendigungen.md
+      - Geplante Nachrichten: dashboard/discord/geplante-nachrichten.md
       - Tickets: dashboard/discord/tickets.md
       - Bot-Nickname: dashboard/discord/bot-nickname.md
     - Geteilte Features: dashboard/geteilte-features.md

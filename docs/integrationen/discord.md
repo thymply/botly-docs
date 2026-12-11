@@ -20,7 +20,7 @@ Der Bot benötigt folgende Discord-Berechtigungen:
 
 | Berechtigung | Wofür |
 |-------------|-------|
-| Nachrichten senden | Chat, Welcome, Ankündigungen |
+| Nachrichten senden | Chat, Welcome, Ankündigungen, geplante Nachrichten |
 | Nachrichten verwalten | AutoMod (Löschen) |
 | Rollen verwalten | Reaction Roles |
 | Kanäle verwalten | Temp-Voice |

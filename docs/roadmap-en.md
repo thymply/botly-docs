@@ -23,7 +23,6 @@ Finished work is listed in the [changelog](changelog.md) (German).
 - **Accessibility:** Navigation and input fields work with the keyboard and with screen readers.
 - **Feedback:** With a button for ideas and bugs you report straight from the dashboard, and your post appears publicly in the forum of our community Discord.
 - **Giveaway:** Two new giveaway types, active chatters and random number, for Twitch and YouTube.
-- **Discord:** Botly posts messages at a set time or at a set interval in your channels.
 - **Discord:** Your custom commands also work in Discord, in the channels you allow.
 - **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.
 
