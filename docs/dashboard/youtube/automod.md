@@ -7,6 +7,9 @@ description: Automatische Chat-Moderation für YouTube-Livestreams.
 
 Schütze deinen YouTube-Chat mit den gleichen Filtern die du von Twitch kennst.
 
+!!! tip "Schritt-für-Schritt-Anleitung"
+    [AutoMod für Twitch und YouTube einrichten](../../beispiele/automod-einrichten.md)
+
 ## Verfügbare Filter
 
 YouTube AutoMod nutzt die gleichen Filter wie Twitch:
@@ -14,6 +17,8 @@ YouTube AutoMod nutzt die gleichen Filter wie Twitch:
 - **Spam-Filter** — Zu viele Nachrichten in kurzer Zeit
 - **Link-Filter** — URLs ohne Whitelist
 - **Caps-Filter** — Zu viele Großbuchstaben
+- **Duplikat-Filter** (Pro/Premium) — Dieselbe Nachricht mehrfach hintereinander, eigene Karte
+- **Zeichen-Wiederholung** (Pro/Premium) — Zu viele gleiche Zeichen hintereinander, eigene Karte
 - **Geblockte Begriffe** — Wortliste
 
 ## Voreinstellungen

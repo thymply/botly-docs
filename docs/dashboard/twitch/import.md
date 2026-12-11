@@ -7,6 +7,8 @@ description: Commands, Timer und Einstellungen von Nightbot, Fossabot, Moobot, S
 
 Du wechselst von einem anderen Bot zu Botly? Kein Problem — importiere deine bestehenden Commands mit wenigen Klicks.
 
+Du findest den Import im Twitch-Dashboard links in der Seitenleiste unter **Einstellungen** → **Import**. Dort gibt es für jede Quelle eine eigene Karte. Auf der Seite **Commands** startet der Knopf **Importieren** einen kürzeren Weg für Nightbot, Moobot, StreamElements und CSV; **Mehr Import-Optionen** führt dich zurück zur Seite **Import**.
+
 ## Unterstützte Quellen
 
 | Quelle | Methode | Commands | Timer | Regulars | AutoMod |
@@ -34,18 +36,16 @@ Der Nightbot-Import ist der umfangreichste — er holt automatisch alles über O
 
 ### Schritt für Schritt
 
-1. Gehe zu **Twitch Bot** → **Commands**
-2. Klicke auf **Import** (oben rechts)
-3. Wähle **Nightbot**
-4. Klicke auf **Mit Nightbot verbinden**
-5. Du wirst zu Nightbot weitergeleitet — bestätige den Zugriff
-6. Zurück in Botly siehst du eine **Vorschau** aller gefundenen Daten:
+1. Öffne **Twitch Bot** und klicke links unter **Einstellungen** auf **Import**
+2. Klicke in der Karte **Nightbot** auf **Mit Nightbot verbinden**
+3. Du wirst zu Nightbot weitergeleitet — bestätige den Zugriff
+4. Zurück in Botly klickst du in der Karte **Nightbot** auf **Import-Vorschau**. Du siehst eine **Vorschau** aller gefundenen Daten:
     - **Commands** mit konvertierten Variablen
     - **Timer** (werden als Auto-Timer-Commands importiert)
     - **Regulars** (deine Stammzuschauer)
     - **Spam Protection** (wird in AutoMod-Einstellungen übernommen)
-7. Wähle aus was du importieren möchtest
-8. Klicke auf **Importieren**
+5. Wähle aus was du importieren möchtest
+6. Klicke auf **Ausgewählte importieren**
 
 ### Variablen-Konvertierung
 
@@ -72,10 +72,11 @@ Nightbot-Variablen werden automatisch in Botly-Variablen umgewandelt:
 | `$(countdown DATUM)` | `{countdown:DATUM}` | Countdown |
 
 !!! warning "Nicht unterstützte Variablen"
-    Folgende Nightbot-Variablen können nicht konvertiert werden und der Command wird beim Import **deaktiviert**:
+    `$(eval ...)` (JavaScript-Ausdrücke) wird bei jedem Import **deaktiviert**: Botly führt keinen fremden Code aus. Die Vorschau zeigt dazu je Command einen Hinweis, der Text bleibt unverändert stehen. Das gilt für alle Quellen, auch wenn der Command in der Vorschau angehakt ist.
 
-    - `$(eval ...)` — JavaScript-Ausdrücke. Botly führt keinen fremden Code aus. Die Vorschau zeigt dazu je Command einen Hinweis, der Text bleibt unverändert stehen.
-    - `$(random ...)` — Zufallswerte
+    Beim Nightbot-Import schaltet die Vorschau außerdem Commands aus, die Variablen für YouTube, Abonnenten-Zahl, Song, aktuellen Song, Follower-Zahl oder Zuschauerzahl oder Vorlagen in doppelten geschweiften Klammern enthalten.
+
+    `$(random ...)` bleibt dagegen aktiv. Die Vorschau warnt nur, dass die Ausgabe von Nightbot abweichen kann.
 
     Du kannst diese Commands nach dem Import manuell anpassen.
 
@@ -104,14 +105,14 @@ Nightbot-Variablen werden automatisch in Botly-Variablen umgewandelt:
 
 ### Import in Botly
 
-1. Gehe zu **Twitch Bot** → **Commands** → **Import**
-2. Wähle **Fossabot**
-3. Lade die JSON-Datei hoch
+1. Öffne **Twitch Bot** und klicke links unter **Einstellungen** auf **Import**
+2. Klicke in der Karte **Fossabot** auf **Datei hochladen (JSON)**
+3. Wähle die JSON-Datei
 4. Prüfe die Vorschau — Variablen werden automatisch konvertiert
-5. Klicke auf **Importieren**
+5. Klicke auf **Ausgewählte importieren**
 
 !!! info "Unterstützte Variablen"
-    Fossabot nutzt die gleiche `$(variable)` Syntax wie Nightbot. Die meisten Variablen werden automatisch konvertiert. `$(eval ...)` wird nicht unterstützt.
+    Fossabot nutzt die gleiche `$(variable)` Syntax wie Nightbot. Die meisten Variablen werden automatisch konvertiert. Commands mit `$(eval ...)` importiert Botly ausgeschaltet.
 
 ---
 
@@ -125,11 +126,11 @@ Nightbot-Variablen werden automatisch in Botly-Variablen umgewandelt:
 
 ### Import in Botly
 
-1. Gehe zu **Twitch Bot** → **Commands** → **Import**
-2. Wähle **Moobot**
-3. Lade die JSON-Datei hoch
+1. Öffne **Twitch Bot** und klicke links unter **Einstellungen** auf **Import**
+2. Klicke in der Karte **Moobot** auf **Datei hochladen (JSON)**
+3. Wähle die JSON-Datei
 4. Prüfe die Vorschau
-5. Klicke auf **Importieren**
+5. Klicke auf **Ausgewählte importieren**
 
 ### Variablen-Konvertierung (Moobot)
 
@@ -160,11 +161,11 @@ Moobot nutzt ein eigenes Format mit Unterstrichen:
 
 ### Import in Botly
 
-1. Gehe zu **Twitch Bot** → **Commands** → **Import**
-2. Wähle **StreamElements**
-3. Lade die CSV-Datei hoch
+1. Öffne **Twitch Bot** und klicke links unter **Einstellungen** auf **Import**
+2. Klicke in der Karte **StreamElements** auf **Datei hochladen (CSV)**
+3. Wähle die CSV-Datei
 4. Prüfe die Vorschau
-5. Klicke auf **Importieren**
+5. Klicke auf **Ausgewählte importieren**
 
 StreamElements nutzt die `$(variable)` Syntax — die Konvertierung funktioniert wie bei Nightbot.
 
@@ -180,11 +181,11 @@ StreamElements nutzt die `$(variable)` Syntax — die Konvertierung funktioniert
 
 ### Import in Botly
 
-1. Gehe zu **Twitch Bot** → **Commands** → **Import**
-2. Wähle **Streamlabs**
-3. Lade die CSV-Datei hoch
+1. Öffne **Twitch Bot** und klicke links unter **Einstellungen** auf **Import**
+2. Klicke in der Karte **Streamlabs Cloudbot** auf **Datei hochladen (CSV)**
+3. Wähle die CSV-Datei
 4. Prüfe die Vorschau
-5. Klicke auf **Importieren**
+5. Klicke auf **Ausgewählte importieren**
 
 Streamlabs-spezifische Variablen wie `{user.name}` werden automatisch zu `{user}` konvertiert.
 
@@ -193,6 +194,8 @@ Streamlabs-spezifische Variablen wie `{user.name}` werden automatisch zu `{user}
 ## Manueller CSV-Import
 
 Du kannst Commands auch aus einer eigenen CSV-Datei importieren.
+
+Öffne dazu **Twitch Bot** → **Import** und klicke in der Karte **Universaler CSV/TSV Import** auf **Datei hochladen**.
 
 ### CSV-Format
 
@@ -230,7 +233,7 @@ Lade diese Vorlagen herunter und passe sie an:
 
 ## Nach dem Import
 
-- Importierte Commands sind sofort aktiv (außer solche mit nicht konvertierbaren Variablen)
+- Importierte Commands sind sofort aktiv (außer solche mit `$(eval ...)` und, beim Nightbot-Import, mit den oben genannten nicht übernehmbaren Variablen)
 - Prüfe die importierten Commands unter **Custom Commands**
 - Deaktivierte Commands haben einen Hinweis warum sie deaktiviert wurden
 - Du kannst alle importierten Commands nachträglich bearbeiten

@@ -7,14 +7,19 @@ description: Automatische Chat-Moderation — Spam, Links, Caps, Emotes und mehr
 
 AutoMod schützt deinen Chat automatisch vor Spam, unerwünschten Links, Caps-Lock und mehr. Alle Filter sind auf einen Blick konfigurierbar — mit Aktionen und Ausnahmen pro Filter.
 
+!!! tip "Schritt-für-Schritt-Anleitung"
+    [AutoMod für Twitch und YouTube einrichten](../../beispiele/automod-einrichten.md)
+
 ## Übersicht
 
 | Filter | Was wird erkannt | Standard (neue Konten) |
 |--------|-----------------|----------|
 | **Caps-Filter** | Zu viele Großbuchstaben | Aus |
 | **Emote-Filter** | Emote-Spam | Aus |
-| **Spam-Filter** | Nachrichtenflut + Duplikate | Aus |
+| **Spam-Filter** | Nachrichtenflut | Aus |
 | **Link-Filter** | URLs ohne Whitelist | Aus |
+| **Duplikat-Filter** (Pro/Premium) | Dieselbe Nachricht mehrfach hintereinander | Aus |
+| **Zeichen-Wiederholung** (Pro/Premium) | Zu viele gleiche Zeichen hintereinander | Aus |
 
 !!! note "Neue Konten starten mit allen Filtern aus"
     Bei neuen Konten sind alle AutoMod-Filter ausgeschaltet, auch der Spam-Filter. Schalte die Filter, die du brauchst, einzeln ein. Bestehende Konten behalten ihre bisherigen Einstellungen.
@@ -74,10 +79,26 @@ Erkennt Emote-Spam — Twitch-Emotes und Unicode-Emojis.
 | Aktion | 5m |
 | Ausnahme ab | VIP |
 
-Zusätzlich im Spam-Filter:
+## Duplikat-Filter
 
-- **Doppelte Nachrichten** — Max. 3 gleiche Nachrichten in 30 Sekunden
-- **Zeichen-Wiederholung** — Max. 15 gleiche Zeichen hintereinander (z.B. AAAAAAA)
+Eigene Karte, ab **Pro** — ohne passenden Tarif ist sie gesperrt. Sie erkennt dieselbe Nachricht, die jemand mehrfach hintereinander schickt.
+
+| Einstellung | Standard |
+|------------|---------|
+| Max. gleiche Nachrichten | 3 |
+| Zeitfenster | 30 Sekunden |
+
+Aktion und Ausnahme übernimmt dieser Filter vom Spam-Filter.
+
+## Zeichen-Wiederholung
+
+Eigene Karte, ab **Pro** — ohne passenden Tarif ist sie gesperrt. Sie erkennt Nachrichten mit vielen gleichen Zeichen hintereinander (z.B. AAAAAAA).
+
+| Einstellung | Standard |
+|------------|---------|
+| Max. Zeichen-Wiederholungen | 15 |
+
+Aktion und Ausnahme übernimmt dieser Filter vom Spam-Filter.
 
 ## Link-Filter
 
@@ -86,7 +107,7 @@ Zusätzlich im Spam-Filter:
 | Aktion | 5m |
 | Ausnahme ab | VIP |
 | Whitelist | youtube.com, twitch.tv, clips.twitch.tv |
-| !permit Dauer | 120 Sekunden |
+| !permit Dauer | 60 Sekunden |
 
 ### Whitelist
 
@@ -98,7 +119,7 @@ Mods können mit `!permit @username` einem User temporär Links erlauben:
 
 ```
 Mod:     !permit @viewer42
-Bot:     @viewer42 darf jetzt für 2 Minuten Links posten.
+Bot:     @viewer42 darf jetzt für 1 Minute Links posten.
 ```
 
 !!! note "!permit einschalten"
