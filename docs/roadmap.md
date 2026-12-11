@@ -18,7 +18,6 @@ Was fertig ist, steht im [Changelog](changelog.md).
 
 ## Als Nächstes
 
-- **Übersicht:** Statt der Plattform-Auswahl zeigt dir das Dashboard den Zustand jeder Plattform und deine nächsten Schritte, auch zu fehlenden Discord-Rechten.
 - **Dashboard:** Jeder Bereich bekommt eine eigene Adresse, damit Neuladen, Zurück und Lesezeichen im selben Bereich landen.
 - **Dashboard:** Profil, Abo, Clips und die übrigen Einzelseiten bekommen dieselbe Kopf- und Seitenleiste wie das Dashboard.
 - **Bedienung:** Navigation und Eingabefelder lassen sich mit der Tastatur und mit Vorlese-Programmen bedienen.
@@ -30,7 +29,6 @@ Was fertig ist, steht im [Changelog](changelog.md).
 
 ## Später
 
-- **Overlays:** Eine 4K-Leinwand (3840 × 2160) für Overlay-Links.
 - **Overlays:** Feste Bausteine im Overlay, zum Beispiel ein Zähler, Sound-Befehle oder ein laufendes Giveaway.
 - **Giveaway:** Der Gewinner-Dialog zeigt Follow-Dauer und Profilbild des Gewinners.
 - **Editoren:** Ein eigenes Recht, mit dem Editoren auch Alerts und den Alert-Editor bearbeiten.

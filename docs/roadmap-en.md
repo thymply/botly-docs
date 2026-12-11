@@ -18,7 +18,6 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 ## Next
 
-- **Overview:** Instead of the platform selection, the dashboard shows the state of each platform and your next steps, including missing Discord permissions.
 - **Dashboard:** Each section gets its own address, so reloading, going back and bookmarks land in the same section.
 - **Dashboard:** Profile, subscription, clips and the other single pages get the same header and sidebar as the dashboard.
 - **Accessibility:** Navigation and input fields work with the keyboard and with screen readers.
@@ -30,7 +29,6 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 ## Later
 
-- **Overlays:** A 4K canvas (3840 × 2160) for overlay links.
 - **Overlays:** Fixed overlay widgets, for example a counter, sound commands or a running giveaway.
 - **Giveaway:** The winner dialog shows the winner's follow age and profile picture.
 - **Editors:** A separate permission that lets editors also edit alerts and the alert editor.

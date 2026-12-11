@@ -26,8 +26,9 @@ Ganz oben findest du:
 
 Die Sidebar zeigt alle verfügbaren Features für die aktuell gewählte Plattform:
 
-- **Grüner Punkt** = Feature aktiv und funktionsfähig
-- **Grauer Punkt** = Feature deaktiviert oder nicht konfiguriert
+- **Farbiger Punkt** (in deiner Akzentfarbe) = Feature eingeschaltet
+- **Grauer Punkt** = Feature ausgeschaltet
+- **Kein Punkt** = Eintrag ohne An/Aus (z. B. Bot-Konto, Chat-Log)
 
 Die Features sind in Kategorien gruppiert (z.B. "Features", "Streaming", "Einstellungen").
 
@@ -45,18 +46,70 @@ Botly verwaltet drei Plattformen in einem Dashboard:
 2. **Twitch Bot** — Commands, Counter, AutoMod, Giveaways, Alerts
 3. **YouTube Bot** — Live-Erkennung, AutoMod, geteilte Commands
 
-Zum Wechseln klicke auf den **Plattform-Badge** im Header oder nutze die Bot-Auswahl auf der Startseite.
+Zum Wechseln klicke auf den **Plattform-Badge** im Header oder nutze die Plattform-Karten der Übersicht.
 
 !!! info "Geteilte Features"
     Einige Features (Commands, Counter, Giveaways) können für **beide** Chat-Plattformen gleichzeitig aktiv sein. Der Platform-Selector im jeweiligen Feature zeigt dir die Optionen: Twitch, YouTube oder Beide.
 
-## Startseite (Bot-Auswahl)
+## Übersicht
 
-Nach dem Login landest du auf der Startseite mit drei Karten:
+Nach dem Login landest du auf der **Übersicht**. Sie zeigt dir, wie deine Plattformen eingerichtet sind und was als Nächstes ansteht.
 
-- **Discord** — Wähle einen Server
-- **Twitch Bot** — Bot-Einstellungen öffnen
-- **YouTube Bot** — YouTube-Bot konfigurieren
+### Plattform-Karten
+
+Oben stehen drei Karten: **Discord**, **Twitch** und **YouTube**. Ein Klick auf eine Karte öffnet die Plattform. Unter dem Namen zeigt jede Karte den Zustand:
+
+- **Verbunden** oder **Nicht verbunden** (bei Twitch und YouTube mit dem Kanalnamen)
+- **Twitch:** welcher Bot gewählt ist (eigenes Bot-Konto oder myBotly) und ob er gerade im Chat deines Kanals ist (**Im Chat** oder **Nicht im Chat**, mit Pro oder Premium)
+- **YouTube:** ob der YouTube-Bot läuft (mit Pro oder Premium)
+- **Discord:** auf wie vielen deiner Server Botly eingerichtet ist
+- **Hinweis:** wie viele Warnungen in den nächsten Schritten zu dieser Plattform stehen
+- **Als Editor:** die Kanäle oder Server, die du für andere verwaltest
+
+### Nächste Schritte
+
+Unter den Karten steht die Liste **Nächste Schritte** mit dem Stand "x von y erledigt":
+
+- **Erledigte Punkte** sind grau und haben einen grünen Punkt.
+- **Hinweise und offene Punkte** stehen oben und haben einen Link **Öffnen**. Er führt direkt in den passenden Bereich, zum Beispiel in den Bereich Bot-Konto oder zu den Commands.
+- **Hinweise** (gelb) erklären, was fehlt, und haben ebenfalls einen Link.
+- Konnte ein Punkt gerade nicht geprüft werden, steht das darunter.
+
+Die Liste schaltet nichts selbst ein oder aus. Du entscheidest im jeweiligen Bereich, was du änderst.
+
+Geprüft werden unter anderem: Twitch-Kanal und Bot-Konto verbunden, Bot ist Moderator in deinem Kanal, Bot ist im Chat verbunden, YouTube-Kanal verbunden und YouTube-Bot läuft, Discord-Konto verbunden, Botly auf einem deiner Server eingerichtet, Bot-Rechte und Rollen-Reihenfolge je Server, Overlay-Link angelegt und erster eigener Command. Punkte, die nur mit Pro oder Premium gehen, erscheinen im Free-Tarif nicht.
+
+### Erneut prüfen
+
+Der Knopf **Erneut prüfen** fragt den aktuellen Stand neu ab und lädt dabei auch deine Discord-Serverliste neu. Danach ist er kurz gesperrt (etwa 15 Sekunden). Klickst du zu früh, siehst du an der Liste einen Hinweis, dass du kurz warten sollst.
+
+### Twitch: Bot im Chat
+
+Hast du ein Bot-Konto oder myBotly gewählt, prüft die Übersicht, ob der Bot gerade im Chat deines Kanals verbunden ist. Ohne Verbindung liest der Bot keine Befehle und sendet keine Nachrichten. Dann steht dort der Hinweis "Bot ist nicht in deinem Chat verbunden".
+
+Botly verbindet den Bot oft innerhalb weniger Minuten selbst neu. Klicke danach auf **Erneut prüfen**. Bleibt der Hinweis:
+
+- **Eigenes Bot-Konto:** Verbinde es im Bereich **Bot-Konto** neu.
+- **myBotly:** Verbinde im Bereich **Bot-Konto** ein eigenes Bot-Konto oder melde den Fehler über **Wunsch oder Fehler** oben im Dashboard.
+
+Der Link **Öffnen** führt in den Bereich **Bot-Konto**.
+
+### Discord: Rechte und Rollen
+
+Fehlen Botly auf einem Server Rechte, steht in der Liste zum Beispiel "Botly fehlen Rechte auf Mein Server: Nachrichten verwalten". Gib der Botly-Rolle diese Rechte in den Discord-Servereinstellungen unter **Rollen**.
+
+Botly kann eine Rolle nur vergeben, wenn seine höchste Rolle darüber steht. Vergibt Botly bei dir Rollen (Rolle beim Beitritt, Reaction Roles, Button-Rollen, Live-Rolle), ziehe die Botly-Rolle so: **Servereinstellungen → Rollen → Botly-Rolle nach oben ziehen**, über alle Rollen, die Botly vergeben soll.
+
+Die Übersicht prüft das je Server für alle Rollen, die Botly dort vergibt (die Rolle beim Beitritt nur, wenn sie eingeschaltet ist). Mögliche Hinweise:
+
+- **"Bot-Rolle steht unter Mitglied (Rolle beim Beitritt) auf Mein Server":** Die Rolle steht gleich hoch oder höher als die höchste Botly-Rolle. Ziehe die Botly-Rolle darüber.
+- **"Rolle … gibt es auf Mein Server nicht mehr":** Die Rolle wurde in Discord gelöscht. Wähle im Bereich eine vorhandene Rolle oder entferne die Einstellung.
+- **Botly fehlt das Recht Rollen verwalten:** Ohne dieses Recht vergibt Botly keine Rollen. Gib es der Botly-Rolle unter **Rollen**.
+
+Der Link **Öffnen** führt in den Bereich, aus dem die Rolle kommt (Willkommensnachrichten, Reaction Roles oder Live-Ankündigungen). Passt alles, steht dort "Rollen-Reihenfolge passt auf Mein Server".
+
+!!! info "Discord-Details"
+    Details zu einem Discord-Server (zum Beispiel fehlende Rechte) zeigt die Übersicht nur für Server, die beim Laden der Serverliste gerade geprüft wurden. Steht dort "Serverliste noch nicht geprüft", öffne die Serverliste oder klicke auf **Erneut prüfen**.
 
 In der Sidebar findest du außerdem: Tools, Clips Dashboard, Einladungscode und Abonnement.
 

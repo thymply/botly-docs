@@ -21,11 +21,14 @@ Mit Overlays zeigt Botly Stream-Events wie neue Follower oder Superchats als Ale
 
 Die Leinwand ist die Fläche, auf der Botly die Alerts anordnet. Wähle dieselbe Größe wie deine Browserquelle in OBS:
 
+- **3840 × 2160 (4K)**: nur mit Premium, mit Pro gesperrt
 - **1920 × 1080** (vorgewählt)
 - **1280 × 720**
 - **2560 × 1440**
 - **1080 × 1920 (Hochformat)**
-- **Eigene Größe…**: mindestens 320 × 240, höchstens 2560 × 1440 bzw. im Hochformat 1440 × 2560
+- **Eigene Größe…**: mindestens 320 × 240, höchstens 2560 × 1440 bzw. im Hochformat 1440 × 2560; mit Premium bis 3840 × 2160 bzw. 2160 × 3840
+
+Wechselst du von Premium zu Pro, bleibt ein schon gespeicherter 4K-Link lesbar. Eine neue 4K-Größe kannst du dann nicht mehr einstellen.
 
 Bei einem bestehenden Link änderst du die Größe in der Liste über **Größe ändern**. Lade danach in OBS die Browserquelle neu (Rechtsklick → **Aktualisieren**). Links, die vor dieser Funktion entstanden sind, zeigen „Leinwand: nicht festgelegt“ und füllen die Browserquelle wie bisher.
 
