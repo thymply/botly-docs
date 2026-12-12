@@ -4,6 +4,7 @@
 
 ## 12.12.2026
 
+- **Neu:** Kanalpunkte „VIP auf Zeit“: eigene Antworttexte für Mods und Streamer sowie für Zuschauer, die schon VIP sind. Die Kanalpunkte gehen in beiden Fällen zurück.
 - **Neu:** Geplante Nachrichten im Discord: Botly sendet einen Text einmalig zu einem festen Zeitpunkt oder regelmäßig (alle 10 Minuten bis alle 30 Tage) in einen Kanal deines Servers. Free bis 3, Pro bis 25, Premium bis 50 je Server.
 - **Verbessert:** Geplante Nachrichten im Discord haben jetzt eine eigene Hilfeseite, erreichbar über „Hilfe“ im Bereich.
 
