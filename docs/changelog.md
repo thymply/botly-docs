@@ -2,6 +2,10 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 12.12.2026
+
+- **Verbessert:** Geplante Nachrichten im Discord haben jetzt eine eigene Hilfeseite, erreichbar über „Hilfe“ im Bereich.
+
 ## 11.12.2026
 
 - **Neu:** Die Startseite heißt jetzt „Übersicht“: Je Plattform siehst du, ob alles verbunden ist und der Bot läuft, dazu eine Liste „Nächste Schritte“ mit direkten Links, auch für Bot-Rechte und Rollen-Reihenfolge im Discord.
