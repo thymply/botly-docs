@@ -2,6 +2,18 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 13.12.2026
+
+- **Neu:** Jeder Bereich im Dashboard hat eine eigene Adresse: Lesezeichen, Neuladen, Zurück und Vor bleiben im Bereich.
+- **Neu:** Discord: eigene Befehle je Server. Du legst fest, in welchen Kanälen Botly antwortet und welche Rollen einen Befehl nutzen dürfen.
+- **Neu:** Giveaway: neue Art „Aktive Chatter“ für Twitch und YouTube. Wer während des Giveaways im Chat schreibt, nimmt teil; Broadcaster, Moderatoren und eigene Bot-Konten nehmen nicht teil.
+- **Neu:** Alert-Editor: Titel und Nachricht färbst du Wort für Wort, die Nachricht darf drei Zeilen haben. Eigene Titel erscheinen genau so, wie du sie schreibst. Lade die Browserquelle in OBS einmal neu.
+- **Verbessert:** Overlay-Links stecken jetzt in deinen Alert-Boxen und entstehen beim Anlegen. Unter **Alerts** siehst du alle Boxen, die Alerts stellst du in der Box ein, samt Test in OBS. Die Seite „Tools“ entfällt.
+- **Verbessert:** Reaktionen auf Kanalpunkte-Belohnungen stellst du jetzt an einem Ort ein: im Alert-Editor. Der Belohnungsdialog enthält nur noch die Twitch-Felder und VIP auf Zeit.
+- **Verbessert:** Alert-Editor: Ein Klick in einen Platzhalter wie {user} färbt ihn ganz, der Overlay-Link steht oben links und die linke Spalte bleibt beim Scrollen stehen.
+- **Verbessert:** Das Dashboard lässt sich mit der Tastatur und mit Vorlese-Programmen bedienen: Seitenleiste, Felder, Bot-Listen und Dialoge (Escape schließt).
+- **Verbessert:** Die Datenschutzerklärung ist aktualisiert (Stand 13. Dezember 2026): Abschnitt Speicherung im Browser.
+
 ## 12.12.2026
 
 - **Neu:** Kanalpunkte „VIP auf Zeit“: eigene Antworttexte für Mods und Streamer sowie für Zuschauer, die schon VIP sind. Die Kanalpunkte gehen in beiden Fällen zurück.

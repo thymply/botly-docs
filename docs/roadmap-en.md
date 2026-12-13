@@ -18,12 +18,9 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 ## Next
 
-- **Dashboard:** Each section gets its own address, so reloading, going back and bookmarks land in the same section.
 - **Dashboard:** Profile, subscription, clips and the other single pages get the same header and sidebar as the dashboard.
-- **Accessibility:** Navigation and input fields work with the keyboard and with screen readers.
 - **Feedback:** With a button for ideas and bugs you report straight from the dashboard, and your post appears publicly in the forum of our community Discord.
-- **Giveaway:** Two new giveaway types, active chatters and random number, for Twitch and YouTube.
-- **Discord:** Your custom commands also work in Discord, in the channels you allow.
+- **Giveaway:** A new giveaway type, random number, for Twitch and YouTube.
 - **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.
 
 ## Later
