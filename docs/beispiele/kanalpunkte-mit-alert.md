@@ -16,23 +16,24 @@ description: Schritt für Schritt eine Twitch-Kanalpunkte-Belohnung anlegen, die
 
 ## Schritt für Schritt
 
-### 1. Overlay-Link anlegen
+### 1. Alert-Box anlegen
 
-1. Öffne **Twitch Bot** und klicke links auf **Kanalpunkte**.
-2. Klicke oben auf **Overlay-Links verwalten**. Botly öffnet **Tools**.
-3. Wähle in der Karte **Overlays** die **Leinwand**, also die Größe deiner Szene, z. B. 1920 × 1080.
-4. Gib eine **Bezeichnung** ein, z. B. „Hauptszene“.
-5. Klicke auf **Overlay erstellen** und danach beim neuen Link auf **Kopieren**.
+1. Öffne **Twitch Bot** und klicke links auf **Alerts**.
+2. Klicke auf **Neue Alert-Box**.
+3. Trage unter **Name der Alert-Box** einen Namen ein, z. B. „Hauptszene“, und wähle die **Leinwand**, also die Größe deiner Szene, z. B. 1920 × 1080.
+4. Klicke auf **Anlegen**. Botly legt die Box mit ihrem Overlay-Link an.
+5. Klicke bei der Box auf **Öffnen** und oben links in der Karte **Overlay-Link dieser Box** auf **Link kopieren**.
 6. Füge in OBS eine Quelle vom Typ **Browser** hinzu. Trage den Link als URL ein, dazu dieselbe Breite und Höhe wie die Leinwand.
 
-Hast du schon einen Overlay-Link in OBS, überspringe diesen Schritt.
+Hast du schon eine Alert-Box in OBS, überspringe diesen Schritt.
 
 ### 2. Kanalpunkte-Alerts einschalten
 
-1. Öffne **Twitch Bot** und klicke links auf **Alerts**.
-2. Schalte in der Zeile **Kanalpunkte** den Schalter ein.
-3. Stelle bei Bedarf die **Dauer (Sekunden)** ein.
-4. Klicke auf **Speichern**.
+1. Öffne unter **Alerts** die Alert-Box mit **Öffnen**.
+2. Wähle links in der Gruppe **Twitch** den Alert **Kanalpunkte**.
+3. Schalte im Bereich **Allgemein** **Aktiv in dieser Box** ein.
+4. Stelle bei Bedarf die **Dauer (Sekunden)** ein.
+5. Klicke auf **Speichern**.
 
 ### 3. Belohnung anlegen
 
@@ -49,7 +50,7 @@ Hast du schon einen Overlay-Link in OBS, überspringe diesen Schritt.
 1. Klicke im Dialog unter **Anzeige im Overlay** auf **Test im Overlay**.
 2. Botly meldet „Test an das Overlay gesendet.“ und der Alert erscheint in deiner OBS-Browserquelle.
 
-Du kannst auch unter **Alerts** in der Zeile **Kanalpunkte** auf **Test** klicken.
+Du kannst auch im Alert-Editor beim Alert **Kanalpunkte** auf **Test-Alert senden** klicken.
 
 ### Variablen für Alert-Text und Chat-Antwort
 
@@ -67,13 +68,13 @@ Du kannst auch unter **Alerts** in der Zeile **Kanalpunkte** auf **Test** klicke
 | „Kanalpunkte gibt es ab Pro.“ | Der Bereich braucht Pro oder Premium. |
 | „Kanalpunkte gibt es nur für Twitch-Affiliates und -Partner.“ | Twitch vergibt Kanalpunkte erst ab Affiliate. Botly kann das nicht umgehen. |
 | „Botly fehlt die Twitch-Berechtigung für Kanalpunkte.“ | Verbinde deinen Twitch-Kanal neu und bestätige dabei alle Rechte. |
-| „Du hast noch keinen Overlay-Link.“ | Lege zuerst wie in Schritt 1 unter **Tools** → **Overlays** einen Link an. |
-| „Kanalpunkte-Alerts sind aus, der Test wird nicht gezeigt.“ | Schalte unter **Alerts** den Typ **Kanalpunkte** ein und klicke auf **Speichern**. |
+| „Du hast noch keine Alert-Box.“ | Lege zuerst wie in Schritt 1 unter **Alerts** eine Alert-Box an und füge ihren Link in OBS ein. |
+| „Kanalpunkte-Alerts sind aus, der Test wird nicht gezeigt.“ | Schalte den Alert **Kanalpunkte** in einer Alert-Box mit **Aktiv in dieser Box** ein und klicke auf **Speichern**. |
 | „Overlay-Alert zeigen“ ist bei dieser Belohnung aus | Schalte **Overlay-Alert zeigen** in der Belohnung ein und speichere. |
-| Test gesendet, aber in OBS nichts zu sehen | Die Browserquelle muss in der aktiven Szene sichtbar sein. Prüfe auch, ob der richtige Overlay-Link in OBS steht. |
+| Test gesendet, aber in OBS nichts zu sehen | Die Browserquelle muss in der aktiven Szene sichtbar sein. Prüfe auch, ob in OBS der Link der Alert-Box steht, in der Kanalpunkte aktiv sind. |
 | Titel oder Kosten lassen sich nicht ändern („Nicht von Botly“) | Die Belohnung wurde auf Twitch oder mit einem anderen Werkzeug angelegt. Titel und Kosten änderst du dann auf Twitch. Alert und Chat-Antwort stellst du trotzdem in Botly ein. |
 
 ## Mehr dazu
 
 - Belohnungen verwalten, Editoren, alle Felder: [Kanalpunkte](../dashboard/twitch/kanalpunkte.md)
-- Overlay-Links, OBS und Alert-Gestaltung: [Overlays & Alerts](../dashboard/overlays-alerts.md)
+- Alert-Boxen, Overlay-Links, OBS und Alert-Gestaltung: [Overlays & Alerts](../dashboard/overlays-alerts.md)

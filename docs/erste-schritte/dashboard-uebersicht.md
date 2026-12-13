@@ -51,6 +51,17 @@ Zum Wechseln klicke auf den **Plattform-Badge** im Header oder nutze die Plattfo
 !!! info "Geteilte Features"
     Einige Features (Commands, Counter, Giveaways) können für **beide** Chat-Plattformen gleichzeitig aktiv sein. Der Platform-Selector im jeweiligen Feature zeigt dir die Optionen: Twitch, YouTube oder Beide.
 
+## Adresse je Bereich
+
+Jeder Bereich im Dashboard hat eine eigene Adresse in der Adresszeile deines Browsers, zum Beispiel `/twitch/commands`, `/youtube/giveaway` oder bei Discord `/discord/<Server-ID>/welcome`. Bearbeitest du als Editor den Kanal eines anderen Streamers, steht sein Kanal in der Adresse, z. B. `/twitch/kanal/<Name>/commands`.
+
+- **Lesezeichen:** Speichere einen Bereich als Lesezeichen und öffne ihn später direkt.
+- **Neuladen:** Nach dem Neuladen bist du wieder im selben Bereich. Das gilt auch beim Wechsel der Sprache.
+- **Zurück und Vor:** Die Knöpfe deines Browsers springen zwischen den Bereichen, die du geöffnet hast. Hast du ungespeicherte Änderungen, fragt Botly vorher nach.
+- **Anmeldung:** Öffnest du eine Adresse ohne Anmeldung und meldest dich gleich danach an, bringt dich Botly in diesen Bereich.
+
+Gehört eine Adresse zu einem Kanal oder Server, auf den du keinen Zugriff hast oder den Botly nicht kennt, öffnet Botly die nächsthöhere Ebene und zeigt einen Hinweis.
+
 ## Übersicht
 
 Nach dem Login landest du auf der **Übersicht**. Sie zeigt dir, wie deine Plattformen eingerichtet sind und was als Nächstes ansteht.
@@ -77,7 +88,7 @@ Unter den Karten steht die Liste **Nächste Schritte** mit dem Stand "x von y er
 
 Die Liste schaltet nichts selbst ein oder aus. Du entscheidest im jeweiligen Bereich, was du änderst.
 
-Geprüft werden unter anderem: Twitch-Kanal und Bot-Konto verbunden, Bot ist Moderator in deinem Kanal, Bot ist im Chat verbunden, YouTube-Kanal verbunden und YouTube-Bot läuft, Discord-Konto verbunden, Botly auf einem deiner Server eingerichtet, Bot-Rechte und Rollen-Reihenfolge je Server, Overlay-Link angelegt und erster eigener Command. Punkte, die nur mit Pro oder Premium gehen, erscheinen im Free-Tarif nicht.
+Geprüft werden unter anderem: Twitch-Kanal und Bot-Konto verbunden, Bot ist Moderator in deinem Kanal, Bot ist im Chat verbunden, YouTube-Kanal verbunden und YouTube-Bot läuft, Discord-Konto verbunden, Botly auf einem deiner Server eingerichtet, Bot-Rechte und Rollen-Reihenfolge je Server, Alert-Box angelegt und erster eigener Command. Punkte, die nur mit Pro oder Premium gehen, erscheinen im Free-Tarif nicht.
 
 ### Erneut prüfen
 
@@ -111,7 +122,7 @@ Der Link **Öffnen** führt in den Bereich, aus dem die Rolle kommt (Willkommens
 !!! info "Discord-Details"
     Details zu einem Discord-Server (zum Beispiel fehlende Rechte) zeigt die Übersicht nur für Server, die beim Laden der Serverliste gerade geprüft wurden. Steht dort "Serverliste noch nicht geprüft", öffne die Serverliste oder klicke auf **Erneut prüfen**.
 
-In der Sidebar findest du außerdem: Tools, Clips Dashboard, Einladungscode und Abonnement.
+In der Sidebar findest du außerdem: Clips Dashboard, Einladungscode und Abonnement. Overlay-Links findest du in den Alert-Boxen unter **Twitch Bot** → **Alerts** bzw. **YouTube Bot** → **Alerts**.
 
 ## Sprache umschalten
 

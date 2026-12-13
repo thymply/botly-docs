@@ -1,76 +1,84 @@
 ---
 title: Overlays & Alerts
-description: Overlay-Link erstellen, in OBS als Browserquelle einbinden und Alerts für Twitch und YouTube einstellen.
+description: Alert-Boxen anlegen, ihren Overlay-Link in OBS als Browserquelle einbinden und Alerts für Twitch und YouTube je Box einstellen.
 ---
 
 # Overlays & Alerts
 
-Mit Overlays zeigt Botly Stream-Events wie neue Follower oder Superchats als Alert direkt in deinem Stream. Du brauchst dafür keine zusätzliche Software: Botly erzeugt einen Overlay-Link, den du in OBS als Browserquelle einfügst.
+Mit Overlays zeigt Botly Stream-Events wie neue Follower oder Superchats als Alert direkt in deinem Stream. Du brauchst dafür keine zusätzliche Software.
+
+Alles läuft über **Alert-Boxen**. Eine Alert-Box ist eine Browserquelle in OBS mit eigenem Overlay-Link. In der Box legst du fest, welche Alerts sie zeigt und wie sie aussehen. Den Link erzeugt Botly automatisch, wenn du die Box anlegst.
 
 !!! info "Ab Pro"
-    Overlays und Alerts sind ab dem **Pro**-Plan verfügbar (auch in **Premium**). Im Free-Plan zeigt die Overlay-Karte unter **Tools** stattdessen einen Link zum Upgrade.
+    Overlays und Alerts gibt es ab **Pro** (auch in **Premium**). Mit Pro hast du bis zu 3 Alert-Boxen, mit Premium bis zu 5. Im Free-Plan zeigt der Bereich **Alerts** den Hinweis „Overlays sind ab Pro verfügbar.“
 
-## Schritt 1: Overlay-Link erstellen
+## Schritt 1: Alert-Box anlegen
 
-1. Öffne im Dashboard unter **Allgemein** den Bereich **Tools**
-2. Gib in der Karte **Overlays** eine **Bezeichnung** ein (z. B. "Hauptszene"), sie ist Pflicht
-3. Wähle die **Leinwand**, also die Größe deiner Szene (siehe unten)
-4. Klicke auf **Overlay erstellen**
+1. Öffne **Twitch Bot** → **Alerts** oder **YouTube Bot** → **Alerts**. Beide Bereiche zeigen dieselben Alert-Boxen.
+2. Klicke auf **Neue Alert-Box**.
+3. Trage unter **Name der Alert-Box** einen Namen ein, z. B. „Hauptszene“. Der Name ist Pflicht.
+4. Wähle die **Leinwand** (siehe unten).
+5. Klicke auf **Anlegen**.
+
+Botly legt die Box zusammen mit ihrem Overlay-Link an. Deine erste Box wird die **Standard-Box**.
+
+Über der Liste siehst du, wie viele Boxen du hast, z. B. „1 von 3 Alert-Boxen“.
 
 ### Leinwand
 
-Die Leinwand ist die Fläche, auf der Botly die Alerts anordnet. Wähle dieselbe Größe wie deine Browserquelle in OBS:
+Die Leinwand ist die Fläche, auf der Botly die Alerts anordnet. Wähle dieselbe Größe wie die Browserquelle in OBS:
 
 - **3840 × 2160 (4K)**: nur mit Premium, mit Pro gesperrt
+- **2560 × 1440**
 - **1920 × 1080** (vorgewählt)
 - **1280 × 720**
-- **2560 × 1440**
 - **1080 × 1920 (Hochformat)**
-- **Eigene Größe…**: mindestens 320 × 240, höchstens 2560 × 1440 bzw. im Hochformat 1440 × 2560; mit Premium bis 3840 × 2160 bzw. 2160 × 3840
+- **Eigene Größe**: mindestens 320 × 240, höchstens 2560 × 1440 bzw. im Hochformat 1440 × 2560; mit Premium bis 3840 × 2160 bzw. 2160 × 3840
 
-Wechselst du von Premium zu Pro, bleibt ein schon gespeicherter 4K-Link lesbar. Eine neue 4K-Größe kannst du dann nicht mehr einstellen.
+Die Leinwand einer bestehenden Box änderst du im Alert-Editor in der Karte **Overlay-Link dieser Box** mit **Leinwand ändern**. Lade danach in OBS die Browserquelle neu (Rechtsklick → **Aktualisieren**).
 
-Bei einem bestehenden Link änderst du die Größe in der Liste über **Größe ändern**. Lade danach in OBS die Browserquelle neu (Rechtsklick → **Aktualisieren**). Links, die vor dieser Funktion entstanden sind, zeigen „Leinwand: nicht festgelegt“ und füllen die Browserquelle wie bisher.
+Wechselst du von Premium zu Pro, bleibt eine schon gespeicherte 4K-Leinwand erhalten. Eine neue 4K-Größe kannst du dann nicht mehr einstellen.
 
-Jeder Link erscheint danach in der Liste mit:
+## Schritt 2: Link kopieren und in OBS einbinden
+
+1. Klicke bei der Box auf **Öffnen**. Der Alert-Editor öffnet sich.
+2. Oben in der linken Spalte steht die Karte **Overlay-Link dieser Box**. Klicke auf **Link kopieren**.
+3. Füge in OBS in deiner Szene eine neue Quelle vom Typ **Browser** hinzu.
+4. Trage den kopierten Link als **URL** ein, dazu dieselbe Breite und Höhe wie die Leinwand, und bestätige.
+
+Vom Link zeigt Botly nur die letzten vier Zeichen. So kann ihn niemand im Stream mitlesen, wenn dein Dashboard zu sehen ist.
+
+Erlaubt dein Browser das Kopieren nicht, öffnet sich der Dialog **Link manuell kopieren**. Klicke dort auf **Link anzeigen** und kopiere den Link selbst. Zeige ihn dabei nicht im Stream.
+
+In der Karte findest du außerdem:
 
 | Anzeige / Knopf | Bedeutung |
 |-----------------|-----------|
-| **Zuletzt verbunden** | Wann der Link zuletzt geöffnet wurde, z. B. von OBS ("noch nie verbunden", solange er nirgends eingebunden ist) |
-| **bedient** | Welche Alert-Typen der Link zeigt (beim Standard-Link alle nicht anders zugeordneten Typen, sonst die zugeordneten; ohne Zuordnung „keine Typen“) |
-| **Kopieren** | Kopiert den Link in die Zwischenablage |
-| **Neu erzeugen** | Erzeugt einen neuen Link — der alte wird sofort ungültig und muss in OBS ersetzt werden |
-| **Widerrufen** | Macht den Link dauerhaft unbrauchbar |
+| **Zuletzt verbunden** | Wann der Link zuletzt geöffnet wurde, z. B. von OBS („Noch nie verbunden“, solange er nirgends eingebunden ist) |
+| **Neu erzeugen** | Erzeugt nach einer Rückfrage einen neuen Link. Der alte funktioniert sofort nicht mehr, trage den neuen in OBS ein |
+| **Leinwand ändern** | Ändert die Größe der Leinwand dieser Box |
 
 !!! warning "Link geheim halten"
     Wer den Overlay-Link kennt, sieht deine Alerts. Zeige ihn nicht im Stream. Ist er doch öffentlich geworden, klicke auf **Neu erzeugen**.
 
-## Schritt 2: Link in OBS einbinden
-
-1. Klicke beim Overlay-Link auf **Kopieren**
-2. Füge in OBS in deiner Szene eine neue Quelle vom Typ **Browser** hinzu
-3. Trage den kopierten Link als **URL** ein und bestätige
-
 !!! tip "Quelle sichtbar lassen"
-    Ist bei der Browserquelle "Herunterfahren wenn nicht sichtbar" aktiv, muss die Quelle in der aktiven Szene sichtbar sein, damit Alerts erscheinen.
+    Ist bei der Browserquelle „Herunterfahren wenn nicht sichtbar“ aktiv, muss die Quelle in der aktiven Szene sichtbar sein, damit Alerts erscheinen.
 
-## Schritt 3: Alerts einschalten
+## Schritt 3: Alerts in der Box einschalten
 
-Die Alerts stellst du je Plattform ein: **Twitch Bot** → **Alerts** bzw. **YouTube Bot** → **Alerts**. Oben auf der Seite findest du einen Hinweis mit dem Link **Zu den Overlays**, der dich zu **Tools** → **Overlays** führt.
-
-!!! note "Neue Alerts starten ausgeschaltet"
-    Neu eingerichtete Alert-Typen sind ausgeschaltet. Schalte nur die Typen ein, die du im Stream sehen willst. Hattest du schon einen Overlay-Link, bevor diese Regel galt, bleiben deine Alerts so eingestellt wie bisher.
-
-Für jeden Typ gibt es eine Zeile mit:
+Im Alert-Editor stehen links unter dem Overlay-Link die Alert-Box und darunter die Alerts in zwei Gruppen: **Twitch** und **YouTube**. Die linke Spalte bleibt beim Scrollen stehen. Eine Box zeigt Alerts beider Plattformen. Wähle einen Alert aus. Rechts im Bereich **Allgemein** stellst du ein:
 
 | Einstellung | Beschreibung |
 |-------------|-------------|
-| **Schalter** | Alert-Typ ein oder aus. Ausgeschaltete Typen sendet Botly gar nicht an das Overlay |
-| **Dauer (Sekunden)** | Wie lange der Alert sichtbar bleibt, 2 bis 15 Sekunden |
-| **Overlay-Link** | Welcher deiner Links den Typ zeigt (nur wenn du schon einen Link erstellt hast) |
-| **Test** | Sendet einen Test-Alert dieses Typs an deine Overlays |
+| **Aktiv in dieser Box** | Zeigt diese Box den Alert? Der Schalter gilt nur für die gewählte Box |
+| **Dauer (Sekunden)** | Wie lange der Alert sichtbar bleibt, 2 bis 15 Sekunden. Die Dauer gilt in allen Alert-Boxen |
+| **Bei verschenkten Abos nur den Geschenk-Alert zeigen** | Nur bei **Neues Abo** und **Sub-Geschenk**. Wirkt nur, wenn der Alert **Sub-Geschenk** eingeschaltet ist |
+| **Test-Alert senden** | Sendet einen Test-Alert an die Browserquelle dieser Box in OBS |
 
-Klicke danach auf **Speichern**. Die Einstellungen gelten für alle deine Overlay-Links.
+Klicke danach auf **Speichern**.
+
+!!! note "Neue Alerts starten ausgeschaltet"
+    Neu eingerichtete Alerts sind ausgeschaltet. Schalte nur die Alerts ein, die du im Stream sehen willst.
 
 ### Alert-Typen
 
@@ -86,23 +94,45 @@ Klicke danach auf **Speichern**. Die Einstellungen gelten für alle deine Overla
 | YouTube | Super-Sticker | 6 Sekunden |
 | YouTube | Neues Mitglied | 5 Sekunden |
 
-### Mehrere Overlay-Links
-
-Dein ältester Link ist der **Standard-Link**. Erstellst du weitere Links (z. B. für eine zweite Szene), ordnest du im Bereich **Alerts** über das Feld **Overlay-Link** einzelne Typen einem dieser Links zu. Jeder Alert erscheint nur einmal: Ein weiterer Link zeigt genau die ihm zugeordneten Typen, der Standard-Link alle übrigen. Ein weiterer Link ohne Zuordnung zeigt nichts. Widerrufst du den Standard-Link, wird der nächstälteste Link zum Standard-Link und übernimmt dessen Typen.
-
 ## Testen
 
-Klicke beim gewünschten Typ auf **Test** — der Alert erscheint in deiner Browserquelle. Unter **Live-Vorschau** siehst du den Standard-Link direkt im Dashboard, auch ohne OBS (sobald du einen Link erstellt hast). Die Vorschau passt ihre Höhe an den Alert an, auch mit großem Bild.
+Klicke im Alert-Editor bei einem Alert auf **Test-Alert senden**. Der Alert erscheint in der Browserquelle dieser Box.
 
-!!! info "Test bei ausgeschaltetem Typ"
-    Ist der Typ ausgeschaltet, sendet Botly keinen Test und zeigt den Hinweis "Dieser Alert ist ausgeschaltet. Schalte ihn ein und speichere, um ihn zu testen." Der Test richtet sich nach den gespeicherten Einstellungen — schalte den Typ also ein und klicke zuerst auf **Speichern**.
+!!! info "Test bei ausgeschaltetem Alert"
+    Ist der Alert in dieser Box nicht aktiv, sendet Botly keinen Test und zeigt den Hinweis „Dieser Alert ist in dieser Box nicht aktiv. Schalte „Aktiv in dieser Box“ ein und speichere, um ihn zu testen.“ Der Test richtet sich nach dem gespeicherten Stand. Schalte den Alert also ein und klicke zuerst auf **Speichern**.
+
+## Mehrere Alert-Boxen
+
+Mit mehreren Boxen zeigst du Alerts an verschiedenen Stellen, z. B. in zwei Szenen. Jede Box hat ihren eigenen Link und ihre eigene Gestaltung.
+
+Unter **Alerts** siehst du alle Boxen auf einen Blick. Je Box stehen dort:
+
+- der Name, bei der Standard-Box mit dem Kennzeichen **Standard**
+- wie viele Alerts je Plattform aktiv sind, z. B. „Twitch: 4 von 6 aktiv“
+- das Ende des Links („Link …abcd“) und wann er zuletzt verbunden war
+- die Leinwand
+- die Knöpfe **Öffnen**, **Umbenennen** und **Löschen**
+
+Ein Alert darf in mehreren Boxen aktiv sein. Dann erscheint er in jeder dieser Boxen, und die Übersicht warnt mit „In mehreren Boxen aktiv: …“.
+
+**Standard-Box:** Nur die Standard-Box sendet Chat-Nachrichten zu Alerts. Ihre Chat-Nachrichten bearbeitest du deshalb nur dort. Die Standard-Box lässt sich nicht löschen.
+
+**Box löschen:** Nach einer Rückfrage funktioniert der Overlay-Link der Box nicht mehr. Ihre eigene Gestaltung und ihre Dateien werden gelöscht. Alerts, die danach in keiner Box mehr aktiv sind, nennt Botly in der Meldung.
+
+**Grenze:** Wechselst du von Premium zu Pro und hast mehr als 3 Boxen, bleiben alle Boxen erhalten. Neue Boxen legst du erst an, wenn du unter der Grenze bist.
+
+## Ohne Alert-Editor (Pro)
+
+Auch mit Pro öffnest du jede Box mit **Öffnen**. Dort gehen **Allgemein** (Aktiv, Dauer, Test), die Chat-Nachricht und der Overlay-Link. Die Gestaltung (Vorschau, Varianten, Texte, Bilder, Töne) gibt es mit Premium.
+
+Auf schmalen Bildschirmen, z. B. am Handy, gehen Ein- und Ausschalten, Dauer, Test und der Overlay-Link ebenfalls. Zum Gestalten öffne Botly im Browser am Computer.
 
 ## Alerts gestalten (Alert-Editor)
 
 !!! info "Premium"
-    Der Alert-Editor ist im **Premium**-Plan enthalten. In Pro öffnet der Knopf **Gestalten** den Hinweis zum Upgrade.
+    Die Gestaltung im Alert-Editor ist im **Premium**-Plan enthalten. Mit Pro zeigt der Editor an dieser Stelle den Hinweis zum Upgrade.
 
-Klicke in der Zeile eines Alert-Typs auf **Gestalten**. Im Dialog stellst du für diesen Typ ein:
+Öffne die Box mit **Öffnen** und wähle links den Alert. In der Mitte siehst du die Vorschau, rechts stellst du für diesen Alert ein:
 
 | Bereich | Einstellung |
 |---------|-------------|
@@ -111,13 +141,15 @@ Klicke in der Zeile eines Alert-Typs auf **Gestalten**. Im Dialog stellst du fü
 | **Bild** | Eigenes Bild hochladen (PNG, JPEG, GIF oder WebP, höchstens 5 MB und 4096 × 4096 Pixel), Schalter **Bild anzeigen** |
 | **Ton** | **Standard-Ton**, **Kein Ton** oder **Eigener Ton** (MP3, OGG oder WAV, höchstens 2 MB), dazu die **Lautstärke** |
 
-**Schriften:** Systemschrift, DM Sans, Sora, Serifenschrift, Festbreitenschrift, Montserrat, Poppins, Bebas Neue, Bangers, Press Start 2P, Orbitron und Permanent Marker. Jede Schrift erscheint in der Auswahl in ihrem eigenen Aussehen, die Zeile darunter zeigt Deinen Titel als Vorschau. Bebas Neue und Bangers schreiben nur Großbuchstaben. Alle Schriften liegen auf dem Botly-Server, das Overlay lädt nichts von Dritten nach.
+**Schriften:** Systemschrift, DM Sans, Sora, Serifenschrift, Festbreitenschrift, Montserrat, Poppins, Bebas Neue, Bangers, Press Start 2P, Orbitron und Permanent Marker. Jede Schrift erscheint in der Auswahl in ihrem eigenen Aussehen, die Zeile darunter zeigt deinen Titel als Vorschau. Bebas Neue und Bangers schreiben nur Großbuchstaben. Alle Schriften liegen auf dem Botly-Server, das Overlay lädt nichts von Dritten nach.
 
-Klicke danach auf **Speichern**. Mit **Test-Alert senden** prüfst du den gespeicherten Stand in OBS. **Zurücksetzen** stellt den Standard-Look wieder her und löscht das hochgeladene Bild und den Ton dieses Typs.
+Klicke danach auf **Speichern**. Mit **Test-Alert senden** prüfst du den gespeicherten Stand in OBS. **Zurücksetzen** stellt den Standard-Look wieder her und löscht das hochgeladene Bild und den Ton dieses Alerts.
+
+Eine neue Box nutzt zuerst die Gestaltung der Standard-Box. Beim ersten Speichern bekommt sie eine eigene Kopie, die Standard-Box bleibt unverändert.
 
 ### Variablen
 
-In den Vorlagen setzt Botly echte Werte ein, z. B. den Namen der Person, die gefolgt ist. Ein Klick auf eine Variable im Dialog fügt sie an der Cursorposition ein.
+In den Vorlagen setzt Botly echte Werte ein, z. B. den Namen der Person, die gefolgt ist. Ein Klick auf eine Variable fügt sie an der Cursorposition ein.
 
 | Typ | Variablen |
 |-----|-----------|
@@ -133,15 +165,19 @@ In den Vorlagen setzt Botly echte Werte ein, z. B. den Namen der Person, die gef
 
 Beispiel: `{user} hat {amount} Bits gecheert!`
 
-!!! note "Ton in der Live-Vorschau"
-    In der **Live-Vorschau** im Dashboard spielt ein Ton erst nach einem Klick in die Vorschau (Regel des Browsers). Prüfe den Ton mit **Test-Alert senden** in deiner OBS-Browserquelle.
+!!! note "Ton in der Vorschau"
+    Die Vorschau im Alert-Editor zeigt Beispielwerte ohne Ton. Prüfe den Ton mit **Test-Alert senden** in deiner OBS-Browserquelle.
 
 ### Nach einem Wechsel aus Premium
 
 Wechselst du von Premium auf Pro oder Free, zeigen deine Alerts wieder den Standard-Look. Deine Gestaltung bleibt gespeichert und gilt wieder, sobald du erneut Premium hast. Deine hochgeladenen Dateien siehst du unter **Alerts** in der Karte **Hochgeladene Dateien** und kannst sie dort löschen.
 
+## Overlay-Links von früher
+
+Hattest du schon Overlay-Links, bevor es Alert-Boxen gab, macht Botly beim ersten Öffnen von **Alerts** aus jedem Link eine eigene Alert-Box. Die Adresse bleibt gleich, deine OBS-Quellen zeigen dieselben Alerts wie vorher. Dein ältester Link wird die Standard-Box. Das gilt auch, wenn du dadurch mehr Boxen hast, als dein Tarif erlaubt.
+
 ## Wechsel auf Free
 
-Fällt dein Abo auf den Free-Plan zurück, widerruft Botly deine Overlay-Links. Nach einem erneuten Upgrade erstellst du unter **Tools** → **Overlays** einen neuen Link und trägst ihn in OBS ein.
+Fällt dein Abo auf den Free-Plan zurück, widerruft Botly deine Overlay-Links. Deine Alert-Boxen bleiben erhalten und erscheinen unter **Alerts** ausgegraut. Nach einem erneuten Upgrade bekommt jede Box beim Öffnen von **Alerts** automatisch einen neuen Link. Kopiere ihn im Alert-Editor und trage ihn in OBS neu ein.
 
 Probleme? Siehe [FAQ: Alerts werden nicht angezeigt](../faq.md#alerts-werden-nicht-angezeigt).

@@ -47,8 +47,8 @@ Twitch erlaubt Änderungen nur an Belohnungen, die mit derselben Anwendung angel
 | **Overlay-Alert zeigen** | Aus = für diese Belohnung erscheint kein Alert |
 | **Eigener Alert-Text (optional)** | Text, den der Alert statt der Standardanzeige zeigt. Leer = Standard-Alert |
 
-!!! warning "Hauptschalter unter Alerts"
-    Ein Kanalpunkte-Alert erscheint nur, wenn der Typ **Kanalpunkte** unter **Twitch Bot** → **Alerts** eingeschaltet ist. Die Einstellung je Belohnung kann einzelne Belohnungen ausschalten oder ihren Text ändern. Mehr zu Overlays: [Overlays & Alerts](../overlays-alerts.md).
+!!! warning "Kanalpunkte in einer Alert-Box aktiv"
+    Ein Kanalpunkte-Alert erscheint nur, wenn der Alert **Kanalpunkte** in einer Alert-Box aktiv ist (**Twitch Bot** → **Alerts**, Box öffnen, **Aktiv in dieser Box**). Die Einstellung je Belohnung kann einzelne Belohnungen ausschalten oder ihren Text ändern. Mehr zu Overlays: [Overlays & Alerts](../overlays-alerts.md).
 
 Belohnungen ohne eigene Einstellung zeigen den Alert wie bisher.
 

@@ -33,7 +33,7 @@ Diese Features richtest du einmal ein; sie gelten für die Plattformen in der Sp
 | Editoren ² | Twitch, YouTube, Discord | <span class="j-yes">✓</span>(1) | <span class="j-yes">✓</span>(∞) | <span class="j-yes">✓</span>(∞) |
 | Basis-AutoMod ³ | Twitch, YouTube, Discord | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Erweiterte AutoMod-Filter | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
-| Overlays (Browser-Source) ⁴ | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
+| Overlays (Alert-Boxen als Browser-Source) ⁴ | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-yes">✓</span>(3) | <span class="j-yes">✓</span>(5) |
 | [Alert-Editor](../dashboard/overlays-alerts.md#alerts-gestalten-alert-editor) (Alerts gestalten, eigene Bilder und Töne) | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-no">✗</span> | <span class="j-yes">✓</span> |
 
 ¹ Im Free-Plan nur auf Twitch; YouTube-Giveaways ab Pro.<br>

@@ -26,21 +26,21 @@ Antworten auf die häufigsten Fragen und Lösungen für bekannte Probleme.
 ## Alerts werden nicht angezeigt
 
 ??? question "Alerts werden ausgelöst, aber im Stream nicht sichtbar"
-    Alerts laufen über **Overlays** (ab Pro): einen Overlay-Link, den du als Browser-Source in deine Streaming-Software einfügst. Die ausführliche Anleitung findest du unter [Overlays & Alerts](dashboard/overlays-alerts.md).
+    Alerts laufen über **Overlays** (ab Pro): Jede Alert-Box hat einen Overlay-Link, den du als Browser-Source in deine Streaming-Software einfügst. Die ausführliche Anleitung findest du unter [Overlays & Alerts](dashboard/overlays-alerts.md).
 
     **Prüfe diese Punkte:**
 
-    1. **Overlay-Link erstellt?** — Unter **Tools** → **Overlays** erzeugst du den Link (der Bereich **Alerts** verlinkt dorthin über **Zu den Overlays**)
-    2. **Browser-Source eingerichtet?** — Der Link muss als Browser-Quelle in deiner Streaming-Software eingetragen sein
+    1. **Alert-Box angelegt?** — Unter **Alerts** (Twitch- oder YouTube-Sektion) legst du mit **Neue Alert-Box** eine Box an. Ihr Link entsteht dabei automatisch
+    2. **Browser-Source eingerichtet?** — Öffne die Box mit **Öffnen** und kopiere oben links mit **Link kopieren** ihren Link. Er muss als Browser-Quelle in deiner Streaming-Software eingetragen sein
     3. **Quelle sichtbar?** — Ist die Browser-Quelle in der aktiven Szene sichtbar?
-    4. **Alert-Typ eingeschaltet und gespeichert?** — Neu eingerichtete Alerts starten ausgeschaltet. Schalte im Bereich **Alerts** der Twitch- bzw. YouTube-Sektion jeden Typ ein, den du sehen willst, und klicke auf **Speichern**
-    5. **Richtiger Link?** — Dort legst du je Typ fest, welcher Overlay-Link ihn zeigt
+    4. **Alert in der Box aktiv und gespeichert?** — Neu eingerichtete Alerts starten ausgeschaltet. Schalte im Alert-Editor bei jedem Alert, den du sehen willst, **Aktiv in dieser Box** ein und klicke auf **Speichern**
+    5. **Richtige Box?** — Jede Box zeigt nur die Alerts, die in ihr aktiv sind. Prüfe, ob der Link in OBS zu dieser Box gehört (Ende des Links in der Übersicht unter **Alerts**)
     6. **"Herunterfahren wenn nicht sichtbar"** — Ist diese Option der Browser-Quelle aktiv, muss die Quelle sichtbar bleiben
 
-    **Quick-Test:** Klicke im Bereich **Alerts** beim jeweiligen Typ auf **Test** — der Alert sollte in der Browser-Source erscheinen. Ist der Typ ausgeschaltet, sendet Botly nichts und zeigt stattdessen den Hinweis "Dieser Alert ist ausgeschaltet. Schalte ihn ein und speichere, um ihn zu testen."
+    **Quick-Test:** Klicke im Alert-Editor beim jeweiligen Alert auf **Test-Alert senden** — der Alert sollte in der Browser-Source dieser Box erscheinen. Ist der Alert in dieser Box nicht aktiv, sendet Botly nichts und zeigt stattdessen den Hinweis "Dieser Alert ist in dieser Box nicht aktiv. Schalte „Aktiv in dieser Box“ ein und speichere, um ihn zu testen."
 
     !!! info "Bestehende Overlays"
-        Hattest du schon vor dieser Änderung einen Overlay-Link, bleiben deine Alerts so eingestellt wie bisher.
+        Hattest du schon vor den Alert-Boxen einen Overlay-Link, wird er zu einer Alert-Box mit derselben Adresse. Deine OBS-Quelle zeigt dieselben Alerts wie bisher.
 
 ## YouTube API Quota aufgebraucht
 
