@@ -1,11 +1,11 @@
 ---
 title: Kanalpunkte
-description: Kanalpunkte-Belohnungen im Dashboard anlegen und bearbeiten, je Belohnung Overlay-Alert und Chat-Antwort einstellen.
+description: Kanalpunkte-Belohnungen im Dashboard anlegen und bearbeiten, die Reaktion je Belohnung im Alert-Editor einrichten.
 ---
 
 # Kanalpunkte
 
-Im Bereich **Kanalpunkte** verwaltest du die Belohnungen deines Twitch-Kanals direkt im Dashboard. Für jede Belohnung legst du außerdem fest, ob beim Einlösen ein Overlay-Alert erscheint, mit welchem Text, und ob der Bot im Chat antwortet.
+Im Bereich **Kanalpunkte** verwaltest du die Belohnungen deines Twitch-Kanals direkt im Dashboard. Was beim Einlösen passiert, also Overlay-Alert, Text und Chat-Nachricht, richtest du je Belohnung im Alert-Editor ein.
 
 !!! tip "Schritt-für-Schritt-Anleitung"
     [Kanalpunkte-Belohnung mit Alert im Stream](../../beispiele/kanalpunkte-mit-alert.md)
@@ -38,37 +38,38 @@ Mit dem Papierkorb-Symbol löschst du eine Belohnung auf Twitch. Botly fragt vor
 Twitch erlaubt Änderungen nur an Belohnungen, die mit derselben Anwendung angelegt wurden. Belohnungen, die du auf Twitch oder mit einem anderen Werkzeug erstellt hast, tragen den Hinweis **Nicht von Botly**:
 
 - Titel, Kosten, Beschreibung und Löschen änderst du für sie nur auf Twitch.
-- Overlay-Alert und Chat-Antwort stellst du auch für sie in Botly ein.
+- Ihre Reaktion richtest du trotzdem im Alert-Editor ein.
 
 ## Overlay-Alert je Belohnung
 
-| Einstellung | Beschreibung |
-|-------------|-------------|
-| **Overlay-Alert zeigen** | Aus = für diese Belohnung erscheint kein Alert |
-| **Eigener Alert-Text (optional)** | Text, den der Alert statt der Standardanzeige zeigt. Leer = Standard-Alert |
+| Eins## Reaktion je Belohnung im Alert-Editor
+
+Die Belohnung selbst löst keine eigene Aktion mehr aus. Alert, Text, Dauer und Chat-Nachricht einer Belohnung stehen in ihrer **Variante** des Alerts **Kanalpunkte** im Alert-Editor.
+
+1. Öffne die Belohnung mit dem Stift-Symbol.
+2. Klicke auf **Reaktion einrichten**. Botly schließt den Dialog und öffnet den Alert **Kanalpunkte** mit der Variante dieser Belohnung. Fehlt sie noch, legt Botly sie an.
+3. Stelle die Variante ein und speichere.
+
+Hast du im Dialog etwas geändert, speichere die Belohnung zuerst. Den Knopf siehst du als Inhaber des Kanals ab Pro.
+
+| Plan | Was du je Belohnung einstellst |
+|------|-------------------------------|
+| **Pro** | In der Karte **Belohnungen**: **Nachricht**, ob der Alert im Overlay erscheint, Dauer, Chat-Nachricht und die **Antworten bei VIP auf Zeit**. Die Gestaltung kommt von den übrigen Belohnungen. |
+| **Premium** | Zusätzlich die **Darstellung**: **Eigene Gestaltung** (Schrift, Farben, Bild, Ton wie bei jeder Variante) oder **Wie die übrigen Belohnungen** (Gestaltung vom Alert **Kanalpunkte**, Text, Dauer und Chat-Nachricht aus der Variante). |
+
+Der Alert **Kanalpunkte** hat bis zu 60 Varianten. Mehr zu Varianten und Gestaltung: [Overlays & Alerts](../overlays-alerts.md).
 
 !!! warning "Kanalpunkte in einer Alert-Box aktiv"
-    Ein Kanalpunkte-Alert erscheint nur, wenn der Alert **Kanalpunkte** in einer Alert-Box aktiv ist (**Twitch Bot** → **Alerts**, Box öffnen, **Aktiv in dieser Box**). Die Einstellung je Belohnung kann einzelne Belohnungen ausschalten oder ihren Text ändern. Mehr zu Overlays: [Overlays & Alerts](../overlays-alerts.md).
+    Ein Kanalpunkte-Alert erscheint nur, wenn der Alert **Kanalpunkte** in einer Alert-Box aktiv ist (**Twitch Bot** → **Alerts**, Box öffnen, **Aktiv in dieser Box**).
 
-Belohnungen ohne eigene Einstellung zeigen den Alert wie bisher.
+In der Spalte **Variante** der Liste siehst du je Belohnung **Variante an**, **Variante aus** oder **Keine Variante**. Belohnungen ohne Variante zeigen den Alert **Kanalpunkte** wie alle übrigen.
 
-## Chat-Antwort je Belohnung
+### Testen
 
-Schalte **Bot antwortet im Chat** ein und trage die **Chat-Antwort** ein (höchstens 400 Zeichen). Bei jeder Einlösung schreibt der Bot diesen Text in deinen Chat, über dasselbe Konto wie deine Commands.
+Mit **Test im Overlay** im Dialog schickst du einen Test mit Titel und Kosten der gespeicherten Belohnung an dein Overlay. Blendet die Variante den Alert aus oder ist die Standard-Gestaltung aus und keine Variante passt, meldet Botly, dass der Test nicht gezeigt wird.
 
-## Variablen
+### Variablen
 
-| Variable | Beschreibung | Alert-Text | Chat-Antwort |
-|----------|-------------|:---:|:---:|
-| `{user}` | Name der Person, die eingelöst hat | ✓ | ✓ |
-| `{reward}` | Titel der Belohnung | ✓ | ✓ |
-| `{input}` | Text, den die Person beim Einlösen eingegeben hat | ✓ | ✓ |
-| `{cost}` | Kosten in Kanalpunkten | ✓ | ✓ |
+In Nachricht und Chat-Nachricht der Variante gehen `{user}`, `{reward}`, `{cost}` und `{input}` (Text, den die Person beim Einlösen eingegeben hat).
 
-In der Chat-Antwort gehen außerdem alle [Command-Variablen](../../referenz/variablen.md), zum Beispiel `{followage}` oder `{uptime}`.
-
-Beispiel: `Danke {user}! {reward} für {cost} Punkte ist notiert: {input}`
-
-## Editoren
-
-Editoren mit dem Recht **Kanalpunkte** sehen und bearbeiten diesen Bereich für deinen Kanal. Ohne das Recht zeigt Botly ihnen einen Hinweis. Rechte vergibst du unter [Editoren](editoren.md).
+*Kanalpunkte** sehen und bearbeiten diesen Bereich für deinen Kanal. Ohne das Recht zeigt Botly ihnen einen Hinweis. Rechte vergibst du unter [Editoren](editoren.md).

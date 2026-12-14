@@ -40,19 +40,27 @@ Hast du schon eine Alert-Box in OBS, überspringe diesen Schritt.
 1. Klicke links auf **Kanalpunkte** und dann auf **+ Neue Belohnung**.
 2. Trage den **Titel der Belohnung** ein, z. B. „Hydrieren“, und die **Kosten (Kanalpunkte)**.
 3. Optional: Schreibe eine **Beschreibung** für deine Zuschauer.
-4. Lass **Overlay-Alert zeigen** eingeschaltet.
-5. Optional: Schreibe einen **Eigenen Alert-Text (optional)**, z. B. `{user} hat {reward} eingelöst!`. Leer lassen zeigt den Standard-Alert.
-6. Optional: Schalte **Bot antwortet im Chat** ein und trage die **Chat-Antwort** ein.
-7. Klicke auf **Speichern**. Botly legt die Belohnung auf Twitch an und meldet „Belohnung angelegt.“. Der Dialog bleibt offen.
+4. Klicke auf **Speichern**. Botly legt die Belohnung auf Twitch an und meldet „Belohnung angelegt.“. Der Dialog bleibt offen.
 
-### 4. Testen
+Ohne weitere Einstellung zeigt die Belohnung beim Einlösen den Alert **Kanalpunkte** aus Schritt 2.
 
-1. Klicke im Dialog unter **Anzeige im Overlay** auf **Test im Overlay**.
+### 4. Reaktion einrichten (optional)
+
+Eigener Text, eigene Chat-Nachricht oder eine eigene Gestaltung für diese Belohnung stehen in ihrer Variante im Alert-Editor.
+
+1. Klicke im Dialog der Belohnung auf **Reaktion einrichten**. Botly öffnet den Alert **Kanalpunkte** mit der Variante dieser Belohnung.
+2. Trage eine **Nachricht** ein, z. B. `{user} hat {reward} eingelöst!`, und bei Bedarf eine Chat-Nachricht.
+3. Mit Premium wählst du außerdem die **Darstellung**: **Eigene Gestaltung** oder **Wie die übrigen Belohnungen**.
+4. Klicke auf **Speichern**.
+
+### 5. Testen
+
+1. Öffne die Belohnung mit dem Stift-Symbol und klicke auf **Test im Overlay**.
 2. Botly meldet „Test an das Overlay gesendet.“ und der Alert erscheint in deiner OBS-Browserquelle.
 
 Du kannst auch im Alert-Editor beim Alert **Kanalpunkte** auf **Test-Alert senden** klicken.
 
-### Variablen für Alert-Text und Chat-Antwort
+### Variablen für Nachricht und Chat-Nachricht
 
 | Variable | Inhalt |
 |----------|--------|
@@ -70,11 +78,11 @@ Du kannst auch im Alert-Editor beim Alert **Kanalpunkte** auf **Test-Alert sende
 | „Botly fehlt die Twitch-Berechtigung für Kanalpunkte.“ | Verbinde deinen Twitch-Kanal neu und bestätige dabei alle Rechte. |
 | „Du hast noch keine Alert-Box.“ | Lege zuerst wie in Schritt 1 unter **Alerts** eine Alert-Box an und füge ihren Link in OBS ein. |
 | „Kanalpunkte-Alerts sind aus, der Test wird nicht gezeigt.“ | Schalte den Alert **Kanalpunkte** in einer Alert-Box mit **Aktiv in dieser Box** ein und klicke auf **Speichern**. |
-| „Overlay-Alert zeigen“ ist bei dieser Belohnung aus | Schalte **Overlay-Alert zeigen** in der Belohnung ein und speichere. |
+| „Die Variante dieser Belohnung blendet den Alert im Overlay aus. Der Test wird nicht gezeigt.“ | Öffne mit **Reaktion einrichten** die Variante und schalte das Ausblenden im Overlay aus. |
 | Test gesendet, aber in OBS nichts zu sehen | Die Browserquelle muss in der aktiven Szene sichtbar sein. Prüfe auch, ob in OBS der Link der Alert-Box steht, in der Kanalpunkte aktiv sind. |
-| Titel oder Kosten lassen sich nicht ändern („Nicht von Botly“) | Die Belohnung wurde auf Twitch oder mit einem anderen Werkzeug angelegt. Titel und Kosten änderst du dann auf Twitch. Alert und Chat-Antwort stellst du trotzdem in Botly ein. |
+| Titel oder Kosten lassen sich nicht ändern („Nicht von Botly“) | Die Belohnung wurde auf Twitch oder mit einem anderen Werkzeug angelegt. Titel und Kosten änderst du dann auf Twitch. Die Reaktion richtest du trotzdem im Alert-Editor ein. |
 
 ## Mehr dazu
 
-- Belohnungen verwalten, Editoren, alle Felder: [Kanalpunkte](../dashboard/twitch/kanalpunkte.md)
+- Belohnungen verwalten, Reaktion je Belohnung, Editoren: [Kanalpunkte](../dashboard/twitch/kanalpunkte.md)
 - Alert-Boxen, Overlay-Links, OBS und Alert-Gestaltung: [Overlays & Alerts](../dashboard/overlays-alerts.md)
