@@ -20,7 +20,6 @@ Was fertig ist, steht im [Changelog](changelog.md).
 
 - **Dashboard:** Profil, Abo, Clips und die übrigen Einzelseiten bekommen dieselbe Kopf- und Seitenleiste wie das Dashboard.
 - **Feedback:** Mit dem Knopf **Wunsch oder Fehler** meldest du dich direkt aus dem Dashboard, dein Beitrag erscheint öffentlich im Forum unseres Community-Discords.
-- **Giveaway:** Die Giveaway-Art **Zufallszahl** kommt dazu, für Twitch und YouTube.
 - **Doku:** Neue Schritt-für-Schritt-Anleitungen für häufige Aufgaben und Hilfeseiten für weitere Bereiche des Dashboards.
 
 ## Später

@@ -132,14 +132,27 @@ Auf schmalen Bildschirmen, z. B. am Handy, gehen Ein- und Ausschalten, Dauer, Te
 !!! info "Premium"
     Die Gestaltung im Alert-Editor ist im **Premium**-Plan enthalten. Mit Pro zeigt der Editor an dieser Stelle den Hinweis zum Upgrade.
 
-Öffne die Box mit **Öffnen** und wähle links den Alert. In der Mitte siehst du die Vorschau, rechts stellst du für diesen Alert ein:
+Öffne die Box mit **Öffnen** und wähle links den Alert. In der Mitte siehst du die Vorschau, rechts stellst du für diesen Alert in Bereichen zum Aufklappen ein:
 
 | Bereich | Einstellung |
 |---------|-------------|
-| **Text** | **Titel-Vorlage** (bis 80 Zeichen) und **Text-Vorlage** (bis 200 Zeichen). Leer lassen = Standardtext des Alerts |
-| **Aussehen** | **Schrift**, **Position** (neun Stellen, z. B. „Oben Mitte“ oder „Unten rechts“), **Textfarbe**, **Akzentfarbe**, **Hintergrundfarbe** und **Deckkraft des Hintergrunds** |
-| **Bild** | Eigenes Bild hochladen (PNG, JPEG, GIF oder WebP, höchstens 5 MB und 4096 × 4096 Pixel), Schalter **Bild anzeigen** |
-| **Ton** | **Standard-Ton**, **Kein Ton** oder **Eigener Ton** (MP3, OGG oder WAV, höchstens 2 MB), dazu die **Lautstärke** |
+| **Variante und Vorlagen** | **Varianten** des Alerts und **Vorlagen**. Ein Klick auf eine Vorlage übernimmt Schrift und Farbe von Titel und Nachricht, die übrigen Farben, Bewegung und Form. Texte, Position, Bild und Ton bleiben |
+| **Texte** | **Titel** (bis 80 Zeichen) und **Nachricht** (bis 200 Zeichen, höchstens 3 Zeilen), je mit dem Schalter **Standard von Botly**. Ein leeres Feld zeigt im Alert an dieser Stelle nichts. Unter jedem Feld liegt ein eigener Teil **Schrift und Farbe** (siehe unten) |
+| **Layout** | Karte **Aussehen**: **Position** (neun Stellen, z. B. „Oben Mitte“ oder „Unten rechts“), **Akzentfarbe** (Farbe des Rahmens, solange keine eigene Rahmenfarbe gesetzt ist), **Hintergrundfarbe** und **Deckkraft des Hintergrunds**. Karte **Bewegung und Form**: Einblenden, Ausblenden, Eckenradius, Innenabstand, Rahmen (Breite, Art, eigene Rahmenfarbe) und Größe der Karte |
+| **Bild und Ton** | Eigenes Bild hochladen (PNG, JPEG, GIF oder WebP, höchstens 5 MB und 4096 × 4096 Pixel), Schalter **Bild anzeigen**, eigene Grafik als Hintergrund- oder Rahmengrafik. Ton: **Standard-Ton**, **Kein Ton** oder **Eigener Ton** (MP3, OGG oder WAV, höchstens 2 MB), dazu die **Lautstärke** |
+
+### Schrift und Farbe für Titel und Nachricht
+
+Titel und Nachricht stellst du getrennt ein. Unter dem Feld **Titel** liegt der Teil **Schrift und Farbe des Titels**, unter **Nachricht** der Teil **Schrift und Farbe der Nachricht**. Beide sind zugeklappt, ein Klick auf die Überschrift öffnet sie. Darin stellst du ein:
+
+- **Schrift** (beim Titel mit einer Vorschauzeile darunter) und **Schriftgröße** (50 bis 200 %)
+- **Farbe**: die Grundfarbe für Text, den du nicht Wort für Wort gefärbt hast
+- **Stärke des Titels** (Normal, Halbfett, Fett) bzw. **Fett** bei der Nachricht, dazu **Kursiv** und **Durchgestrichen**
+- **Ausrichtung** links, Mitte oder rechts. Sie richtet die Zeile innerhalb der Karte aus; wo die Karte steht, stellst du unter **Layout** → **Aussehen** mit **Position** ein. Ein Bild oben richtet sich nach der Nachricht.
+- **Schatten**: **Kein Schatten**, **Weich** oder **Stark**
+- **Umriss** von 0 bis 3 px mit **Farbe des Umrisses**
+
+Bestehende Alerts sehen aus wie bisher: Der Titel übernimmt Schrift, Größe, Ausrichtung und die frühere Akzentfarbe. Nach der Umstellung lade die Browserquelle in OBS einmal neu.
 
 **Schriften:** Systemschrift, DM Sans, Sora, Serifenschrift, Festbreitenschrift, Montserrat, Poppins, Bebas Neue, Bangers, Press Start 2P, Orbitron und Permanent Marker. Jede Schrift erscheint in der Auswahl in ihrem eigenen Aussehen, die Zeile darunter zeigt deinen Titel als Vorschau. Bebas Neue und Bangers schreiben nur Großbuchstaben. Alle Schriften liegen auf dem Botly-Server, das Overlay lädt nichts von Dritten nach.
 

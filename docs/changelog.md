@@ -2,6 +2,13 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 14.12.2026
+
+- **Neu:** Giveaway: neue Art „Zufallszahl“ für Twitch oder YouTube. Wer zuerst die richtige Zahl aus deinem Bereich (Standard 1 bis 100) in den Chat schreibt, gewinnt; Broadcaster, Moderatoren und eigene Bot-Konten nehmen nicht teil.
+- **Neu:** Alert-Editor: Titel und Nachricht stellst du jetzt getrennt ein, je mit eigener Schrift, Größe, Farbe, Ausrichtung, Schatten und Umriss. Bestehende Alerts sehen aus wie bisher. Lade die Browserquelle in OBS einmal neu.
+- **Verbessert:** Account löschen: Der Antrag sperrt das Konto sofort, gelöscht wird es im nächsten täglichen Löschlauf, in der Regel innerhalb von 24 Stunden. Auf Wunsch bestätigen wir Antrag und Löschung per E-Mail.
+- **Verbessert:** Die Datenschutzerklärung ist aktualisiert (Stand 14. Dezember 2026): Abschnitt Kontolöschung mit Bestätigungs-Mails.
+
 ## 13.12.2026
 
 - **Neu:** Jeder Bereich im Dashboard hat eine eigene Adresse: Lesezeichen, Neuladen, Zurück und Vor bleiben im Bereich.

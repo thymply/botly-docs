@@ -20,7 +20,6 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 - **Dashboard:** Profile, subscription, clips and the other single pages get the same header and sidebar as the dashboard.
 - **Feedback:** With a button for ideas and bugs you report straight from the dashboard, and your post appears publicly in the forum of our community Discord.
-- **Giveaway:** A new giveaway type, random number, for Twitch and YouTube.
 - **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.
 
 ## Later

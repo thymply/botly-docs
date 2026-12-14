@@ -33,4 +33,4 @@ Auf deiner **Profilseite** (Klick auf deinen Namen oder dein Bild oben rechts) f
 
 - **Konfiguration exportieren/importieren** — Backup deiner Bot-Einstellungen
 - **Datenexport (DSGVO)** — Deine gespeicherten Daten herunterladen. Daten deiner Zuschauer (Chat-Log, Giveaway, Mitspieler) stehen dort zu deren Schutz nur als Anzahl oder gar nicht.
-- **Konto löschen** — Account und alle Daten sofort und endgültig entfernen (nicht widerrufbar)
+- **Account löschen** — Löschung beantragen: Dein Konto wird sofort gesperrt (keine Anmeldung, Bots gestoppt, Abos beendet) und im nächsten täglichen Löschlauf, in der Regel innerhalb von 24 Stunden, mit allen Daten endgültig gelöscht. Ein Widerruf ist nicht möglich. Gibst du eine E-Mail-Adresse an, bekommst du eine Bestätigung über den Antrag und eine über die Löschung.

@@ -75,4 +75,4 @@ Antworten auf die häufigsten Fragen und Lösungen für bekannte Probleme.
 ??? question "Was passiert mit meinen Einstellungen nach einer Kündigung?"
     **Nichts.** Deine Einstellungen bleiben gespeichert. Features die den Free-Plan übersteigen werden **deaktiviert**, nicht gelöscht. Wenn du wieder upgradest, ist alles noch da.
 
-    Nur eine explizite **Konto-Löschung** (unter Abonnement → Konto) entfernt deine Daten — nach einer 30-tägigen Widerrufsfrist.
+    Nur eine ausdrückliche **Account-Löschung** (im Profil, Karte „Account löschen“) entfernt deine Daten. Dein Konto wird dann sofort gesperrt und im nächsten täglichen Löschlauf, in der Regel innerhalb von 24 Stunden, gelöscht. Ein Widerruf ist nicht möglich.

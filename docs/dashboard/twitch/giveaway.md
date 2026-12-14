@@ -5,7 +5,7 @@ description: Verlosungen im Chat durchführen — einrichten, Teilnehmer verwalt
 
 # Giveaway
 
-Starte Verlosungen direkt aus dem Dashboard. Zuschauer nehmen per Keyword oder einfach mit einer Nachricht im Chat teil, der Bot verkündet den Gewinner. Das Giveaway gilt für Twitch und YouTube (unter **YouTube Bot** → **Giveaway** findest du dieselbe Ansicht).
+Starte Verlosungen direkt aus dem Dashboard. Zuschauer nehmen per Keyword, einfach mit einer Nachricht im Chat oder mit dem richtigen Tipp auf eine Zahl teil, der Bot verkündet den Gewinner. Das Giveaway gilt für Twitch und YouTube (unter **YouTube Bot** → **Giveaway** findest du dieselbe Ansicht).
 
 ## Giveaway einrichten
 
@@ -14,20 +14,21 @@ Die Einrichtung hat drei Schritte.
 1. **Typ** — Wähle die Art des Giveaways:
     - **Keyword**: Wer das Keyword im Chat schreibt, nimmt teil.
     - **Aktive Chatter**: Wer während des Giveaways im Chat schreibt, nimmt teil. Broadcaster, Moderatoren und eigene Bot-Konten nehmen bei dieser Art nicht teil.
-    - **Zufallszahl** ist noch nicht wählbar und trägt den Hinweis **Bald verfügbar**.
-2. **Teilnehmer** — Lege fest, welche Userlevel teilnehmen dürfen: Zuschauer, Regular, VIP, Sub/Mitglied, Moderator. Alle sind vorausgewählt. Auf YouTube zählt ein Kanalmitglied als Sub, VIP gibt es dort nicht. Bei **Aktive Chatter** fehlt der Schalter für Moderatoren, dort steht stattdessen der Hinweis, wer nicht teilnimmt.
+    - **Zufallszahl**: Botly denkt sich eine Zahl aus. Wer sie zuerst im Chat schreibt, gewinnt. Broadcaster, Moderatoren und eigene Bot-Konten nehmen bei dieser Art nicht teil.
+2. **Teilnehmer** — Lege fest, welche Userlevel teilnehmen dürfen: Zuschauer, Regular, VIP, Sub/Mitglied, Moderator. Alle sind vorausgewählt. Auf YouTube zählt ein Kanalmitglied als Sub, VIP gibt es dort nicht. Bei **Aktive Chatter** und **Zufallszahl** fehlt der Schalter für Moderatoren, dort steht stattdessen der Hinweis, wer nicht teilnimmt.
 3. **Einstellungen**
     - **Keyword** — z. B. `!join` (Pflichtfeld, nur bei **Keyword**)
+    - **Zahlenbereich** — **Von** und **Bis**, Standard 1 bis 100 (nur bei **Zufallszahl**). Erlaubt sind ganze Zahlen von 0 bis 1.000.000, der erste Wert kleiner als der zweite.
     - **Spammer entfernen** — Wer das Keyword 4-mal oder öfter schreibt, ist nicht mehr berechtigt (nur bei **Keyword**).
     - **Nur einmalige Gewinner** — Wer in diesem Stream schon gewonnen hat, kann nicht noch einmal gewinnen.
     - **Chat-Ansage** — Eröffnung, Schließen und Gewinner werden im Chat angesagt.
 
 Unter **Erweiterte Einstellungen** findest du außerdem:
 
-- **Glücks-Multiplikator je Userlevel** (×1 bis ×10) — es zählt der höchste Wert der Rollen, die ein Teilnehmer beim Beitritt hat.
+- **Glücks-Multiplikator je Userlevel** (×1 bis ×10) — es zählt der höchste Wert der Rollen, die ein Teilnehmer beim Beitritt hat. Bei **Zufallszahl** entfällt er.
 - **Titel**, **Anzahl Gewinner** und **Dauer** (Minuten, 0 = bis du die Teilnahme schließt)
 - **Antwortzeit des Gewinners** — so lange hat der Gewinner Zeit, im Chat zu antworten (Standard 60 Sekunden, 10 Sekunden bis 30 Minuten)
-- **Plattform** — Twitch, YouTube oder Beide
+- **Plattform** — Twitch, YouTube oder Beide (**Zufallszahl** nur Twitch oder YouTube)
 - die **Chat-Nachrichten** für Eröffnung, Beitritt, Schließen und Gewinner
 
 Klicke auf **Giveaway starten**.
@@ -39,6 +40,25 @@ Bei dieser Art zählt jede Nachricht im Chat als Teilnahme. Gesammelt wird vom S
 - Der Bot bestätigt Teilnahmen nicht im Chat, die Chat-Nachricht für den Beitritt entfällt deshalb.
 - Broadcaster, Moderatoren und eigene Bot-Konten nehmen nie teil. Das steht auch in der laufenden Ansicht.
 - Glücks-Multiplikator, Ziehen, **Neu ziehen** und **Nur einmalige Gewinner** funktionieren wie beim Keyword.
+
+### Zufallszahl
+
+Beim Start zieht Botly eine geheime Zahl aus deinem Zahlenbereich. Wer sie zuerst in den Chat schreibt, gewinnt. Es gibt also kein **Gewinner ziehen**: Botly schließt die Teilnahme und sagt den Gewinner mit eingeschalteter **Chat-Ansage** im Chat an. Im Dashboard öffnest du ihn mit **Gewinner anzeigen**.
+
+- **Nur eine Plattform:** Zufallszahl läuft auf Twitch oder auf YouTube, nicht auf **Beide**.
+- **Falsche Tipps** bekommen keine Antwort im Chat. Pro Person zählt höchstens ein Tipp alle 10 Sekunden.
+- **Wer nicht teilnimmt:** Broadcaster, Moderatoren und eigene Bot-Konten. Schreibt jemand die richtige Zahl, der nicht gewinnen kann (z. B. ein Moderator oder ein Zuschauer, der nicht berechtigt ist), zieht Botly still eine neue Zahl.
+- **Die Zahl im Dashboard:** Sie bleibt verborgen, bis du auf **Zahl anzeigen** klickst. Nach **Neu ziehen** oder einem Kanalwechsel ist sie wieder verborgen. In Logs, Einstellungen und im Konfig-Export steht sie nie.
+- **Teilnehmerliste:** Statt einer Spam-Zählung siehst du je Teilnehmer, wie viele Tipps er abgegeben hat.
+- **Neu ziehen:** Botly zieht eine neue Zahl, öffnet die Teilnahme wieder und sagt die Eröffnung erneut an. Der bisherige Gewinner kann in dieser Runde nicht noch einmal gewinnen.
+- **Platzhalter** für die Chat-Nachrichten: `{min}` (Untergrenze), `{max}` (Obergrenze) und `{number}` (gesuchte Zahl, für Schließen und Gewinner).
+
+```
+Bot:     🎉 Giveaway: Stream-Verlosung! Errate die Zahl zwischen 1 und 100 und schreib sie in den Chat!
+Viewer1: 50
+Viewer2: 42
+Bot:     🎊 Viewer2 hat die Zahl 42 erraten! Herzlichen Glückwunsch!
+```
 
 ## Während des Giveaways
 
