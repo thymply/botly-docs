@@ -2,6 +2,12 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 18.12.2026
+
+- **Neu:** Commands: neue Vorlage „!botly“ für Twitch und YouTube. Sie füllt nur den Dialog, angelegt wird der Command erst mit „Speichern“.
+- **Verbessert:** Übersicht: „Nächste Schritte“ lässt sich einklappen, Botly merkt sich deine Wahl. Ohne eigene Wahl ist die Karte beim Öffnen zu, wenn alles erledigt ist. Die Stream-Assets haben jetzt eine eigene Karte.
+- **Verbessert:** Die Datenschutzerklärung ist aktualisiert (Stand 18. Dezember 2026): Der Browser merkt sich, ob „Nächste Schritte“ auf- oder zugeklappt ist.
+
 ## 14.12.2026
 
 - **Neu:** Giveaway: neue Art „Zufallszahl“ für Twitch oder YouTube. Wer zuerst die richtige Zahl aus deinem Bereich (Standard 1 bis 100) in den Chat schreibt, gewinnt; Broadcaster, Moderatoren und eigene Bot-Konten nehmen nicht teil.

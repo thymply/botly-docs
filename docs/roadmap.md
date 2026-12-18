@@ -19,11 +19,14 @@ Was fertig ist, steht im [Changelog](changelog.md).
 ## Als Nächstes
 
 - **Dashboard:** Profil, Abo, Clips und die übrigen Einzelseiten bekommen dieselbe Kopf- und Seitenleiste wie das Dashboard.
+- **Alerts:** Je Alert wählst du „Aus“, „Nur Chat“ oder „Overlay und Chat“.
+- **Alert-Editor:** Jede Variante lässt sich gleich behandeln, auch die erste: umbenennen, ausschalten oder löschen.
 - **Doku:** Neue Schritt-für-Schritt-Anleitungen für häufige Aufgaben und Hilfeseiten für weitere Bereiche des Dashboards.
 
 ## Später
 
 - **Overlays:** Feste Bausteine im Overlay, zum Beispiel ein Zähler, Sound-Befehle oder ein laufendes Giveaway.
+- **Overlays:** Dein Twitch-Chat als Overlay für OBS, in allen Tarifen.
 - **Giveaway:** Der Gewinner-Dialog zeigt Follow-Dauer und Profilbild des Gewinners.
 - **Editoren:** Ein eigenes Recht, mit dem Editoren auch Alerts und den Alert-Editor bearbeiten.
 - **AutoMod:** Du nimmst andere Bots von der AutoMod-Prüfung aus.

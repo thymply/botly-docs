@@ -19,11 +19,14 @@ Finished work is listed in the [changelog](changelog.md) (German).
 ## Next
 
 - **Dashboard:** Profile, subscription, clips and the other single pages get the same header and sidebar as the dashboard.
+- **Alerts:** For each alert you choose “Off”, “Chat only” or “Overlay and chat”.
+- **Alert editor:** Every variant works the same way, including the first one: rename it, turn it off or delete it.
 - **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.
 
 ## Later
 
 - **Overlays:** Fixed overlay widgets, for example a counter, sound commands or a running giveaway.
+- **Overlays:** Your Twitch chat as an overlay for OBS, in every plan.
 - **Giveaway:** The winner dialog shows the winner's follow age and profile picture.
 - **Editors:** A separate permission that lets editors also edit alerts and the alert editor.
 - **AutoMod:** You can exempt other bots from AutoMod checks.
