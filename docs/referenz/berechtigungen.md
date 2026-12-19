@@ -17,8 +17,8 @@ Beim Einladen des Bots wirst du nach folgenden Berechtigungen gefragt:
 |---|---|---|
 | **Kanäle ansehen** | Grundvoraussetzung | ...kann der Bot keinen Kanal sehen oder darauf reagieren. |
 | **Nachrichten senden** | Chat, Welcome, Ankündigungen, Tickets | ...kann der Bot keine Nachrichten schreiben — weder Willkommen, noch Ankündigungen oder Ticket-Antworten. |
-| **Nachrichten verwalten** | AutoMod, `/wipe` Command | ...kann der AutoMod regelwidrige Nachrichten nur melden aber nicht löschen. Der `/wipe` Command funktioniert nicht. |
-| **Nachrichtenverlauf lesen** | `/wipe` Command | ...kann der `/wipe` Command keine älteren Nachrichten finden und löschen. |
+| **Nachrichten verwalten** | AutoMod, Auto-Wipe, `/wipe` Command | ...kann der AutoMod regelwidrige Nachrichten nur melden aber nicht löschen. Der Auto-Wipe und der `/wipe` Command funktionieren nicht. |
+| **Nachrichtenverlauf lesen** | Auto-Wipe, `/wipe` Command | ...können Auto-Wipe und `/wipe` Command keine älteren Nachrichten finden und löschen. |
 | **Embed-Links** | Alle Embeds (Ankündigungen, Welcome, etc.) | ...werden Embeds nicht dargestellt. Der Bot kann nur einfachen Text senden. |
 | **Dateien anhängen** | Bilder in Embeds | ...können keine Bilder in Embeds eingebettet werden. |
 | **Reaktionen hinzufügen** | Reaction Roles | ...kann der Bot keine Reaktionen zu Nachrichten hinzufügen. Reaction Roles funktionieren nicht. |

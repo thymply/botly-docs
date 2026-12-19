@@ -18,7 +18,6 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 ## Next
 
-- **Dashboard:** Profile, subscription, clips and the other single pages get the same header and sidebar as the dashboard.
 - **Alerts:** For each alert you choose “Off”, “Chat only” or “Overlay and chat”.
 - **Alert editor:** Every variant works the same way, including the first one: rename it, turn it off or delete it.
 - **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.

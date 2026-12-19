@@ -18,7 +18,6 @@ Was fertig ist, steht im [Changelog](changelog.md).
 
 ## Als Nächstes
 
-- **Dashboard:** Profil, Abo, Clips und die übrigen Einzelseiten bekommen dieselbe Kopf- und Seitenleiste wie das Dashboard.
 - **Alerts:** Je Alert wählst du „Aus“, „Nur Chat“ oder „Overlay und Chat“.
 - **Alert-Editor:** Jede Variante lässt sich gleich behandeln, auch die erste: umbenennen, ausschalten oder löschen.
 - **Doku:** Neue Schritt-für-Schritt-Anleitungen für häufige Aufgaben und Hilfeseiten für weitere Bereiche des Dashboards.

@@ -70,6 +70,7 @@ nav:
       - Reaction Roles: dashboard/discord/reaction-roles.md
       - "Live-Ankündigungen": dashboard/discord/live-ankuendigungen.md
       - Geplante Nachrichten: dashboard/discord/geplante-nachrichten.md
+      - Auto-Wipe: dashboard/discord/auto-wipe.md
       - Befehle: dashboard/discord/befehle.md
       - Tickets: dashboard/discord/tickets.md
       - Bot-Nickname: dashboard/discord/bot-nickname.md

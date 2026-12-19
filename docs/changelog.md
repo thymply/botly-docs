@@ -5,8 +5,13 @@
 ## 18.12.2026
 
 - **Neu:** Commands: neue Vorlage „!botly“ für Twitch und YouTube. Sie füllt nur den Dialog, angelegt wird der Command erst mit „Speichern“.
+- **Neu:** Discord: Der Auto-Wipe leert Kanäle jetzt wirklich, je Kanal mit Abstand, Uhrzeit und Nachricht danach. Vorhandene Einträge sind aus, bis du Kanal und ersten Termin bestätigst. Angepinnte Nachrichten bleiben.
 - **Verbessert:** Übersicht: „Nächste Schritte“ lässt sich einklappen, Botly merkt sich deine Wahl. Ohne eigene Wahl ist die Karte beim Öffnen zu, wenn alles erledigt ist. Die Stream-Assets haben jetzt eine eigene Karte.
 - **Verbessert:** Die Datenschutzerklärung ist aktualisiert (Stand 18. Dezember 2026): Der Browser merkt sich, ob „Nächste Schritte“ auf- oder zugeklappt ist.
+- **Verbessert:** Clips Dashboard, Einladungscode, Abonnement und Profil zeigen jetzt dieselbe Seitenleiste wie die Übersicht. Du wechselst direkt zwischen Clips, Einladungscode und Abonnement.
+- **Verbessert:** Alert-Editor: Textfarbe wählst du nur noch in der Farbleiste, für den ganzen Text oder einzelne Wörter. Für den Rahmen gibt es nur noch eine Farbe. Bestehende Alerts sehen aus wie bisher.
+- **Behoben:** Clips Dashboard: Der Filter nach Kategorie funktioniert wieder, „Neueste zuerst“ und „Älteste zuerst“ sortieren alle geladenen Clips, und mit „Mehr laden“ blätterst du weiter.
+- **Behoben:** Alert-Editor: Das Textfeld der Nachricht ist wieder sichtbar, auch wenn im Browser ein Werbeblocker läuft.
 
 ## 14.12.2026
 
