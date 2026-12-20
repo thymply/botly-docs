@@ -84,13 +84,15 @@ You can use them in commands, welcome messages, automod warnings, live announcem
 | Variable | Description | Example Output | Platform |
 |----------|------------|----------------|----------|
 | `{uptime}` | Stream duration | `2h 35m` | Twitch + YouTube |
-| `{title}` | Current stream title | `Chill stream with community` | Twitch + YouTube |
-| `{game}` | Current category/game | `Just Chatting` | Twitch + YouTube |
+| `{title}` | Current stream title. On Twitch also while offline, e.g. `Offline (Title: …)` | `Chill stream with community` | Twitch + YouTube |
+| `{game}` | Current category/game. Also while offline, e.g. `Offline (Game: …)` | `Just Chatting` | Twitch only |
 | `{followage}` | How long you follow the channel | `1 year, 3 months` | Twitch only |
 | `{watchtime}` | Your watch time this session | `45m` | Twitch + YouTube |
 
 !!! warning "Twitch only"
     `{followage}` only works on Twitch. On YouTube it shows `[Twitch only]`.
+
+    `{game}` is also Twitch only. YouTube does not share the game of a live stream, so during a stream it shows `Kein Spiel` (no game).
 
 ### External (Pro/Premium) :material-crown:{ .pro-badge }
 

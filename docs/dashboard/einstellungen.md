@@ -15,22 +15,26 @@ Die Sprache wird als Cookie gespeichert und bleibt beim nächsten Besuch erhalte
 
 ## KI-Einstellungen
 
-Unter **Twitch Bot** → **KI-Einstellungen** konfigurierst du den KI-Assistenten:
+Unter **Twitch Bot** → **KI-Einstellungen** richtest du automatische KI-Antworten im Twitch-Chat ein:
 
-- **Anbieter** — OpenAI oder Anthropic
-- **Modell** — z.B. GPT-4, Claude 3
-- **API Key** — Dein eigener Key (bei KI Add-on)
+- **Provider** — OpenAI oder Anthropic
+- **Modell** — GPT-4o Mini oder GPT-4o bzw. Claude Sonnet oder Claude Haiku
+- **API Key** — Dein eigener Schlüssel von OpenAI oder Anthropic. Wechselst du den Anbieter, trägst du einen neuen ein
 - **System-Prompt** — Wie sich die KI im Chat verhalten soll
-- **Moderation** — KI-basierte Nachrichtenbewertung
-- **Auto-Antwort** — KI antwortet auf bestimmte Trigger-Wörter
+- **KI-Chat Antworten** mit **Trigger-Wörter** — Der Bot antwortet nur, wenn eine Nachricht eines dieser Wörter enthält. Mindestens eines ist nötig
 
-!!! info "KI Add-on erforderlich"
-    Die KI-Funktionen erfordern das KI Add-on (4,99 EUR/Monat), zusätzlich zu Pro oder Premium.
+!!! info "Premium"
+    KI-Antworten im Twitch-Chat mit eigenem API-Schlüssel gehören zu **Premium**.
 
 ## Account
 
 Auf deiner **Profilseite** (Klick auf deinen Namen oder dein Bild oben rechts) findest du:
 
-- **Konfiguration exportieren/importieren** — Backup deiner Bot-Einstellungen
-- **Datenexport (DSGVO)** — Deine gespeicherten Daten herunterladen. Daten deiner Zuschauer (Chat-Log, Giveaway, Mitspieler) stehen dort zu deren Schutz nur als Anzahl oder gar nicht.
+- **Konfiguration exportieren/importieren** — Backup deiner Bot-Einstellungen. Bei Twitch-Alerts sichert die Datei die Event-Nachrichten und welche Alerts auf **Aus** stehen. Gestaltung, Varianten, Alert-Boxen, eigene Bilder und Töne fehlen.
+    - Der Import schaltet Overlays nie ein.
+    - **Vorhandene aktualisieren** und **Überschreiben** stellen Alerts auf **Aus**, die in der Datei auf **Aus** stehen, auch im Overlay. Die Meldung nach dem Import nennt ihre Anzahl.
+    - Beide heben **Aus** auf, wenn der Alert in der Datei auf **Nur Chat** oder **Overlay und Chat** steht. Dann kann Botly wieder Chat-Nachrichten senden.
+    - **Überschreiben** hebt **Aus** auch auf, wenn die Datei für den Alert keine Auswahl enthält (z. B. eine ältere Datei), aber seine Event-Nachricht einschaltet.
+    - **Zusammenführen** ändert nur Alerts, für die noch nichts eingestellt ist.
+- **Datenexport (DSGVO)** — Deine gespeicherten Daten herunterladen. Daten deiner Zuschauer (gelöschte Nachrichten, Giveaway, Mitspieler) stehen dort zu deren Schutz nur als Anzahl oder gar nicht.
 - **Account löschen** — Löschung beantragen: Dein Konto wird sofort gesperrt (keine Anmeldung, Bots gestoppt, Abos beendet) und im nächsten täglichen Löschlauf, in der Regel innerhalb von 24 Stunden, mit allen Daten endgültig gelöscht. Ein Widerruf ist nicht möglich. Gibst du eine E-Mail-Adresse an, bekommst du eine Bestätigung über den Antrag und eine über die Löschung.

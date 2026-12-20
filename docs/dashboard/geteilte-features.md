@@ -27,12 +27,13 @@ Bei geteilten Features findest du einen **Platform-Selector** mit drei Optionen:
 | **Mitspieler** | Ja (in Settings) | Gemeinsame Warteschlange |
 | **Regulars** | Ja (pro Regular) | Gleicher Status auf beiden Plattformen |
 | **AutoMod** | Getrennt | Separate Einstellungen pro Plattform |
+| [**Gelöschte Nachrichten**](twitch/geloeschte-nachrichten.md) | Filter auf der Twitch-Seite | Auf beiden Seiten, die YouTube-Seite zeigt nur YouTube |
 
 !!! info "Countdowns nur auf Twitch"
     Countdowns sind kein geteiltes Feature: Sie führt nur der Twitch-Bot aus. Du findest sie in der Twitch-Seitenleiste unter **Streaming**.
 
 !!! info "AutoMod ist getrennt"
-    AutoMod-Einstellungen werden für Twitch und YouTube **separat** gespeichert. Das ist sinnvoll weil die Plattformen unterschiedliche Moderations-Funktionen haben (z.B. kein Timeout auf YouTube).
+    AutoMod-Einstellungen werden für Twitch und YouTube **separat** gespeichert. Das ist sinnvoll weil die Plattformen unterschiedliche Moderations-Funktionen haben (z. B. kein `!permit` auf YouTube).
 
 ## Wie es funktioniert
 

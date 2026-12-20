@@ -16,9 +16,8 @@ Unter **Allgemein** → **Abonnement** siehst du deinen aktuellen Plan, die Feat
 ### Upgraden
 
 1. Wähle den gewünschten Plan (Pro oder Premium)
-2. Optional: KI Add-on mit Bundle-Rabatt hinzufügen
-3. Du wirst zur Stripe-Bezahlseite weitergeleitet
-4. Nach Zahlung ist der neue Plan sofort aktiv
+2. Du wirst zur Stripe-Bezahlseite weitergeleitet
+3. Nach Zahlung ist der neue Plan sofort aktiv
 
 ### Downgraden
 
@@ -29,10 +28,9 @@ Unter **Allgemein** → **Abonnement** siehst du deinen aktuellen Plan, die Feat
 
 ## Kündigung
 
-1. Klicke auf **Abo verwalten (Stripe)**
-2. Wähle **Abonnement kündigen**
-3. Dein Plan bleibt bis zum Ende der bezahlten Laufzeit aktiv
-4. Danach: automatisch Free-Plan
+1. Klicke unter deinem Plan auf **Abo kündigen** und bestätige
+2. Dein Plan bleibt bis zum Ende der bezahlten Laufzeit aktiv
+3. Danach: automatisch Free-Plan
 
 !!! tip "Kündigung ohne Login"
     Du kannst dein Abo auch ohne Login kündigen — über den Kündigungsbutton [Verträge hier kündigen](https://botly.thymply.de/kuendigen). Du erhältst einen Bestätigungslink per E-Mail und kündigst in zwei Klicks.

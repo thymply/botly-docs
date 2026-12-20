@@ -28,7 +28,7 @@ Die Sidebar zeigt alle verfügbaren Features für die aktuell gewählte Plattfor
 
 - **Farbiger Punkt** (in deiner Akzentfarbe) = Feature eingeschaltet
 - **Grauer Punkt** = Feature ausgeschaltet
-- **Kein Punkt** = Eintrag ohne An/Aus (z. B. Bot-Konto, Chat-Log)
+- **Kein Punkt** = Eintrag ohne An/Aus (z. B. Bot-Konto, Gelöschte Nachrichten)
 
 Die Features sind in Kategorien gruppiert (z.B. "Features", "Streaming", "Einstellungen").
 
@@ -122,7 +122,34 @@ Der Link **Öffnen** führt in den Bereich, aus dem die Rolle kommt (Willkommens
 !!! info "Discord-Details"
     Details zu einem Discord-Server (zum Beispiel fehlende Rechte) zeigt die Übersicht nur für Server, die beim Laden der Serverliste gerade geprüft wurden. Steht dort "Serverliste noch nicht geprüft", öffne die Serverliste oder klicke auf **Erneut prüfen**.
 
-In der Sidebar findest du außerdem: Clips Dashboard, Einladungscode und Abonnement. Overlay-Links findest du in den Alert-Boxen unter **Twitch Bot** → **Alerts** bzw. **YouTube Bot** → **Alerts**.
+In der Sidebar findest du außerdem: Clips Dashboard, Einladungscode, Abonnement und [**Botly empfehlen**](#botly-empfehlen). Overlay-Links findest du in den Alert-Boxen unter **Twitch Bot** → **Alerts** bzw. **YouTube Bot** → **Alerts**.
+
+## Botly empfehlen
+
+Du empfiehlst Botly gern weiter? Unter **Botly empfehlen** (unten in der Sidebar oder direkt unter [botly.thymply.de/promo](https://botly.thymply.de/promo){ target="_blank" rel="noopener" }) findest du fertige Bilder und eine Einblendung für deinen Stream. Die Seite geht auch ohne Anmeldung.
+
+**Stream-Assets:** drei fertige Twitch-Panels und das Botly-Logo ohne Hintergrund, als PNG oder SVG. Für die Panels auf Twitch nimmst du PNG.
+
+**Einblendung für OBS:** ein kleiner Hinweis auf Botly, für Twitch und YouTube gleich. Texte und Adresse gibt Botly vor, alles andere stellst du ein:
+
+| Einstellung | Auswahl |
+|-------------|---------|
+| **Format** | **Kompakt**, **Breit**, **Logo mit Adresse** oder **Nur Logo** |
+| **Aussehen** | **Mit Hintergrund und Rahmen** oder **Durchsichtig, ohne Rahmen** |
+| **Anzeige** | **Ab und zu, je 15 Sekunden** oder **Dauerhaft sichtbar** |
+| **Einblenden** | Von links, rechts, oben oder unten, oder **Nur einblenden** |
+| **Wiederholen alle (Minuten)** / **Erstes Mal nach (Sekunden)** | 1 bis 120 Minuten und 0 bis 3600 Sekunden, nur bei **Ab und zu, je 15 Sekunden** |
+| **Größe (Prozent)** | 50 bis 200 |
+| **Sprache der Einblendung** | Deutsch oder Englisch, nur bei **Kompakt** und **Breit** |
+
+So kommt sie in OBS:
+
+1. Stelle die Einblendung ein und klicke bei **Dein Link für OBS** auf **Kopieren**.
+2. Füge in OBS eine neue Quelle vom Typ **Browser** hinzu.
+3. Trage den Link als **URL** ein, dazu Breite und Höhe, die auf der Seite stehen.
+4. Ziehe die Quelle im Bild an ihren Platz und in der Liste ganz nach oben.
+
+Alle Einstellungen stecken im Link. Änderst du etwas, trage in OBS den neuen Link und die neuen Maße ein. Deinen bisherigen Link kannst du auf der Seite einfügen, dann übernimmt sie seine Einstellungen.
 
 ## Sprache umschalten
 

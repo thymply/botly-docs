@@ -33,11 +33,11 @@ Antworten auf die häufigsten Fragen und Lösungen für bekannte Probleme.
     1. **Alert-Box angelegt?** — Unter **Alerts** (Twitch- oder YouTube-Sektion) legst du mit **Neue Alert-Box** eine Box an. Ihr Link entsteht dabei automatisch
     2. **Browser-Source eingerichtet?** — Öffne die Box mit **Öffnen** und kopiere oben links mit **Link kopieren** ihren Link. Er muss als Browser-Quelle in deiner Streaming-Software eingetragen sein
     3. **Quelle sichtbar?** — Ist die Browser-Quelle in der aktiven Szene sichtbar?
-    4. **Alert in der Box aktiv und gespeichert?** — Neu eingerichtete Alerts starten ausgeschaltet. Schalte im Alert-Editor bei jedem Alert, den du sehen willst, **Aktiv in dieser Box** ein und klicke auf **Speichern**
+    4. **Alert in der Box aktiv und gespeichert?** — Neue Alerts stehen auf **Aus**. Wähle im Alert-Editor bei jedem Alert, den du sehen willst, **Overlay und Chat** (YouTube: **Overlay**), prüfe **Aktiv in dieser Box** und klicke auf **Speichern**
     5. **Richtige Box?** — Jede Box zeigt nur die Alerts, die in ihr aktiv sind. Prüfe, ob der Link in OBS zu dieser Box gehört (Ende des Links in der Übersicht unter **Alerts**)
     6. **"Herunterfahren wenn nicht sichtbar"** — Ist diese Option der Browser-Quelle aktiv, muss die Quelle sichtbar bleiben
 
-    **Quick-Test:** Klicke im Alert-Editor beim jeweiligen Alert auf **Test-Alert senden** — der Alert sollte in der Browser-Source dieser Box erscheinen. Ist der Alert in dieser Box nicht aktiv, sendet Botly nichts und zeigt stattdessen den Hinweis "Dieser Alert ist in dieser Box nicht aktiv. Schalte „Aktiv in dieser Box“ ein und speichere, um ihn zu testen."
+    **Quick-Test:** **Test-Alert senden** sendet, was du eingestellt und gespeichert hast: Overlay, Chat-Nachricht oder beides. Danach steht dort, was gesendet wurde. Bei **Aus** ist der Knopf gesperrt.
 
     !!! info "Bestehende Overlays"
         Hattest du schon vor den Alert-Boxen einen Overlay-Link, wird er zu einer Alert-Box mit derselben Adresse. Deine OBS-Quelle zeigt dieselben Alerts wie bisher.
@@ -49,7 +49,7 @@ Antworten auf die häufigsten Fragen und Lösungen für bekannte Probleme.
 
     **Langfristig:**
 
-    - Botly nutzt nur kostengünstige API-Calls (1 Unit). Normaler Betrieb verbraucht ca. 750 Units/Tag bei 5 Streamern
+    - Botly geht sparsam mit dem Tagesbudget der YouTube API um
 
     Siehe auch: [YouTube Quota](integrationen/youtube.md)
 
@@ -68,7 +68,7 @@ Antworten auf die häufigsten Fragen und Lösungen für bekannte Probleme.
 ??? question "Gibt es ein Limit für Commands?"
     **Nein!** Commands sind in jedem Plan unbegrenzt — auch im Free-Plan.
 
-    Auch Auto-Timer an Commands sind unbegrenzt. Limits im Free-Plan gelten für: Countdowns (3), Counter (1), Editoren (1, alle Plattformen zusammen), Discord-Server (1) sowie je Discord-Server Reaction Role Panels (1), Temp-Voice-Trigger (1), Live-Ankündigungen (1 je Plattform, Twitch und YouTube getrennt) und geplante Nachrichten (3). Details: [Feature-Übersicht](erste-schritte/feature-uebersicht.md).
+    Auch Auto-Timer an Commands sind unbegrenzt. Limits im Free-Plan gelten für: Countdowns (3), Counter (1), Editoren (1, alle Plattformen zusammen), Discord-Server (1) sowie je Discord-Server Reaction Role Panels (1), Temp-Voice-Trigger (1), Live-Ankündigungen (1 je Plattform, Twitch und YouTube getrennt), geplante Nachrichten (3) und Auto-Wipe (1). Details: [Feature-Übersicht](erste-schritte/feature-uebersicht.md).
 
 ## Werden meine Daten gelöscht wenn ich kündige?
 

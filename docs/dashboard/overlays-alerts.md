@@ -70,15 +70,29 @@ Im Alert-Editor stehen links unter dem Overlay-Link die Alert-Box und darunter d
 
 | Einstellung | Beschreibung |
 |-------------|-------------|
-| **Aktiv in dieser Box** | Zeigt diese Box den Alert? Der Schalter gilt nur für die gewählte Box |
+| **Was soll passieren?** | Twitch: **Aus**, **Nur Chat** oder **Overlay und Chat**. YouTube: **Aus** oder **Overlay**. Die Auswahl gilt für alle Alert-Boxen |
+| **Aktiv in dieser Box** | Zeigt diese Box den Alert? Der Schalter gilt nur für die gewählte Box und wirkt nur bei **Overlay und Chat** bzw. **Overlay** |
 | **Dauer (Sekunden)** | Wie lange der Alert sichtbar bleibt, 2 bis 15 Sekunden. Die Dauer gilt in allen Alert-Boxen |
 | **Bei verschenkten Abos nur den Geschenk-Alert zeigen** | Nur bei **Neues Abo** und **Sub-Geschenk**. Wirkt nur, wenn der Alert **Sub-Geschenk** eingeschaltet ist |
-| **Test-Alert senden** | Sendet einen Test-Alert an die Browserquelle dieser Box in OBS |
+| **Test-Alert senden** | Sendet einen Test nach deiner gespeicherten Auswahl, siehe [Testen](#testen) |
 
 Klicke danach auf **Speichern**.
 
 !!! note "Neue Alerts starten ausgeschaltet"
-    Neu eingerichtete Alerts sind ausgeschaltet. Schalte nur die Alerts ein, die du im Stream sehen willst.
+    Neue Alerts stehen auf **Aus**. Wähle bei jedem Alert, den du nutzen willst, **Overlay und Chat** (YouTube: **Overlay**) oder **Nur Chat**.
+
+### Aus, Nur Chat oder Overlay und Chat
+
+| Auswahl | Was passiert |
+|---------|--------------|
+| **Aus** | Nichts im Overlay, nichts im Chat |
+| **Nur Chat** (Twitch) | Botly sendet nur die Chat-Nachricht. Ist noch keine eingeschaltet, schaltet Botly sie beim Speichern ein |
+| **Overlay und Chat** (Twitch) | Der Alert erscheint im Overlay. Die Chat-Nachricht kommt dazu, wenn sie eingeschaltet ist |
+| **Overlay** (YouTube) | Der Alert erscheint im Overlay. Für YouTube gibt es keine Chat-Nachricht |
+
+Ausnahme bei **Aus**: Die Antwort bei VIP auf Zeit kommt weiter in den Chat.
+
+**Ohne Alert-Box:** Für **Nur Chat** brauchst du weder Alert-Box noch OBS. Klicke unter **Twitch Bot** → **Alerts** in der Karte **Nur Chat nutzen** auf **Chat-Nachrichten einrichten**.
 
 ### Alert-Typen
 
@@ -96,10 +110,49 @@ Klicke danach auf **Speichern**.
 
 ## Testen
 
-Klicke im Alert-Editor bei einem Alert auf **Test-Alert senden**. Der Alert erscheint in der Browserquelle dieser Box.
+Klicke im Alert-Editor bei einem Alert auf **Test-Alert senden**. Der Test folgt der gespeicherten Auswahl, klicke also zuerst auf **Speichern**:
 
-!!! info "Test bei ausgeschaltetem Alert"
-    Ist der Alert in dieser Box nicht aktiv, sendet Botly keinen Test und zeigt den Hinweis „Dieser Alert ist in dieser Box nicht aktiv. Schalte „Aktiv in dieser Box“ ein und speichere, um ihn zu testen.“ Der Test richtet sich nach dem gespeicherten Stand. Schalte den Alert also ein und klicke zuerst auf **Speichern**.
+- **Overlay und Chat:** Der Alert erscheint in der Browserquelle dieser Box, die Chat-Nachricht geht in den Chat.
+- **Nur Chat:** Nur die Chat-Nachricht geht raus.
+- **Overlay** (YouTube): Der Alert erscheint in der Browserquelle dieser Box.
+- **Aus:** Der Knopf ist gesperrt.
+
+Danach steht dort, was gesendet wurde. Ging etwas nicht raus, nennt Botly den Grund, z. B. wenn der Alert in dieser Box nicht aktiv oder seine Chat-Nachricht ausgeschaltet ist.
+
+## Raid
+
+Beim Twitch-Alert **Raid** stellst du zusätzlich ein, was im Chat passiert. Anfangs ist alles aus.
+
+### Du wirst geraidet
+
+| Einstellung | Beschreibung |
+|-------------|-------------|
+| **Automatischer Shoutout** | Twitch zeigt deinen Zuschauern den Kanal des Raiders. Mit **Ab Zuschauern** legst du fest, ab welcher Größe (vorgewählt: 5). Das geht auch ohne Chat-Nachricht |
+| **Verzögerung der Nachricht** | Die Chat-Nachricht kommt erst nach 0 bis 300 Sekunden. Mit **Von** und **Bis** wählt Botly die Zeit zufällig dazwischen |
+| **Folgenachrichten** | Höchstens zwei weitere Nachrichten, je mindestens 5 Sekunden nach der vorigen. Alle Wartezeiten zusammen dauern höchstens 5 Minuten |
+
+In den Chat-Nachrichten gehen neben `{user}` und `{viewers}` auch:
+
+- `{raider_game}`: das zuletzt gespielte Spiel des Raiders
+- `{raider_clip}`: ein zufälliger Clip aus seinen 20 meistgesehenen
+
+Findet Botly nichts, bleibt die Stelle leer.
+
+- **Grenzen von Twitch:** Ein Shoutout geht nur alle 2 Minuten, für denselben Kanal nur einmal pro Stunde und nur, während du live bist.
+- **Neuer Raid:** Er beendet die laufenden Nachrichten. Startet der Bot neu, entfallen offene Nachrichten.
+- **Testnachricht:** Sie kommt sofort und mit Beispielwerten, ohne Shoutout und ohne Folgenachrichten.
+
+!!! tip "Kein Shoutout?"
+    Zeigt Botly einen Hinweis auf eine fehlende Twitch-Freigabe, verbinde dein Streamer-Konto im Bereich **Bot-Konto** neu. Prüfe auch, ob dein Bot in deinem Kanal Moderator ist.
+
+### Du raidest jemanden
+
+Twitch nimmt deine Zuschauer automatisch mit. Wer nicht mitkommt, sieht mit dieser Nachricht im Chat, wohin es ging. Sie erscheint nur im Chat, nie im Overlay. Platzhalter: `{target}` (Name des Ziels), `{target_link}` (Link zum Kanal) und `{viewers}`. Sehr kleine Raids meldet Twitch nicht immer.
+
+### Was die Auswahl beim Raid bewirkt
+
+- **Aus** schaltet Nachricht, Shoutout, Folgenachrichten und die Nachricht bei deinen eigenen Raids ab.
+- **Nur Chat** schaltet beim Speichern nur die Nachricht für eingehende Raids ein. Alles andere schaltest du selbst ein.
 
 ## Mehrere Alert-Boxen
 
@@ -123,7 +176,7 @@ Ein Alert darf in mehreren Boxen aktiv sein. Dann erscheint er in jeder dieser B
 
 ## Ohne Alert-Editor (Pro)
 
-Auch mit Pro öffnest du jede Box mit **Öffnen**. Dort gehen **Allgemein** (Aktiv, Dauer, Test), die Chat-Nachricht und der Overlay-Link. Die Gestaltung (Vorschau, Varianten, Texte, Bilder, Töne) gibt es mit Premium.
+Auch mit Pro öffnest du jede Box mit **Öffnen**. Dort gehen **Allgemein** (Was soll passieren?, Aktiv, Dauer, Test), die Chat-Nachricht und der Overlay-Link. Die Gestaltung (Vorschau, Varianten, Texte, Bilder, Töne) gibt es mit Premium.
 
 Auf schmalen Bildschirmen, z. B. am Handy, gehen Ein- und Ausschalten, Dauer, Test und der Overlay-Link ebenfalls. Zum Gestalten öffne Botly im Browser am Computer.
 
@@ -139,7 +192,26 @@ Auf schmalen Bildschirmen, z. B. am Handy, gehen Ein- und Ausschalten, Dauer, Te
 | **Variante und Vorlagen** | **Varianten** des Alerts und **Vorlagen**. Ein Klick auf eine Vorlage übernimmt Schrift und Farbe von Titel und Nachricht, die übrigen Farben, Bewegung und Form. Texte, Position, Bild und Ton bleiben |
 | **Texte** | **Titel** (bis 80 Zeichen) und **Nachricht** (bis 200 Zeichen, höchstens 3 Zeilen), je mit dem Schalter **Standard von Botly**. Ein leeres Feld zeigt im Alert an dieser Stelle nichts. Unter jedem Feld liegt ein eigener Teil **Schrift und Stil** (siehe unten) |
 | **Layout** | Karte **Aussehen**: **Position** (neun Stellen, z. B. „Oben Mitte“ oder „Unten rechts“), **Hintergrundfarbe** und **Deckkraft des Hintergrunds**. Karte **Bewegung und Form**: Einblenden, Ausblenden, Eckenradius, Innenabstand, Rahmen (Breite, Art und **Rahmenfarbe**) und Größe der Karte |
-| **Bild und Ton** | Eigenes Bild hochladen (PNG, JPEG, GIF oder WebP, höchstens 5 MB und 4096 × 4096 Pixel), Schalter **Bild anzeigen**, eigene Grafik als Hintergrund- oder Rahmengrafik. Ton: **Standard-Ton**, **Kein Ton** oder **Eigener Ton** (MP3, OGG oder WAV, höchstens 2 MB), dazu die **Lautstärke** |
+| **Bild und Ton** | Eigenes Bild hochladen (PNG, JPEG, GIF oder WebP, höchstens 5 MB und 4096 × 4096 Pixel), Schalter **Bild anzeigen**. Mit **Bild zuschneiden** wählst du Ausschnitt, Vergrößerung und Form (wie das Bild, quadratisch oder rund). Deine Datei bleibt unverändert. Dazu eine eigene Grafik als Hintergrund- oder Rahmengrafik. Ton: **Standard-Ton**, **Kein Ton** oder **Eigener Ton** (MP3, OGG oder WAV, höchstens 2 MB), dazu die **Lautstärke** |
+
+### Varianten
+
+Varianten gehören zum Alert-Editor (Premium). Ein Alert hat eine oder mehrere davon. Alle funktionieren gleich, auch die erste: Du kannst jede umbenennen, ausschalten, duplizieren oder löschen.
+
+- **Mit Bedingung:** Die Variante gilt nur, wenn die Bedingung passt, z. B. ab 1000 Bits.
+- **Ohne Bedingung:** Passt keine Bedingung, wählt Botly zufällig eine dieser Varianten. Ab zwei solchen Varianten stellst du mit **Häufigkeit im Zufall** ein, wie oft jede drankommt.
+- **Nachricht im Chat** (Twitch): **Wie beim Alert**, **Eigene Nachricht** oder **Keine Nachricht**.
+
+Passt keine eingeschaltete Variante, zeigt der Alert nichts an und sendet keine Chat-Nachricht. Dasselbe gilt, wenn du die letzte Variante löschst. Ausnahme: Die Antwort bei VIP auf Zeit kommt weiter in den Chat.
+
+!!! note "Bedingung für Monate"
+    Neue Abos auf Twitch und neue Mitglieder auf YouTube bringen keine Monatszahl mit. Eine Variante mit einer Bedingung für Monate trifft bei ihnen deshalb nie zu, auch nicht „ab 1 Monat“. Lege dafür eine Variante ohne Bedingung an.
+
+Mit Pro ohne Alert-Editor wirken nur die Varianten einzelner Belohnungen beim Alert **Kanalpunkte**. Ohne passende Variante erscheint der Alert dort wie gewohnt.
+
+Je Alert sind bis zu 11 Varianten möglich, beim Alert **Kanalpunkte** bis zu 61.
+
+Die frühere Standard-Gestaltung ist jetzt die erste Variante. Deine Alerts sehen aus wie bisher.
 
 ### Schrift und Stil für Titel und Nachricht
 
@@ -157,7 +229,7 @@ Bestehende Alerts sehen aus wie bisher: Der Titel übernimmt Schrift, Größe, A
 
 **Schriften:** Systemschrift, DM Sans, Sora, Serifenschrift, Festbreitenschrift, Montserrat, Poppins, Bebas Neue, Bangers, Press Start 2P, Orbitron und Permanent Marker. Jede Schrift erscheint in der Auswahl in ihrem eigenen Aussehen, die Zeile darunter zeigt deinen Titel als Vorschau. Bebas Neue und Bangers schreiben nur Großbuchstaben. Alle Schriften liegen auf dem Botly-Server, das Overlay lädt nichts von Dritten nach.
 
-Klicke danach auf **Speichern**. Mit **Test-Alert senden** prüfst du den gespeicherten Stand in OBS. **Zurücksetzen** stellt den Standard-Look wieder her und löscht das hochgeladene Bild und den Ton dieses Alerts.
+Klicke danach auf **Speichern**. Mit **Test-Alert senden** prüfst du den gespeicherten Stand in OBS. **Zurücksetzen** stellt den Standard-Look der offenen Variante wieder her und löscht ihr Bild, ihren Ton und ihre eigene Grafik.
 
 Eine neue Box nutzt zuerst die Gestaltung der Standard-Box. Beim ersten Speichern bekommt sie eine eigene Kopie, die Standard-Box bleibt unverändert.
 

@@ -29,5 +29,18 @@ Nutze die Suchleiste um Clips nach Titel zu finden. Die Filter helfen dir bei de
 
 Klicke auf einen Clip um den Direktlink zu kopieren. Der Link führt direkt zur Twitch-Clip-Seite.
 
+## Abstimmung in Discord
+
+Lass deine Community über den besten Clip abstimmen:
+
+1. Wähle mindestens 2 Clips aus
+2. Klicke unten auf **Voting starten**
+3. Wähle Server, Kanal und Dauer und klicke auf **Abstimmung starten**
+
+Botly postet deine ausgewählten Clips in Discord, zählt nach Ablauf aus und postet den Gewinner im selben Kanal, bei Gleichstand alle. Ohne Stimmen gibt es keinen Gewinner.
+
+!!! note "Eine Abstimmung je Server"
+    Startest du auf demselben Server eine neue Abstimmung, ersetzt sie die laufende. Die alte wird dann nicht mehr ausgezählt.
+
 !!! info "Premium Feature"
     Das Clips Dashboard ist ab dem Premium-Plan verfügbar.

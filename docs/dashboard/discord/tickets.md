@@ -120,11 +120,11 @@ Klicke auf **Ticket-Panel senden** um die Embed-Nachricht mit den Buttons im kon
 
 ### Ticket übernehmen (Claim)
 
-Klicke auf **📌 Claim** um ein Ticket zu übernehmen. Im Kanal erscheint eine Nachricht wer das Ticket bearbeitet.
+Klicke auf **Claim** um ein Ticket zu übernehmen. Im Kanal erscheint eine Nachricht wer das Ticket bearbeitet.
 
 ### Ticket schließen
 
-1. Klicke auf **🔒 Ticket schließen**
+1. Klicke auf **Ticket schließen**
 2. Bestätige mit **Ja, schließen**
 3. Der Bot erstellt ein HTML-Transcript und sendet es in den Log-Kanal
 4. Der Ticket-Kanal wird nach 3 Sekunden gelöscht

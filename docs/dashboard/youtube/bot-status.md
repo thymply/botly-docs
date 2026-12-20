@@ -9,9 +9,12 @@ Der YouTube Bot erkennt automatisch wenn du live gehst und aktiviert sich — oh
 
 ## YouTube Bot verbinden
 
-1. Logge dich mit deinem **Google-Account** ein (oder verknüpfe ihn nachträglich)
+1. Logge dich mit deinem **Google-Account** ein (oder verknüpfe ihn nachträglich). Setze auf der Google-Seite das Häkchen beim Zugriff auf YouTube
 2. Wähle im Dashboard **YouTube Bot**
 3. Der Bot verbindet sich automatisch mit deinem YouTube-Kanal
+
+!!! warning "Häkchen bei Google setzen"
+    Ohne das Häkchen beim Zugriff auf YouTube wird YouTube nicht verbunden, eine bestehende Verbindung bleibt.
 
 ## Live-Erkennung
 
@@ -23,7 +26,7 @@ Botly nutzt **PubSubHubbub** (Googles Push-Dienst) um sofort zu erfahren wenn du
 4. Wenn du offline gehst, deaktiviert sich der Bot automatisch
 
 !!! info "Quota-sparend"
-    PubSubHubbub ist kostenlos und verbraucht kein YouTube API Quota. Botly nutzt die YouTube API nur für einmalige Abfragen (1 Unit pro Check), nie für Polling.
+    PubSubHubbub ist kostenlos und verbraucht kein YouTube API Quota. Botly geht sparsam mit dem Tagesbudget der YouTube API um.
 
 ## Bot-Konto
 

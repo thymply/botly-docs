@@ -33,6 +33,9 @@ Im Bereich **Kanalpunkte** verwaltest du die Belohnungen deines Twitch-Kanals di
 
 Mit dem Papierkorb-Symbol löschst du eine Belohnung auf Twitch. Botly fragt vorher nach.
 
+!!! note "VIP auf Zeit"
+    Beim Trennen von Twitch endet VIP auf Zeit bei deinen Zuschauern sofort.
+
 ### Belohnungen, die nicht mit Botly angelegt wurden
 
 Twitch erlaubt Änderungen nur an Belohnungen, die mit derselben Anwendung angelegt wurden. Belohnungen, die du auf Twitch oder mit einem anderen Werkzeug erstellt hast, tragen den Hinweis **Nicht von Botly**:
@@ -40,9 +43,7 @@ Twitch erlaubt Änderungen nur an Belohnungen, die mit derselben Anwendung angel
 - Titel, Kosten, Beschreibung und Löschen änderst du für sie nur auf Twitch.
 - Ihre Reaktion richtest du trotzdem im Alert-Editor ein.
 
-## Overlay-Alert je Belohnung
-
-| Eins## Reaktion je Belohnung im Alert-Editor
+## Reaktion je Belohnung im Alert-Editor
 
 Die Belohnung selbst löst keine eigene Aktion mehr aus. Alert, Text, Dauer und Chat-Nachricht einer Belohnung stehen in ihrer **Variante** des Alerts **Kanalpunkte** im Alert-Editor.
 
@@ -57,19 +58,21 @@ Hast du im Dialog etwas geändert, speichere die Belohnung zuerst. Den Knopf sie
 | **Pro** | In der Karte **Belohnungen**: **Nachricht**, ob der Alert im Overlay erscheint, Dauer, Chat-Nachricht und die **Antworten bei VIP auf Zeit**. Die Gestaltung kommt von den übrigen Belohnungen. |
 | **Premium** | Zusätzlich die **Darstellung**: **Eigene Gestaltung** (Schrift, Farben, Bild, Ton wie bei jeder Variante) oder **Wie die übrigen Belohnungen** (Gestaltung vom Alert **Kanalpunkte**, Text, Dauer und Chat-Nachricht aus der Variante). |
 
-Der Alert **Kanalpunkte** hat bis zu 60 Varianten. Mehr zu Varianten und Gestaltung: [Overlays & Alerts](../overlays-alerts.md).
+Der Alert **Kanalpunkte** hat bis zu 61 Varianten. Mehr zu Varianten und Gestaltung: [Overlays & Alerts](../overlays-alerts.md).
 
 !!! warning "Kanalpunkte in einer Alert-Box aktiv"
-    Ein Kanalpunkte-Alert erscheint nur, wenn der Alert **Kanalpunkte** in einer Alert-Box aktiv ist (**Twitch Bot** → **Alerts**, Box öffnen, **Aktiv in dieser Box**).
+    Ein Kanalpunkte-Alert erscheint nur im Overlay, wenn der Alert **Kanalpunkte** auf **Overlay und Chat** steht und in einer Alert-Box aktiv ist (**Twitch Bot** → **Alerts**, Box öffnen).
 
-In der Spalte **Variante** der Liste siehst du je Belohnung **Variante an**, **Variante aus** oder **Keine Variante**. Belohnungen ohne Variante zeigen den Alert **Kanalpunkte** wie alle übrigen.
+In der Spalte **Variante** der Liste siehst du je Belohnung **Variante an**, **Variante aus** oder **Keine Variante**. Belohnungen ohne eigene Variante: Mit Premium gilt für sie die Variante für **Alle Belohnungen**. Ist keine davon eingeschaltet, zeigt der Alert bei ihnen nichts an und sendet keine Chat-Nachricht. Mit Pro erscheint der Alert **Kanalpunkte** wie gewohnt. Die Antwort bei VIP auf Zeit kommt in beiden Fällen.
 
 ### Testen
 
-Mit **Test im Overlay** im Dialog schickst du einen Test mit Titel und Kosten der gespeicherten Belohnung an dein Overlay. Blendet die Variante den Alert aus oder ist die Standard-Gestaltung aus und keine Variante passt, meldet Botly, dass der Test nicht gezeigt wird.
+Mit **Test im Overlay** im Dialog schickst du einen Test mit Titel und Kosten der gespeicherten Belohnung an dein Overlay. Blendet die Variante den Alert aus oder passt mit Premium keine eingeschaltete Variante, meldet Botly, dass der Test nicht gezeigt wird.
 
 ### Variablen
 
 In Nachricht und Chat-Nachricht der Variante gehen `{user}`, `{reward}`, `{cost}` und `{input}` (Text, den die Person beim Einlösen eingegeben hat).
 
-*Kanalpunkte** sehen und bearbeiten diesen Bereich für deinen Kanal. Ohne das Recht zeigt Botly ihnen einen Hinweis. Rechte vergibst du unter [Editoren](editoren.md).
+## Editoren
+
+Editoren mit dem Recht **Kanalpunkte** sehen und bearbeiten diesen Bereich für deinen Kanal. Ohne das Recht zeigt Botly ihnen einen Hinweis. Rechte vergibst du unter [Editoren](editoren.md).

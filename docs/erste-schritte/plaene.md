@@ -27,11 +27,7 @@ Botly bietet flexible Pläne für jeden Streamer — vom Hobbystreamer bis zum V
 | Pro | 5,99€/Monat | 59,90€/Jahr (4,99€/Monat) | 11,98€ |
 | Premium | 8,99€/Monat | 89,90€/Jahr (7,49€/Monat) | 17,98€ |
 
-### KI Add-on
-
-| Plan | Preis | Beschreibung |
-|---|---|---|
-| KI Add-on | 4,99€/Monat (oder 49,90€/Jahr) | Eigener OpenAI/Anthropic-Key, nur zusätzlich zu Pro oder Premium buchbar |
+KI-Antworten im Twitch-Chat mit eigenem API-Schlüssel sind in Premium enthalten.
 
 ## Häufige Fragen zu Plänen
 

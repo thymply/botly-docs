@@ -31,7 +31,7 @@ Hast du schon eine Alert-Box in OBS, überspringe diesen Schritt.
 
 1. Öffne unter **Alerts** die Alert-Box mit **Öffnen**.
 2. Wähle links in der Gruppe **Twitch** den Alert **Kanalpunkte**.
-3. Schalte im Bereich **Allgemein** **Aktiv in dieser Box** ein.
+3. Wähle im Bereich **Allgemein** unter **Was soll passieren?** den Eintrag **Overlay und Chat** und prüfe, dass **Aktiv in dieser Box** eingeschaltet ist.
 4. Stelle bei Bedarf die **Dauer (Sekunden)** ein.
 5. Klicke auf **Speichern**.
 
@@ -77,7 +77,7 @@ Du kannst auch im Alert-Editor beim Alert **Kanalpunkte** auf **Test-Alert sende
 | „Kanalpunkte gibt es nur für Twitch-Affiliates und -Partner.“ | Twitch vergibt Kanalpunkte erst ab Affiliate. Botly kann das nicht umgehen. |
 | „Botly fehlt die Twitch-Berechtigung für Kanalpunkte.“ | Verbinde deinen Twitch-Kanal neu und bestätige dabei alle Rechte. |
 | „Du hast noch keine Alert-Box.“ | Lege zuerst wie in Schritt 1 unter **Alerts** eine Alert-Box an und füge ihren Link in OBS ein. |
-| „Kanalpunkte-Alerts sind aus, der Test wird nicht gezeigt.“ | Schalte den Alert **Kanalpunkte** in einer Alert-Box mit **Aktiv in dieser Box** ein und klicke auf **Speichern**. |
+| „Kanalpunkte-Alerts sind aus, der Test wird nicht gezeigt.“ | Stelle den Alert **Kanalpunkte** in einer Alert-Box auf **Overlay und Chat**, prüfe **Aktiv in dieser Box** und klicke auf **Speichern**. |
 | „Die Variante dieser Belohnung blendet den Alert im Overlay aus. Der Test wird nicht gezeigt.“ | Öffne mit **Reaktion einrichten** die Variante und schalte das Ausblenden im Overlay aus. |
 | Test gesendet, aber in OBS nichts zu sehen | Die Browserquelle muss in der aktiven Szene sichtbar sein. Prüfe auch, ob in OBS der Link der Alert-Box steht, in der Kanalpunkte aktiv sind. |
 | Titel oder Kosten lassen sich nicht ändern („Nicht von Botly“) | Die Belohnung wurde auf Twitch oder mit einem anderen Werkzeug angelegt. Titel und Kosten änderst du dann auf Twitch. Die Reaktion richtest du trotzdem im Alert-Editor ein. |

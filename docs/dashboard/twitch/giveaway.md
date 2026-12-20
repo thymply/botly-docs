@@ -30,6 +30,7 @@ Unter **Erweiterte Einstellungen** findest du außerdem:
 - **Antwortzeit des Gewinners** — so lange hat der Gewinner Zeit, im Chat zu antworten (Standard 60 Sekunden, 10 Sekunden bis 30 Minuten)
 - **Plattform** — Twitch, YouTube oder Beide (**Zufallszahl** nur Twitch oder YouTube)
 - die **Chat-Nachrichten** für Eröffnung, Beitritt, Schließen und Gewinner
+- **Gewinner als Twitch-Ankündigung** hebt die Gewinner-Nachricht farbig hervor, in allen Plänen. Anfangs aus; YouTube sendet eine normale Nachricht.
 
 Klicke auf **Giveaway starten**.
 

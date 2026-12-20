@@ -2,6 +2,31 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 20.12.2026
+
+- **Neu:** Twitch: Beim Raid kann Botly automatisch einen Shoutout geben, die Nachricht verzögern und weitere folgen lassen. Raidest du selbst, postet Botly auf Wunsch den Link zum Ziel im Chat. Anfangs ist alles aus.
+- **Neu:** Alerts: Du wählst je Alert, was passieren soll. Bei Twitch „Aus“, „Nur Chat“ oder „Overlay und Chat“, bei YouTube „Aus“ oder „Overlay“. Die Chat-Nachrichten bei Twitch gehen auch ganz ohne Alert-Box.
+- **Neu:** Alerts: Im Editor schneidest du das Bild eines Alerts zu, mit Maus, Finger oder Tastatur, und zeigst es auf Wunsch quadratisch oder rund. Deine Datei bleibt unverändert.
+- **Neu:** Twitch: Moderatoren können Titel und Spiel deines Kanals im Chat ändern, mit !settitle und !setgame. Anfangs ist das aus, du schaltest es bei den Commands unter „Chat-Verwaltung“ ein.
+- **Neu:** Giveaway: Den Gewinner kannst du auf Twitch als farbige Ankündigung im Chat hervorheben, in allen Tarifen. Anfangs ist das aus. Du findest es in den Einstellungen unter „Gewinner-Nachricht“.
+- **Neu:** Auto-Clip: Der Clip-Command bekommt auf Wunsch einen eigenen Antworttext mit dem Link zum Clip und einen wählbaren Absender. Als Stufe gibt es jetzt auch „Regular“. Ohne Änderung bleibt alles wie bisher.
+- **Neu:** Clips Dashboard: Eine Clip-Abstimmung in Discord wird nach Ablauf automatisch ausgezählt. Botly postet den Gewinner im selben Kanal, bei Gleichstand alle. Ohne Stimmen gibt es keinen Gewinner.
+- **Neu:** Botly empfehlen: Die neue Seite in der Seitenleiste hat fertige Twitch-Panels und eine Einblendung für OBS. Du wählst Format und Aussehen, fügst den Link in OBS ein und ziehst sie an ihren Platz.
+- **Verbessert:** Alerts: „Test-Alert senden“ schickt genau das, was du eingestellt hast. Die Standard-Gestaltung ist jetzt eine normale Variante mit Name, Bedingung und Dauer, deine Alerts sehen aus wie bisher.
+- **Verbessert:** KI-Antworten im Twitch-Chat gehören jetzt ohne Add-on zu Premium, mit deinem eigenen API-Schlüssel. Sie brauchen mindestens ein Trigger-Wort. Die KI-Moderation ist vorerst abgeschaltet.
+- **Verbessert:** Twitch und YouTube: Botly speichert nicht mehr jede Chatnachricht. Aus dem Chat-Log wird „Gelöschte Nachrichten“: 7 Tage lang siehst du dort, wann und warum AutoMod gelöscht hat, den Text höchstens 24 Stunden.
+- **Verbessert:** Trennst du Twitch von Botly, endet VIP auf Zeit bei deinen Zuschauern sofort. Die Anmeldung mit Twitch oder Google fragt deine E-Mail-Adresse nicht mehr ab.
+- **Verbessert:** Feste Bot-Antworten im Chat und in Discord sowie das Dashboard kommen jetzt ohne Emojis aus. Nachrichten, die du selbst festlegst, bleiben unverändert.
+- **Verbessert:** Emote-Auswahl: Sie zeigt die Emotes des gewählten Kanals und alle globalen von BTTV und 7TV, auch für YouTube. Neu gibt es sie bei Counter-, Countdown- und Giveaway-Nachrichten.
+- **Verbessert:** Twitch: !title und !game nennen Titel und Spiel jetzt auch, wenn du offline bist, zum Beispiel „Offline (Titel: …)“. Das gilt auch für {title} und {game} in eigenen Commands.
+- **Verbessert:** Commands, Counter, Countdowns, Clip-Command und Giveaway: Ist ein Name im Chat schon vergeben, sagt Botly vor dem Speichern, was dann passiert. Mit „Trotzdem speichern“ geht es weiter.
+- **Verbessert:** Countdowns: Die Dauer geht von 1 bis 1440 Minuten, im Dashboard und im Chat, und Botly sagt dir, wenn ein Wert nicht passt. Der Cookie-Hinweis verdeckt den Speichern-Knopf nicht mehr.
+- **Behoben:** Commands: {followage}, {accountage} und {watchtime} stimmen jetzt auch, wenn Anzeigename und Login abweichen oder myBotly schreibt. {twitch:Name} erkennt wieder, ob ein Kanal live ist.
+- **Behoben:** Commands: Aliase wirken jetzt auch im YouTube-Chat, Counter mit Großbuchstaben auch im Twitch-Chat. Der Import einer Sicherung behält den Absender des Giveaways.
+- **Behoben:** Auto-Clip: Clips kommen jetzt immer aus dem Kanal, in dem sie ausgelöst wurden. Bei mehreren Kanälen oder ohne verbundenes Streamer-Konto konnte es vorher ein anderer Kanal sein.
+- **Behoben:** YouTube: Fehlt beim Verbinden das Häkchen für den YouTube-Zugriff, erklärt Botly, was zu tun ist. AutoMod löscht Nachrichten jetzt auch, wenn der Zugang gerade abgelaufen war.
+- **Behoben:** Discord: Im Audit-Log wirkt der Schalter für temporäre Voice-Kanäle jetzt.
+
 ## 18.12.2026
 
 - **Neu:** Commands: neue Vorlage „!botly“ für Twitch und YouTube. Sie füllt nur den Dialog, angelegt wird der Command erst mit „Speichern“.

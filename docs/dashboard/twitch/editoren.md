@@ -10,22 +10,34 @@ Lade Freunde oder Moderatoren ein deinen Bot mitzuverwalten — mit eigenen Zuga
 ## Editor einladen
 
 1. Gehe zu **Twitch Bot** → **Editoren**
-2. Gib den **Twitch-Username** des Editors ein
-3. Klicke auf **Hinzufügen**
+2. Klicke auf **Einladungslink erstellen**
+3. Wähle die Rechte, mindestens eines ist nötig
+4. Klicke auf **Link erstellen** und schicke den Link dem Editor
 
-Der Editor kann sich danach mit seinem eigenen Twitch-Account im Dashboard einloggen und deinen Bot verwalten.
+Der Editor öffnet den Link, meldet sich mit seinem eigenen Account bei Botly an und klickt auf **Annehmen**. Danach kann er die freigegebenen Bereiche deines Bots verwalten.
+
+!!! warning "Link nur privat verschicken"
+    Der Link gilt 48 Stunden und lässt sich einmal einlösen. Wer ihn zuerst einlöst, wird Editor.
 
 <!-- Screenshot: Editoren verwalten -->
 
 ## Was kann ein Editor?
 
-Editoren können:
+Du vergibst jedes Recht einzeln:
 
-- Commands erstellen, bearbeiten, löschen
-- Counter und Timer verwalten
-- AutoMod-Einstellungen ändern
-- Giveaways starten und beenden
-- Kanalpunkte-Belohnungen verwalten (Recht **Kanalpunkte**, siehe [Kanalpunkte](kanalpunkte.md))
+| Recht | Was der Editor bearbeitet |
+|-------|---------------------------|
+| **Commands** | [Commands](commands.md) |
+| **Auto-Mod** | [AutoMod](automod.md) und [Gelöschte Nachrichten](geloeschte-nachrichten.md) |
+| **Giveaway** | [Giveaways](giveaway.md) |
+| **Counter** | [Counter](counter.md) |
+| **Countdown** | [Countdowns](countdown.md) |
+| **Mitspieler** | [Mitspieler-Liste](mitspieler.md) |
+| **Regulars** | [Regulars](regulars.md) |
+| **Auto-Clip** | [Auto-Clip](auto-clip.md) |
+| **Clips Dashboard** | [Clips Dashboard](clips-dashboard.md) |
+| **Kanalpunkte** | [Kanalpunkte-Belohnungen](kanalpunkte.md) |
+| **Event-Nachrichten** | Chat-Nachrichten der [Alerts](../overlays-alerts.md), nicht das Overlay und die Gestaltung |
 
 Editoren können **nicht**:
 
@@ -53,7 +65,7 @@ Klicke auf das Löschen-Symbol neben dem Editor-Namen. Der Zugang wird sofort en
 
 ## Einladungscode (Alternative)
 
-Unter **Allgemein** → **Einladungscode** kannst du einen zeitlich begrenzten Code erstellen (48h gültig, Einmal-Nutzung). Der Editor gibt diesen Code ein um sich zu verbinden.
+Den Code aus dem Einladungslink löst der Editor auch unter **Allgemein** → **Einladungscode** ein.
 
 !!! info "Free-Plan: max. 1 Editor"
     Im Free-Plan kannst du maximal einen Editor hinzufügen. Ab Pro gibt es kein Limit.

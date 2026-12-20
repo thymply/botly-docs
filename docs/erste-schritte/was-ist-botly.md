@@ -73,7 +73,7 @@ Egal ob du gerade anfängst oder schon eine Community hast — Botly wächst mit
 | Alert-Editor | — | — | Ja |
 | Auto-Clip | — | — | Ja |
 | Clips Dashboard | — | — | Ja |
-| KI (Chat-Moderation, Auto-Antwort) | — | KI Add-on | KI Add-on |
+| KI-Antworten im Twitch-Chat | — | — | Ja |
 
 [Alle Details zu den Plänen](plaene.md){ .md-button }
 

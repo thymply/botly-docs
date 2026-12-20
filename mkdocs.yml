@@ -52,6 +52,8 @@ nav:
       - Mitspieler: dashboard/twitch/mitspieler.md
       - Regulars: dashboard/twitch/regulars.md
       - AutoMod: dashboard/twitch/automod.md
+      - "Gelöschte Nachrichten": dashboard/twitch/geloeschte-nachrichten.md
+      - Countdown: dashboard/twitch/countdown.md
       - Werbung: dashboard/twitch/werbung.md
       - Streamtitel: dashboard/twitch/streamtitel.md
       - Kanalpunkte: dashboard/twitch/kanalpunkte.md
@@ -62,6 +64,7 @@ nav:
     - YouTube Bot:
       - Bot-Konto: dashboard/youtube/bot-status.md
       - AutoMod: dashboard/youtube/automod.md
+      - Editoren: dashboard/youtube/editoren.md
     - Discord Bot:
       - Welcome: dashboard/discord/welcome.md
       - AutoMod: dashboard/discord/automod.md
@@ -73,6 +76,8 @@ nav:
       - Auto-Wipe: dashboard/discord/auto-wipe.md
       - Befehle: dashboard/discord/befehle.md
       - Tickets: dashboard/discord/tickets.md
+      - Audit-Log: dashboard/discord/audit-log.md
+      - Editoren: dashboard/discord/editoren.md
       - Bot-Nickname: dashboard/discord/bot-nickname.md
     - Geteilte Features: dashboard/geteilte-features.md
     - "Overlays & Alerts": dashboard/overlays-alerts.md

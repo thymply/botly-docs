@@ -87,13 +87,15 @@ Du kannst sie in Commands, Willkommensnachrichten, AutoMod-Warnungen, Live-Ankü
 | Variable | Beschreibung | Beispiel-Ausgabe | Plattform |
 |----------|-------------|-----------------|-----------|
 | `{uptime}` | Stream-Laufzeit | `2h 35m` | Twitch + YouTube |
-| `{title}` | Aktueller Stream-Titel | `Chill-Stream mit Community` | Twitch + YouTube |
-| `{game}` | Aktuelle Kategorie/Spiel | `Just Chatting` | Twitch + YouTube |
+| `{title}` | Aktueller Stream-Titel. Auf Twitch auch offline, dann z. B. `Offline (Titel: …)` | `Chill-Stream mit Community` | Twitch + YouTube |
+| `{game}` | Aktuelle Kategorie/Spiel. Auch offline, dann z. B. `Offline (Spiel: …)` | `Just Chatting` | Nur Twitch |
 | `{followage}` | Wie lange du dem Kanal folgst | `1 Jahr, 3 Monate` | Nur Twitch |
 | `{watchtime}` | Deine Zuschauzeit in dieser Session | `45m` | Twitch + YouTube |
 
 !!! warning "Nur Twitch"
     `{followage}` funktioniert nur auf Twitch. Auf YouTube wird `[Nur Twitch]` angezeigt.
+
+    `{game}` gibt es ebenfalls nur auf Twitch. YouTube gibt den Spielnamen eines Livestreams nicht heraus, im Stream steht dort `Kein Spiel`.
 
 ```
 !uptime -> {channel} streamt seit {uptime} -- {game}: {title}

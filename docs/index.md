@@ -39,14 +39,16 @@ Alles was du für deinen Stream brauchst — ein Bot für Twitch, YouTube und Di
 
 ## Was ist Botly?
 
-Botly ist ein Multi-Plattform Streaming Bot, der Twitch, YouTube und Discord in einem Dashboard vereint. Du steuerst alles über den Browser, ohne etwas zu installieren — ab Pro auch Overlays als Browser-Source für deinen Stream, mit Premium zusätzlich Auto-Clip und das Clips Dashboard.
+Botly ist ein Multi-Plattform Streaming Bot, der Twitch, YouTube und Discord in einem Dashboard vereint. Du steuerst alles über den Browser, ohne etwas zu installieren — ab Pro auch Overlays als Browser-Source für deinen Stream, mit Premium zusätzlich Auto-Clip, das Clips Dashboard und KI-Antworten im Twitch-Chat.
 
 [Mehr erfahren](erste-schritte/was-ist-botly.md){ .md-button .md-button--primary }
 [Pläne & Preise](erste-schritte/plaene.md){ .md-button }
 
 ---
 
-!!! tip "Stream-Assets für deinen Kanal"
+!!! tip "Botly empfehlen"
 
-    Fertige Botly-Twitch-Panels — echte Markenschriften, PNG für den Twitch-Upload, SVG fürs Media-Kit. Direkt im Browser rendern und herunterladen:
-    [botly.thymply.de/assets](https://botly.thymply.de/assets){ target="_blank" rel="noopener" }
+    Fertige Twitch-Panels, das Logo ohne Hintergrund und eine Einblendung für OBS in vier Formaten (Kompakt, Breit, Logo mit Adresse, Nur Logo). Format und Aussehen wählen, Link und Maße in OBS als Browserquelle eintragen:
+    [botly.thymply.de/promo](https://botly.thymply.de/promo){ target="_blank" rel="noopener" }
+
+    Schritt für Schritt: [Botly empfehlen](erste-schritte/dashboard-uebersicht.md#botly-empfehlen)

@@ -5,7 +5,7 @@ description: Welches Feature in welchem Plan — Free, Pro und Premium im Detail
 
 # Feature-Übersicht
 
-Botly gibt es in drei Plänen: **Free** (kostenlos, mit Limits), **Pro** (höhere Limits plus erweiterte Moderation, Overlays und der YouTube-Bot) und **Premium** (alles aus Pro plus Alert-Editor, Auto-Clip und Clips Dashboard).
+Botly gibt es in drei Plänen: **Free** (kostenlos, mit Limits), **Pro** (höhere Limits plus erweiterte Moderation, Overlays und der YouTube-Bot) und **Premium** (alles aus Pro plus Alert-Editor, Auto-Clip, Clips Dashboard und KI-Antworten im Twitch-Chat).
 
 Diese Seite zeigt, welches Feature in welchem Plan verfügbar ist, sortiert nach Plattform. Aktuelle Preise findest du unter [Pläne & Preise](plaene.md).
 
@@ -34,6 +34,7 @@ Diese Features richtest du einmal ein; sie gelten für die Plattformen in der Sp
 | Basis-AutoMod ³ | Twitch, YouTube, Discord | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Erweiterte AutoMod-Filter | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Overlays (Alert-Boxen als Browser-Source) ⁴ | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-yes">✓</span>(3) | <span class="j-yes">✓</span>(5) |
+| Alerts nur im Chat (ohne Overlay) | Twitch | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | [Alert-Editor](../dashboard/overlays-alerts.md#alerts-gestalten-alert-editor) (Alerts gestalten, eigene Bilder und Töne) | Twitch, YouTube | <span class="j-no">✗</span> | <span class="j-no">✗</span> | <span class="j-yes">✓</span> |
 
 ¹ Im Free-Plan nur auf Twitch; YouTube-Giveaways ab Pro.<br>
@@ -51,6 +52,7 @@ Diese Features richtest du einmal ein; sie gelten für die Plattformen in der Sp
 | [Kanalpunkte](../dashboard/twitch/kanalpunkte.md) (Belohnungen, Alert und Chat-Antwort je Belohnung) | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 | Auto-Clip | <span class="j-no">✗</span> | <span class="j-no">✗</span> | <span class="j-yes">✓</span> |
 | Clips Dashboard | <span class="j-no">✗</span> | <span class="j-no">✗</span> | <span class="j-yes">✓</span> |
+| [KI-Antworten](../dashboard/einstellungen.md#ki-einstellungen) (eigener API-Schlüssel) | <span class="j-no">✗</span> | <span class="j-no">✗</span> | <span class="j-yes">✓</span> |
 
 ## YouTube
 
@@ -73,13 +75,6 @@ Diese Features richtest du einmal ein; sie gelten für die Plattformen in der Sp
 | Tickets | <span class="j-no">✗</span> | <span class="j-yes">✓</span> | <span class="j-yes">✓</span> |
 
 ⁵ Limit je Discord-Server.
-
-## KI Add-on
-
-Das KI Add-on ist **kein eigener Plan** — du buchst es zusätzlich zu Pro oder Premium.
-
-- Eigener OpenAI- oder Anthropic-Key.
-- Schaltet **KI-Chat-Moderation** und **KI-Auto-Antwort** für den Twitch-Bot frei.
 
 ## Preise
 

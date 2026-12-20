@@ -37,9 +37,18 @@ Diese Berechtigungen fragt Botly ab, wenn du deinen Twitch-Kanal oder ein Bot-Ko
 | `moderator:read:shoutouts` | Shoutouts empfangen |
 | `channel:manage:vips` | VIP vergeben und entziehen |
 | `moderator:manage:shield_mode` | Shield Mode |
+| `channel:bot` | Botly darf in deinem Kanal als Bot lesen und schreiben |
+| `user:bot` | Das Konto tritt im Chat als Bot auf |
+| `user:read:chat` | Chat-Nachrichten über EventSub lesen |
+| `user:write:chat` | Chat-Nachrichten über die Twitch API senden |
+| `channel:manage:moderators` | Knopf **Bot als Moderator** im Bereich Bot-Konto |
+| `moderator:manage:announcements` | Nachrichten als Twitch-Ankündigung senden |
+| `moderator:manage:shoutouts` | Automatischer Shoutout beim [Raid](../dashboard/overlays-alerts.md#raid) |
+| `channel:manage:broadcast` | Titel und Spiel ändern ([Streamtitel](../dashboard/twitch/streamtitel.md)), nur beim Twitch-Kanal, nicht beim Bot-Konto |
+| `user:manage:whispers` | Für Flüsternachrichten vorgesehen, noch nicht genutzt, nur beim Bot-Konto |
 | `clips:edit` | Clips erstellen ([Auto-Clip](../dashboard/twitch/auto-clip.md)), nur beim Twitch-Kanal, nicht beim Bot-Konto |
 
-Beim Login mit Twitch fragt Botly nur die Berechtigungen für die Anmeldung ab (`user:read:email`, `chat:read`, `chat:edit`, `channel:read:redemptions`, `channel:manage:redemptions`). Die übrigen kommen erst, wenn du deinen Twitch-Kanal verbindest.
+Beim Login mit Twitch fragt Botly nur die Berechtigungen für die Anmeldung ab (`chat:read`, `chat:edit`, `channel:read:redemptions`, `channel:manage:redemptions`). Die übrigen kommen erst, wenn du deinen Twitch-Kanal verbindest.
 
 !!! tip "Neue Berechtigung"
     Kommt eine Berechtigung neu hinzu, gilt sie erst, wenn du deinen Twitch-Kanal neu verbindest. Fehlt `clips:edit` und ist Auto-Clip eingeschaltet, zeigt dir Botly im Bereich Auto-Clip den Hinweis **Neu verbinden**.

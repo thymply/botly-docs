@@ -32,6 +32,9 @@ Beim Einladen des Bots wirst du nach folgenden Berechtigungen gefragt:
 | **Threads verwalten** | Thread-Unterstützung | ...kann der Bot keine Threads erstellen oder moderieren. |
 | **In Threads schreiben** | Thread-Unterstützung | ...kann der Bot nicht in Threads antworten. |
 
+!!! note "Audit-Log anzeigen"
+    Für Kicks, Moderator und Grund im [Audit-Log](../dashboard/discord/audit-log.md) gibst du der Botly-Rolle zusätzlich **Audit-Log anzeigen**. Das Recht gehört nicht zur Einladung.
+
 ### OAuth2 Scopes
 
 | Scope | Bedeutung |
@@ -72,10 +75,8 @@ Beim Verbinden deines YouTube-Accounts fordert Botly folgende Google-Berechtigun
 
 | Scope | Feature | Beschreibung |
 |---|---|---|
-| `youtube` | Kanal lesen | Kanal-Informationen und Livestream-Status abrufen |
-| `youtube.force-ssl` | Chat schreiben | Nachrichten im Live-Chat senden und User bannen (AutoMod) |
+| `youtube.force-ssl` | Kanal und Live-Chat | Kanal und Livestream-Status lesen, im Live-Chat schreiben, Nachrichten löschen, Timeouts |
 | `openid` | Login | Sichere Identifikation deines Google-Accounts |
-| `email` | Login | E-Mail-Adresse für Account-Zuordnung |
 | `profile` | Login | Anzeigename und Profilbild |
 
 !!! tip "Was Botly NICHT kann"
@@ -95,6 +96,6 @@ Beim Verbinden deines YouTube-Accounts fordert Botly folgende Google-Berechtigun
 
 - Botly speichert nur die Daten die für den Bot-Betrieb nötig sind
 - OAuth-Tokens werden verschlüsselt gespeichert
-- Du kannst jederzeit alle Verknüpfungen im Dashboard unter **Einstellungen** lösen
-- Vollständige Datenlöschung ist unter **Einstellungen** → **DSGVO** möglich
+- Du kannst jederzeit alle Verknüpfungen in deinem **Profil** lösen
+- Vollständige Datenlöschung ist unter **Profil** → **Account löschen** möglich
 - Details in der [Datenschutzerklärung](../rechtliches/datenschutz.md)
