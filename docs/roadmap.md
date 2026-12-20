@@ -23,13 +23,9 @@ Was fertig ist, steht im [Changelog](changelog.md).
 ## Später
 
 - **Overlays:** Feste Bausteine im Overlay, zum Beispiel ein Zähler, Sound-Befehle oder ein laufendes Giveaway.
-- **Overlays:** Dein Twitch-Chat als Overlay für OBS, in allen Tarifen.
 - **Giveaway:** Der Gewinner-Dialog zeigt Follow-Dauer und Profilbild des Gewinners.
 - **Editoren:** Ein eigenes Recht, mit dem Editoren auch Alerts und den Alert-Editor bearbeiten.
 - **AutoMod:** Du nimmst andere Bots von der AutoMod-Prüfung aus.
 - **AutoMod:** Eine eingebaute Schimpfwort-Liste, die du zusätzlich zu deinen eigenen verbotenen Wörtern einschaltest.
 - **YouTube:** Die Standard-Befehle gibt es auch für YouTube.
 - **YouTube:** Mit `!permit` erlaubst du einem Zuschauer im YouTube-Chat kurz einen Link.
-- **Discord:** Ein Großbuchstaben-Filter im Discord-AutoMod, wie bei Twitch und YouTube.
-- **Discord:** Willkommenskarten mit Profilbild, Name und eigenem Hintergrund.
-- **Discord:** Mitglieder hinterlegen ihren Geburtstag, und Botly gratuliert am Tag in einem Kanal deiner Wahl.

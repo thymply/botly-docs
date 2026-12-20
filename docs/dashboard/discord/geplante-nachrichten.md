@@ -80,8 +80,8 @@ Der Schalter **Erwähnungen erlauben** ist anfangs aus.
 - Der Kopf der Liste zeigt, wie viele du schon nutzt (z. B. „2 von 3“). Ist die Grenze erreicht, nennt Botly den Tarif mit mehr Platz. Neue Nachrichten anlegen oder eine gesendete einmalige wieder einschalten geht dann erst, wenn du eine andere löschst oder upgradest.
 - Wechselst du in einen kleineren Tarif, bleiben vorhandene Nachrichten bestehen und laufen weiter. Du kannst sie bearbeiten und ein- oder ausschalten, aber keine neuen anlegen, bis du wieder unter der Grenze bist.
 
-!!! info "Nur für Betreiber"
-    Geplante Nachrichten verwaltet nur der Betreiber des Servers in Botly. Editoren sehen den Bereich nicht.
+!!! info "Betreiber und Editoren"
+    Geplante Nachrichten verwaltet der Betreiber des Servers und jeder [Editor](editoren.md) mit dem Recht **Geplante Nachrichten**. Für Editoren gilt die Grenze aus dem Tarif des Betreibers.
 
 ## Fehlerhinweise
 

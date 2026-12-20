@@ -53,6 +53,7 @@ nav:
       - Regulars: dashboard/twitch/regulars.md
       - AutoMod: dashboard/twitch/automod.md
       - "Gelöschte Nachrichten": dashboard/twitch/geloeschte-nachrichten.md
+      - Chat-Overlay: dashboard/twitch/chat-overlay.md
       - Countdown: dashboard/twitch/countdown.md
       - Werbung: dashboard/twitch/werbung.md
       - Streamtitel: dashboard/twitch/streamtitel.md
@@ -73,6 +74,7 @@ nav:
       - Reaction Roles: dashboard/discord/reaction-roles.md
       - "Live-Ankündigungen": dashboard/discord/live-ankuendigungen.md
       - Geplante Nachrichten: dashboard/discord/geplante-nachrichten.md
+      - Geburtstage: dashboard/discord/geburtstage.md
       - Auto-Wipe: dashboard/discord/auto-wipe.md
       - Befehle: dashboard/discord/befehle.md
       - Tickets: dashboard/discord/tickets.md

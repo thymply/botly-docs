@@ -37,6 +37,21 @@ Mit **Testnachricht senden** speichert Botly zuerst deine Einstellungen und schi
 !!! info "Länge"
     Discord nimmt höchstens **2000 Zeichen** an. Längere Texte lassen sich nicht speichern. Werden die Variablen beim Einsetzen so lang, dass die Nachricht über 2000 Zeichen kommt, meldet die Testnachricht das.
 
+## Willkommenskarte
+
+Auf Wunsch schickt Botly zur Begrüßung ein Bild mit: die Willkommenskarte mit Profilbild und Namen des neuen Mitglieds.
+
+1. Schalte unter **Willkommenskarte** die Karte ein.
+2. Wähle einen Hintergrund: **Nachtblau**, **Abendrot**, **Waldgrün** oder eine **eigene Farbe**. Mit Pro oder Premium kannst du auch ein **eigenes Bild** hochladen (PNG, JPEG oder WebP).
+3. Bei einem eigenen Bild ziehst du es in der Vorschau an die richtige Stelle und stellst die **Vergrößerung** ein. Nach einem Klick auf die Vorschau geht das auch mit dem Mausrad oder mit Pfeiltasten, + und -.
+4. Lege fest, ob das Profilbild **links** oder **mittig** steht, und passe Titel und Textzeile an.
+5. Speichern.
+
+!!! info "Nur im Kanal"
+    Die Karte erscheint nur im Willkommenskanal, nicht in der Direktnachricht. Emojis zeigt die Karte nicht, in der Begrüßungsnachricht darüber gehen sie wie gewohnt.
+
+Wechselst du von Pro zurück zu Free, bleibt dein Bild gespeichert. Bis du wieder Pro oder Premium hast, zeigt die Karte Nachtblau.
+
 ## Zustellung: Kanal, PN oder beides
 
 | Einstellung | Was passiert |

@@ -36,6 +36,8 @@ Der Editor öffnet den Link, meldet sich bei Botly an, prüft die Angaben und kl
 | **Bot-Nickname** | [Bot-Nickname](bot-nickname.md) |
 | **Clips Dashboard** | Clips und Clip-Abstimmungen in Kanäle dieses Servers posten |
 | **Commands** | [Befehle](befehle.md) des Servers |
+| **Geplante Nachrichten** | [Geplante Nachrichten](geplante-nachrichten.md) |
+| **Geburtstage** | [Geburtstage](geburtstage.md) |
 
 Ein Editor sieht in der Seitenleiste nur die Bereiche, für die er ein Recht hat.
 
@@ -44,7 +46,6 @@ Ein Editor sieht in der Seitenleiste nur die Bereiche, für die er ein Recht hat
 Diese Bereiche kannst du nicht freigeben:
 
 - [Audit-Log](audit-log.md)
-- [Geplante Nachrichten](geplante-nachrichten.md)
 - [Tickets](tickets.md)
 - **Editoren**
 - [Auto-Wipe](auto-wipe.md)
