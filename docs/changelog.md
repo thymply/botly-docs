@@ -2,6 +2,11 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 21.12.2026
+
+- **Neu:** Twitch: Beim Raid kannst du jetzt auch den automatischen Shoutout verzögern, mit einer Wartezeit von … bis … Sekunden. Nachricht und Shoutout stellst du getrennt ein.
+- **Behoben:** Alerts: „Speichern“ im Alert-Editor sichert jetzt auch die Chat-Nachricht samt Shoutout und Wartezeiten. Vorher gingen diese Eingaben verloren, wenn du nur diesen Knopf benutzt hast.
+
 ## 20.12.2026
 
 - **Neu:** Twitch: Beim Raid kann Botly automatisch einen Shoutout geben, die Nachricht verzögern und weitere folgen lassen. Raidest du selbst, postet Botly auf Wunsch den Link zum Ziel im Chat. Anfangs ist alles aus.

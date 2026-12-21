@@ -128,6 +128,7 @@ Beim Twitch-Alert **Raid** stellst du zusätzlich ein, was im Chat passiert. Anf
 | Einstellung | Beschreibung |
 |-------------|-------------|
 | **Automatischer Shoutout** | Twitch zeigt deinen Zuschauern den Kanal des Raiders. Mit **Ab Zuschauern** legst du fest, ab welcher Größe (vorgewählt: 5). Das geht auch ohne Chat-Nachricht |
+| **Verzögerung des Shoutouts** | Mit **Von** und **Bis** wartet der Shoutout zufällig so viele Sekunden nach dem Raid, höchstens 5 Minuten. 0 bis 0 heißt sofort. Die Verzögerung der Nachricht stellst du getrennt ein, beide zählen ab dem Raid |
 | **Verzögerung der Nachricht** | Die Chat-Nachricht kommt erst nach 0 bis 300 Sekunden. Mit **Von** und **Bis** wählt Botly die Zeit zufällig dazwischen |
 | **Folgenachrichten** | Höchstens zwei weitere Nachrichten, je mindestens 5 Sekunden nach der vorigen. Alle Wartezeiten zusammen dauern höchstens 5 Minuten |
 
