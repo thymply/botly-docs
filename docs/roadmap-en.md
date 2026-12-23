@@ -14,18 +14,22 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 ## Now
 
-- We are starting on the items under “Next”.
+- **Dashboard:** Botly is getting a new look, light and dark. The overview shows what is running and what is missing for each platform. All features stay.
+- **Overlays:** Counter and running giveaway as separate links for OBS (in testing).
+- **Sound commands:** Viewers play a sound on stream with a command in the Twitch or YouTube chat (in testing).
+- **Giveaway:** The winner dialog shows the winner's follow age and profile picture (in testing).
 
 ## Next
 
-- **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.
-
-## Later
-
-- **Overlays:** Fixed overlay widgets, for example a counter, sound commands or a running giveaway.
-- **Giveaway:** The winner dialog shows the winner's follow age and profile picture.
+- **New address:** Botly is moving to **mybotly.de**. Your data and settings stay, and your overlay links in OBS keep working. After the move you sign in once again. We will announce the date beforehand.
+- **Dashboard:** You switch channels right in the menu. It shows who is live, and a notice tells you when you are editing someone else's channel.
+- **Alert editor:** It gets a clearer layout.
 - **Editors:** A separate permission that lets editors also edit alerts and the alert editor.
 - **AutoMod:** You can exempt other bots from AutoMod checks.
 - **AutoMod:** A built-in profanity list that you turn on in addition to your own banned words.
+
+## Later
+
 - **YouTube:** The default commands also come to YouTube.
 - **YouTube:** With `!permit` you briefly allow a viewer to post a link in the YouTube chat.
+- **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.
