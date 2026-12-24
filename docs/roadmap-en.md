@@ -27,6 +27,5 @@ Finished work is listed in the [changelog](changelog.md) (German).
 
 ## Later
 
-- **YouTube:** The default commands also come to YouTube.
-- **YouTube:** With `!permit` you briefly allow a viewer to post a link in the YouTube chat.
+- **YouTube:** Everything that works for YouTube today stays and will be maintained. For now, new features come to Twitch and Discord.
 - **Docs:** New step-by-step guides for common tasks and help pages for more dashboard sections.

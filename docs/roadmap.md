@@ -27,6 +27,5 @@ Was fertig ist, steht im [Changelog](changelog.md).
 
 ## Später
 
-- **YouTube:** Die Standard-Befehle gibt es auch für YouTube.
-- **YouTube:** Mit `!permit` erlaubst du einem Zuschauer im YouTube-Chat kurz einen Link.
+- **YouTube:** Alles, was heute für YouTube da ist, bleibt und wird weiter gepflegt. Neue Funktionen kommen vorerst für Twitch und Discord.
 - **Doku:** Neue Schritt-für-Schritt-Anleitungen für häufige Aufgaben und Hilfeseiten für weitere Bereiche des Dashboards.
