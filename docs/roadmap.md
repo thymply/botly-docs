@@ -15,9 +15,6 @@ Was fertig ist, steht im [Changelog](changelog.md).
 ## Jetzt
 
 - **Dashboard:** Botly bekommt ein neues Aussehen, hell und dunkel. Die Übersicht zeigt dir je Plattform, was läuft und was noch fehlt. Alle Funktionen bleiben.
-- **Overlays:** Zähler und laufendes Giveaway als eigener Link für OBS (im Test).
-- **Sound-Befehle:** Zuschauer spielen mit einem Befehl im Twitch- oder YouTube-Chat einen Ton im Stream ab (im Test).
-- **Giveaway:** Der Gewinner-Dialog zeigt Follow-Dauer und Profilbild des Gewinners (im Test).
 
 ## Als Nächstes
 

@@ -2,6 +2,17 @@
 
 Änderungen an Botly, chronologisch (neueste zuerst). Jeder Punkt nennt seine Art: **Neu**, **Verbessert** oder **Behoben**.
 
+## 24.12.2026
+
+- **Neu:** Twitch und YouTube: Mit Sound-Befehlen spielen Zuschauer per Chat-Befehl einen Ton in deinem Stream ab (ab Pro). Du legst fest, wer das darf, wie laut der Ton ist und wie lange der Befehl danach pausiert.
+- **Neu:** Counter und Giveaway: Einen Zähler oder das laufende Giveaway zeigst du mit einem eigenen Link in OBS (ab Pro). Eigene Schrift und Farben gibt es mit Premium.
+- **Neu:** Giveaway: Der Gewinner-Dialog zeigt das Profilbild. Auf Twitch steht dort auch, seit wann der Gewinner dir folgt.
+- **Verbessert:** Bei jedem Link für OBS steht jetzt, welche Breite und Höhe du bei der Browserquelle einträgst.
+- **Behoben:** AutoMod: Wechselst du beim Laden oder Speichern den Kanal, landen Wortliste und Link-Liste nicht mehr beim falschen Kanal.
+- **Behoben:** Editoren: Im Kanal eines anderen landet jetzt auch „Von Twitch kopieren“ im YouTube-AutoMod dieses Kanals. Vorher hat es den AutoMod des eigenen Kanals überschrieben.
+- **Behoben:** Editoren: Die KI-Einstellungen gelten immer für das eigene Konto und erscheinen im Kanal eines anderen deshalb nicht mehr.
+- **Behoben:** Nach einem Wechsel des Kanals oder Discord-Servers bleiben keine Werte vom vorigen mehr stehen, zum Beispiel im AutoMod oder bei den Willkommensnachrichten.
+
 ## 21.12.2026
 
 - **Neu:** Twitch: Beim Raid kannst du jetzt auch den automatischen Shoutout verzögern, mit einer Wartezeit von … bis … Sekunden. Nachricht und Shoutout stellst du getrennt ein.

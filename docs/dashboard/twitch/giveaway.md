@@ -80,9 +80,22 @@ Bot:     Viewer1 nimmt teil!
 ## Gewinner ziehen
 
 1. Klicke auf **Gewinner ziehen**. Die Teilnahme bleibt dabei offen, bis du sie schließt.
-2. Der Gewinner-Dialog zeigt den Namen und zählt die Antwortzeit herunter.
+2. Der Gewinner-Dialog zeigt Name und Profilbild, auf Twitch auch, seit wann der Gewinner dir folgt, und zählt die Antwortzeit herunter.
 3. Schreibt der Gewinner im Chat, erscheint seine Nachricht im Dialog mit **„Hat geantwortet nach …“**. Antwortet er erst nach Ablauf, steht dort zusätzlich **zu spät**; antwortet er gar nicht, zeigt der Dialog **Keine Antwort**.
 4. Mit **Neu ziehen** ziehst du einen anderen Gewinner. Der vorige wird als „neu gezogen“ markiert und nicht noch einmal gezogen.
+
+## Im Stream zeigen (ab Pro)
+
+1. Öffne die Karte **Im Stream zeigen** und klicke auf **Link für OBS erzeugen**
+2. Klicke auf **Link kopieren**
+3. Füge in OBS unter **Quellen** eine Quelle vom Typ **Browser** hinzu und trage den Link bei **URL** ein. Breite und Höhe stehen direkt unter dem Link. Änderst du Schrift oder Inhalt der Anzeige, trage sie neu ein
+
+Unter **Darstellung** stellst du Schriftgröße und Ausrichtung ein. Eigene Schrift und Farben gibt es mit Premium.
+
+Die Anzeige ist nur zu sehen, solange ein Giveaway offen oder geschlossen ist. Den Namen des Gewinners blendest du mit **Gewinner anzeigen** ein oder aus.
+
+!!! warning "Link nie zeigen"
+    Wer den Link hat, kann deine Anzeige öffnen. Zeig ihn nicht im Stream und gib ihn nicht weiter.
 
 ## Abschließen oder Verwerfen?
 

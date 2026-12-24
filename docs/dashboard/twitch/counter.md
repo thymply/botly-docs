@@ -193,6 +193,19 @@ Jeden Counter kannst du mit einem Toggle ein- und ausschalten, ohne ihn zu lösc
 !!! warning "Verantwortung"
     Trinkspiel-Counter sind natürlich nur zum Spaß. Trink verantwortungsvoll.
 
+## Im Stream zeigen (ab Pro)
+
+1. Öffne die Karte **Im Stream zeigen** und klicke auf **Link für OBS erzeugen**
+2. Klicke auf **Link kopieren**
+3. Füge in OBS unter **Quellen** eine Quelle vom Typ **Browser** hinzu und trage den Link bei **URL** ein. Breite und Höhe stehen direkt unter dem Link. Änderst du Schrift oder Inhalt der Anzeige, trage sie neu ein
+
+Unter **Darstellung** stellst du Schriftgröße und Ausrichtung ein. Eigene Schrift und Farben gibt es mit Premium.
+
+Jeder Zähler hat seinen eigenen Link.
+
+!!! warning "Link nie zeigen"
+    Wer den Link hat, kann deine Anzeige öffnen. Zeig ihn nicht im Stream und gib ihn nicht weiter.
+
 ## Häufige Fragen
 
 ??? question "Kann ich mehrere Counter gleichzeitig haben?"

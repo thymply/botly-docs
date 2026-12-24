@@ -15,9 +15,6 @@ Finished work is listed in the [changelog](changelog.md) (German).
 ## Now
 
 - **Dashboard:** Botly is getting a new look, light and dark. The overview shows what is running and what is missing for each platform. All features stay.
-- **Overlays:** Counter and running giveaway as separate links for OBS (in testing).
-- **Sound commands:** Viewers play a sound on stream with a command in the Twitch or YouTube chat (in testing).
-- **Giveaway:** The winner dialog shows the winner's follow age and profile picture (in testing).
 
 ## Next
 

@@ -47,6 +47,7 @@ nav:
     - Twitch Bot:
       - Commands: dashboard/twitch/commands.md
       - Counter: dashboard/twitch/counter.md
+      - Sound-Befehle: dashboard/twitch/sound-befehle.md
       - Timer: dashboard/twitch/timer.md
       - Giveaway: dashboard/twitch/giveaway.md
       - Mitspieler: dashboard/twitch/mitspieler.md
